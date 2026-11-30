@@ -245,8 +245,18 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-01 03:47 HKT",
+    "updated_at": "2026-12-01 05:33 HKT",
     "news": [
+      {
+        "title": "Anthropic的Claude發現密碼學重大突破，但研究人員表示比特幣和以太坊依然安全",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQblU0eHRpLXZSVlFCZ0JBUm92R0NKTW9YOGt5ZHVEU3Z2WmFyX1p2djlQc1lnWTZDN2otdEJyOEMyeS14dnFnMU1aZ3hrNzR5cEpYTXVmTTN4V3EwbDZtanZCd0liUTdsWmQtVXlPNEk5b3BnY1VlNENxMU16d0NIX3JycFlacGVfYnJmZTBEdm4wem5mbTlOaW91RUhLZmZ0Y3U2NVN3VDJTbTFoNWw1VXVKNDJOWXpXcEEzdWdIQUdoTkhaODJEQQ?oc=5",
+        "source": "Moomoo",
+        "published_hkt": "12/01 04:38",
+        "related": [
+          "BTC",
+          "ETH"
+        ]
+      },
       {
         "title": "加密貨幣價格預測：XRP、比特幣和加密貨幣——11月30日美國盤綜述",
         "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWURTazlibVBXMUlSbmItUjN0bzAwTVRsMDFKZFEyZTY4bmFGck9PQm15cURHdENXMkhmMzlPa2Ria2tHbjRHUkxSZUt2Vl80a3FqcWxJN0d1dHI3UVk2YUhUMzlOcTJjUDJiNWlQT3VTdzZYNHQxVXZrejlaRUVEejJ0UWNrNEdkSUxfdmNZQkI2MkVRY0RVVXVkQXkxT0NfY25LRHEwSGlrSUtwVV9KcllvRmFOeWI4RFI0YWJ1Z3oyYS01eVNNU2FHUkZpdnV4MlZHOHMyU0hRbmp2VVduQ05LNjhmck1W?oc=5",
@@ -257,18 +267,14 @@
         ]
       },
       {
-        "title": "交易時刻：BTC八週連跌迎月線收官，5.5萬面臨考驗，12月能否迎來翻身仗？",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOckJKcmFFNEFTMkdYX2VVT0E3d1NUVFlRSllHNjZLY2dTUEdQdXNkUGpGb3BGOEpoMThHWlJFYzhaZmNNRFh3WWhuZGljaWstMU5yOThDTk1rbF8ydTRTbHp4LVo1NGR3SkE4cU13cGNWQm4ydWY0TTFyRzBBZThVSGRDOU5Kdw?oc=5",
-        "source": "PANews",
-        "published_hkt": "12/01 01:26",
-        "related": []
-      },
-      {
-        "title": "馬斯克轉發「RSA-2048遭破解」傳聞失準：Anthropic論文指向晶格數學，與網頁加密無關",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2SGJ0TXhGRzV6cHBxNjc1WVZZVVJscU45dVlJUkZDbm1BVTRybzd2Vl9pY3kxTFQzeFUwMEtKSElLVm05ZDV1Q2hSLVd5QUZwaVVlekx0UGszWENoZDNkNXZIdURiaTM5MkQweFlrdndrYU9STmRZaUd3?oc=5",
-        "source": "BigGo 財經",
-        "published_hkt": "12/01 00:55",
-        "related": []
+        "title": "美股週一盤中三大指數走揚！那指漲 0.77% 領軍，美光大漲 6.67% 與輝達走勢分歧",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTU1T1J1YS1fRGd5TWVfbWZvU1hMZXRjWm9vX20zbWJlWUs3cDU5Qk5sZGU2WERJb25oSWc1X3lEQ0hHWllzdVdkTFZSd21pVERlM3dmYUVwQlBzYTk0eEZYQ0hOQUZvTmgxQjlKUmxzOVVNaU9sVGtkdXV6LVlIV1FRNWlHczR0SDZN?oc=5",
+        "source": "動區動趨",
+        "published_hkt": "12/01 00:06",
+        "related": [
+          "NVDA",
+          "MU"
+        ]
       }
     ]
   }

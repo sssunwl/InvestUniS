@@ -32,34 +32,28 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-11-24 08:38 HKT",
+      "updated_at": "2026-11-30 12:20 HKT",
       "news": [
         {
-          "title": "黃仁勳回歸引爆美股！輝達市值暴增近1兆美元 那指一夜增2兆美元創紀錄",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RdXhmYXVIbXhQUzdrMEh3aTdnWTdYRnkzY3RQc2IyaHhKcHBhTEtSM2VFUFQ5MFp0UVJYQlBLbUV1UFQ3bmk0QXdDZ3k3R21haHpiWnF5VEJGREsyYmVJ0gFkQVVfeXFMUFpBWmVqUkxKTmkzdnJSZGw1OUttaWJ1a0Z5WjFiTlVLMUZtMTBiLXM3RFBaaV9UXzF6OTh2SGZ1V25HZHlqdmFsQmhUR2RrajVUMGIxem5zU3ZhSURIYjF4R3Bidg?oc=5",
-          "source": "自由財經",
-          "published_hkt": "11/24 08:00",
-          "related": [
-            "NVDA"
-          ]
+          "title": "華爾街將迎23小時交易 玉山證券祭手續費優惠 搶攻複委託商機",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51NFFha2Fpa3lBYmxOMWN1amlXMDVFRWo1LW9raWY0WV9EVlFrb19oUHRlMzRBY3Fqa3NaYTRKOWw3dkFpWmY4WDhvXzlvbUJzUXc?oc=5",
+          "source": "蕃新聞",
+          "published_hkt": "11/30 12:04",
+          "related": []
         },
         {
-          "title": "黃仁勳回鍋輝達掀美股狂潮！輝達暴漲31.48％ 費半飆14％、台指期夜盤衝漲停",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hcnduWHpUV2pocGNyS0dSTlpGSXBCQjdXS2lPbUl4azlWMk50NDlyLThNQ0w3ck9fMU44NXowYW9oWlRZSXFPNzFCNU85Ri1wUGR3RWp1YTk?oc=5",
-          "source": "梅花新聞網",
-          "published_hkt": "11/24 07:40",
-          "related": [
-            "NVDA"
-          ]
+          "title": "AI 回報堪憂 全球股票基金失血創 14 個月新高",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc3ZWYXI5cUM1YWhQNGRuM0hVM3lGVG5sRktkLUduUUIzMnlYeFg4Z3Z4Y1ZNZEJOWjUxOHh0SVlqME5hQThSQmRqQUpXS1hqSTZTdm0wRmJabFNVSHZYT3dZRlBzdzRYTzVmNzBpQlc1MVZiVEFHNHhPeHpVR1VxUE84anNIaG9iR2VhNzN6UjUxRFlSTTAwUQ?oc=5",
+          "source": "TechNews 科技新報",
+          "published_hkt": "11/30 11:33",
+          "related": []
         },
         {
-          "title": "《美債》黃仁勳重掌輝達美股強彈 殖利率回升-新聞內容-基金",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLVBjMDhzUGJKdTZ2WkttbksyWDdZbE1Kci15XzlWdXp5cG5jbkJLS1lNTlgwOXV5YVJ0N2l6bVUzNEl5VXdkQVN2UnpNa1NhV3FHU1JoNl9aRzZ4UUVjNjBMRl9kc2drRmVzbGEyNEcxU3RuX3F1RmlnbENfNmNFa3NlNTR5cGF4Mm12Wm4zdzQ?oc=5",
-          "source": "MoneyDJ",
-          "published_hkt": "11/24 07:09",
-          "related": [
-            "NVDA"
-          ]
+          "title": "華爾街將迎23小時交易 玉山證券祭手續費優惠 搶攻複委託商機",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DYzVCQi1JYWEtdmFrMll4RzJsSUFzNWVBalNtbFE2MjlXcnNLaHNXeUJzWTNTWFhuN0xMLW45elFuTVd0ZzVpZWNfdXpBYTZm0gFWQVVfeXFMT2J3VXFBVlJuNUF5WmdCQ09IMUZpelRuYk80bU45VE5IT1pSY2xHSi05U0FZQjVqVzVuZ1NZbXRoVVc5QjZ2blFkUzBrSFAtaXlJbUVmRUE?oc=5",
+          "source": "UDN",
+          "published_hkt": "11/30 11:28",
+          "related": []
         }
       ]
     }
@@ -254,31 +248,27 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-11-28 05:51 HKT",
+    "updated_at": "2026-11-30 12:20 HKT",
     "news": [
       {
-        "title": "#俄罗斯vtb银行上线比特币交易 社群見解與市場情緒 | 幣安廣場",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT2xUdlIwZWRTNUF4TGN3cHBmalVzalM3c3AzRWR6QXVpR0dlRzJJMUZWZUFUdVZPMjlEQ0VJdE16V2g3Y1V5RVhzN3M2XzN5MV9HR04wOU83Q2VlUm9fTVZ3TW9Bakw1NXhOZVA0LTZNbUtua2JReVFhMklrcXF5Y1NEM2FMeEVOR0ZOS01yM0M5dzh1WG03UWotZEtWTkN4bE8tQmJuTGpFV2lTZnJZbHIxRHM3eGpZSkc2c2IwdHgxQmg2ZWEtWHl5NUxvZG9RR3hPWG5oUXl1VGpFOGtKWGR5ZmVuNmtMUjVQcw?oc=5",
-        "source": "Binance",
-        "published_hkt": "11/28 04:59",
-        "related": [
-          "BNB"
-        ]
+        "title": "Zcash 價格預測：賣壓減輕，ZEC 有望自關鍵支撐位反彈",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbmY1Z2lxdkZtSldrMm9zU01mYUxFTGFxbUhSeGRqbmU4blZ0UUNsZk1Gb2NmWldIUU5xOTZZR1k0OGlNcWE2aTg5WUg4aGhuOUZQWFVwdl9selU2d2U5OGszZ1ZwTlc2T0hGUmxBR2E2dmJRYzJ3cjlDVHIzVUJIblBwOV9yUHpQMFlSR3AyZ1RHZUNoMlB1UFk5WkVmR3FCWUFLRWtmZmM4ZF9RNzlYZGVvMUpwREluRFcwVnVGclZZcGdXdUQ4VjYwVHdudFhCR29qb2JFaFlhbkJqclNqRg?oc=5",
+        "source": "www.tmgm.com",
+        "published_hkt": "11/30 12:16",
+        "related": []
       },
       {
-        "title": "HYPE 擠進富蘭克林坦伯頓的加密指數 ETF！12/1 起與比特幣、以太幣同籃",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ0VuU1NObUF0eG1iMXhlSkRvTEx3VjVKMEFhWGx6aWFPcGVoV1cxMmJkRkZHTjBOcTg2a1kyMWpBYUpjZUJUVTREb2JYRk1GdUcwaS1vZU56Uk9XUEQ1Qk5SelZremZjRkphQWFyZDAyazRiRHRlTUp1aUJJdDV4d3pMNVpKS3YteVllUFBiRC1SVWJhTmc?oc=5",
+        "title": "七年做市商 Auros 驚傳熄燈，做市賽道內捲四年還沒到底",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQWlDb1NBYVczZm5VRFpPOFdLSFJBTEFiejFoZ2drQ1JnX2ZRNzFfUExKV2lzSGlGc1pGOF9BNUloZWtjTzVVMC1VMHZuV2N3SDRIbVlITk5Cd3l0bVBRVV9OM3dkM285bmdQQm5PbW1aNVdiRmd5VWt3bks5THRqVw?oc=5",
         "source": "動區動趨",
-        "published_hkt": "11/28 01:14",
-        "related": [
-          "BTC"
-        ]
+        "published_hkt": "11/30 12:06",
+        "related": []
       },
       {
-        "title": "比特幣跌破 5.9 萬美元！巨鯨 AguilaTrades 2,440 枚比特幣多單一夜出清、血虧 345 萬美元",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb0ZnM3I5M3hXek4tSjFRVU8tbEs1SjBydzBGZkxmMUw0OUFmOTM1alVNMl9VUmNEX2ZTV2lpSEhyUmxEbVBEcDBXa3JwQWZqQlNKZUNxaGlJLXlBVDR3UFprQkFVaWp3cTVDekxiVVFnZ254dmVoemNuNlFLbC1ZNlNzWm82VVoyS3Fv?oc=5",
+        "title": "AI攻破RSA-2048傳聞炸鍋，比特幣真的危險嗎？",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYzFCNklUUTJiLXV0czY0N0RWRDFJRHV5WUtDeXlYekU0dTF0ZWRKSHZNVkFJOVc2bldwZ00yaFBzejFydFVWbHF3aTFKMS0xRWZ0ajA3NHZZa0FIV2o1aENEQW1UTlg4elVrYlNYUHZNNlBENk04RXY4U3RYbC12blo4ZkVSN0Zo?oc=5",
         "source": "動區動趨",
-        "published_hkt": "11/28 01:12",
+        "published_hkt": "11/30 12:06",
         "related": [
           "BTC"
         ]

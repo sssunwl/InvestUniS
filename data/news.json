@@ -245,30 +245,31 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-11-30 17:21 HKT",
+    "updated_at": "2026-12-01 02:50 HKT",
     "news": [
       {
-        "title": "比特幣巨鯨逆勢增持逾 12 萬枚 BTC，市場卻大失血！揭熊市築底矛盾訊號",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTGVoSTdBQmF0UGhETjZuVzV5S2Fid2RScG81Zi1Ga1RkRDN6dmZIMDVlVHdZek05dllBX3FKbExRSE1rZTdQQnQzU2stemRlZWZSbzdXYWJndWNrSFV1TXI0NFpDRVhCb2F3bTBzQ2xpamFaUFN5TkFzRTBSck1YSVJxRnVHTTU4dmJZaXRmQ0RYN3J2c3p3eERvc0RvQ2JGZGNBZ2lSOV85czBmdFlWYw?oc=5",
-        "source": "區塊客",
-        "published_hkt": "11/30 17:10",
+        "title": "交易時刻：BTC八週連跌迎月線收官，5.5萬面臨考驗，12月能否迎來翻身仗？",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOckJKcmFFNEFTMkdYX2VVT0E3d1NUVFlRSllHNjZLY2dTUEdQdXNkUGpGb3BGOEpoMThHWlJFYzhaZmNNRFh3WWhuZGljaWstMU5yOThDTk1rbF8ydTRTbHp4LVo1NGR3SkE4cU13cGNWQm4ydWY0TTFyRzBBZThVSGRDOU5Kdw?oc=5",
+        "source": "PANews",
+        "published_hkt": "12/01 01:26",
+        "related": []
+      },
+      {
+        "title": "馬斯克轉發「RSA-2048遭破解」傳聞失準：Anthropic論文指向晶格數學，與網頁加密無關",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2SGJ0TXhGRzV6cHBxNjc1WVZZVVJscU45dVlJUkZDbm1BVTRybzd2Vl9pY3kxTFQzeFUwMEtKSElLVm05ZDV1Q2hSLVd5QUZwaVVlekx0UGszWENoZDNkNXZIdURiaTM5MkQweFlrdndrYU9STmRZaUd3?oc=5",
+        "source": "BigGo 財經",
+        "published_hkt": "12/01 00:55",
+        "related": []
+      },
+      {
+        "title": "美股週一盤中三大指數走揚！那指漲 0.77% 領軍，美光大漲 6.67% 與輝達走勢分歧",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTU1T1J1YS1fRGd5TWVfbWZvU1hMZXRjWm9vX20zbWJlWUs3cDU5Qk5sZGU2WERJb25oSWc1X3lEQ0hHWllzdVdkTFZSd21pVERlM3dmYUVwQlBzYTk0eEZYQ0hOQUZvTmgxQjlKUmxzOVVNaU9sVGtkdXV6LVlIV1FRNWlHczR0SDZN?oc=5",
+        "source": "動區動趨",
+        "published_hkt": "12/01 00:06",
         "related": [
-          "BTC"
+          "NVDA",
+          "MU"
         ]
-      },
-      {
-        "title": "富達擴容至 8 種幣，SBI Solana Global 日本全規模運營 作者 智通財經",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCM21WYjhNNV9yNFFaSmd4Ql9PT2JUWGFkTFpDbG1TcWtFcTA3clg3VkpVM3hFUkROcFNWNUM4aFZWNi14dWNOcEx0SEplU2t3d09mTzFqcFR4c2VKV0J4aks5X3ctVzNQc3lBUFdWeXI?oc=5",
-        "source": "Investing.com 香港 - 股市報價& 財經新聞",
-        "published_hkt": "11/30 16:31",
-        "related": []
-      },
-      {
-        "title": "WLFI國庫賣ETH補抵押、幣價單日腰斬，Tether逆勢增持Bitdeer，主流項目進展週報｜11月23日—29日",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85OU9ZVEZRYWlDZ2NlNlBLWjBRNGYzRlNIUHpEWGo0MzFBMHNRQXU2TmJXb09QUHNISGkxSVhETkNJd2s0U2c5aU55RQ?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "11/30 14:00",
-        "related": []
       }
     ]
   }

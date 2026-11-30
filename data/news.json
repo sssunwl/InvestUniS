@@ -245,8 +245,17 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-01 02:50 HKT",
+    "updated_at": "2026-12-01 03:47 HKT",
     "news": [
+      {
+        "title": "加密貨幣價格預測：XRP、比特幣和加密貨幣——11月30日美國盤綜述",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWURTazlibVBXMUlSbmItUjN0bzAwTVRsMDFKZFEyZTY4bmFGck9PQm15cURHdENXMkhmMzlPa2Ria2tHbjRHUkxSZUt2Vl80a3FqcWxJN0d1dHI3UVk2YUhUMzlOcTJjUDJiNWlQT3VTdzZYNHQxVXZrejlaRUVEejJ0UWNrNEdkSUxfdmNZQkI2MkVRY0RVVXVkQXkxT0NfY25LRHEwSGlrSUtwVV9KcllvRmFOeWI4RFI0YWJ1Z3oyYS01eVNNU2FHUkZpdnV4MlZHOHMyU0hRbmp2VVduQ05LNjhmck1W?oc=5",
+        "source": "FXStreet",
+        "published_hkt": "12/01 01:53",
+        "related": [
+          "BTC"
+        ]
+      },
       {
         "title": "交易時刻：BTC八週連跌迎月線收官，5.5萬面臨考驗，12月能否迎來翻身仗？",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOckJKcmFFNEFTMkdYX2VVT0E3d1NUVFlRSllHNjZLY2dTUEdQdXNkUGpGb3BGOEpoMThHWlJFYzhaZmNNRFh3WWhuZGljaWstMU5yOThDTk1rbF8ydTRTbHp4LVo1NGR3SkE4cU13cGNWQm4ydWY0TTFyRzBBZThVSGRDOU5Kdw?oc=5",
@@ -260,16 +269,6 @@
         "source": "BigGo 財經",
         "published_hkt": "12/01 00:55",
         "related": []
-      },
-      {
-        "title": "美股週一盤中三大指數走揚！那指漲 0.77% 領軍，美光大漲 6.67% 與輝達走勢分歧",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTU1T1J1YS1fRGd5TWVfbWZvU1hMZXRjWm9vX20zbWJlWUs3cDU5Qk5sZGU2WERJb25oSWc1X3lEQ0hHWllzdVdkTFZSd21pVERlM3dmYUVwQlBzYTk0eEZYQ0hOQUZvTmgxQjlKUmxzOVVNaU9sVGtkdXV6LVlIV1FRNWlHczR0SDZN?oc=5",
-        "source": "動區動趨",
-        "published_hkt": "12/01 00:06",
-        "related": [
-          "NVDA",
-          "MU"
-        ]
       }
     ]
   }

@@ -251,7 +251,7 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-02 00:29 HKT",
+    "updated_at": "2026-12-02 00:56 HKT",
     "news": [
       {
         "title": "Coinbase表示，Anthropic的後量子安全算法研究並未破解比特幣或以太坊",
@@ -264,21 +264,21 @@
         ]
       },
       {
+        "title": "Coinbase表示，Anthropic的後量子安全算法研究並未破解比特幣或以太坊",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTXdPOFNWaGdONjlwM0JHaEJJMklYQW9jejBmQWRULTNONlBiVnZmbE5LTHVVTlp2aC1LSVVtem1hYVc2RXp6YXFITlpfNkpyVTlrVFZMWWptYndpUlkwcWV0QVpTMXAxX282NWNHd29oT3VpazViMXhtZ0RTMHE0M3JiVGw2Z1dIaG9lSFlDdVVoM1lpQTlRTk0ya0JFMER5M0pXLTZCNnlueGNnNy1leENVNnQ?oc=5",
+        "source": "富途牛牛",
+        "published_hkt": "12/02 00:16",
+        "related": [
+          "BTC",
+          "ETH"
+        ]
+      },
+      {
         "title": "Coinbase解讀Anthropic量子研究對加密貨幣的影",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UZ0JnU19xaGgwMzY0ZExhNk1DTWxYMWZQWjBFeHY0SWFnek5yQVhsTlBHckhtOUJ4ZUVpcUM3N2xFWHZjajRDZ2tJTUp0dG1VYjJDb0ZWc1A4Y1cz?oc=5",
         "source": "Moomoo",
         "published_hkt": "12/01 23:59",
         "related": []
-      },
-      {
-        "title": "Coinbase表示，Anthropic的量子計算研究成果不會對比特幣或以太坊的簽名機制產",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaXllSUlCVUxzZjVmaHpiMndnWVViWVlRM3hjdGZVczBBajlqb0FfQ3JJbDhaNGREdEtON3JHM2wyTldaTHdPOGNRVUs1bi1Dd21DM1AxQ3hsT1NITlBvczBVdWpiNURQZzFYbFZwVVlBUXEteVE5cFd3YVBDcld5b1JnRURQamE3UXZSbjlybThnZDZjVVFpN1ZKcG5CaXUxd21haE92QzJjQjZoblJtTXd6TWhuRURy?oc=5",
-        "source": "富途牛牛",
-        "published_hkt": "12/01 23:21",
-        "related": [
-          "BTC",
-          "ETH"
-        ]
       }
     ]
   }

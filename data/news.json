@@ -251,30 +251,34 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-01 19:57 HKT",
+    "updated_at": "2026-12-02 00:29 HKT",
     "news": [
       {
-        "title": "2026年12月1日區塊鏈24小時最新資訊鏈共識（鏈新聞）",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wbzc0RHdVNUxqNmRieTRreURuMWFEQlI1LUJIcWR0UWpVVGxieWZaYmdUaTA0RVVoUUtZemR0QjRSOWc3WV90LWF5ZUN2bFU?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/01 18:30",
-        "related": []
-      },
-      {
-        "title": "比特幣價格預測：11月ETF資金流出達到62億美元後，BTC承壓進入12月",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPN3RvYndGUFg2TEFUclV3QzRkSzV0SndlRXFWQ2tDZ3Z6clJWTFBVSEtvNnZkRy1JNFloYjJ3cjFGX0RzeEFjUG9WNVppMjJrYkp1Z0QyMUdwek54Q3plb3RDbHMzRXZVWjgtYkI5Nk0zU3pmODlDWTJaa2l0REtNYWJLQjNpVFlWT3ozem5qUnRVTUdXaVlOYmJxMHNIek5MRG9QMERZWmJReTdic3lJT1NIbDV1c1lfSXlqRmllNjZFb3dFV293S21vcTlxdXZpcjFrSUg3SEJaandnMXBFX3FXak5MUmRkMkE?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/01 17:08",
+        "title": "Coinbase表示，Anthropic的後量子安全算法研究並未破解比特幣或以太坊",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdnk4dmxlYzlTWnVZZ1AxdmNIeDZhb1hMRzhKZEdnWVVkRUdOV1NUa3k5YS15eVJOVkRueEdkaVhlb3JDT1d4WVVpZS1KLU1CR1hKQm1zODBwa2pQQlRsVTlMV3Vrb09lendhM0dhQkxlR2JQV3Q1YUdvT19qVy0tYUdFX3FQTm5tR01xZHBEMFpKMF81akpYUXo0VHVEb2k1TG1VU2tvWllaLVhTYVdTV2JoOEM4aVFSQ3VYTA?oc=5",
+        "source": "Moomoo",
+        "published_hkt": "12/02 00:16",
         "related": [
-          "BTC"
+          "BTC",
+          "ETH"
         ]
       },
       {
-        "title": "加密貨幣暴跌重創“囤幣”企業十大數字資產儲備公司浮虧達360億美元商業模式遭遇嚴峻考驗作者智通財經",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94MlZxa1ctamlYNXVrclA2YmhTbXBxRlRab1Z2LWc5Tnhtb2hUdEhWLUZqa2dpbUxPOUh6VzRCeTFvTndMRUNoYjg5OEpQRFNSR3NONm82bFI2dHJzM05MRlo4WXJxSnBPWUpLQ25Bb2g?oc=5",
-        "source": "Investing.com 香港 - 股市報價& 財經新聞",
-        "published_hkt": "12/01 16:12",
+        "title": "Coinbase解讀Anthropic量子研究對加密貨幣的影",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UZ0JnU19xaGgwMzY0ZExhNk1DTWxYMWZQWjBFeHY0SWFnek5yQVhsTlBHckhtOUJ4ZUVpcUM3N2xFWHZjajRDZ2tJTUp0dG1VYjJDb0ZWc1A4Y1cz?oc=5",
+        "source": "Moomoo",
+        "published_hkt": "12/01 23:59",
         "related": []
+      },
+      {
+        "title": "Coinbase表示，Anthropic的量子計算研究成果不會對比特幣或以太坊的簽名機制產",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaXllSUlCVUxzZjVmaHpiMndnWVViWVlRM3hjdGZVczBBajlqb0FfQ3JJbDhaNGREdEtON3JHM2wyTldaTHdPOGNRVUs1bi1Dd21DM1AxQ3hsT1NITlBvczBVdWpiNURQZzFYbFZwVVlBUXEteVE5cFd3YVBDcld5b1JnRURQamE3UXZSbjlybThnZDZjVVFpN1ZKcG5CaXUxd21haE92QzJjQjZoblJtTXd6TWhuRURy?oc=5",
+        "source": "富途牛牛",
+        "published_hkt": "12/01 23:21",
+        "related": [
+          "BTC",
+          "ETH"
+        ]
       }
     ]
   }

@@ -88,29 +88,31 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-11-30 17:21 HKT",
+      "updated_at": "2026-12-01 19:57 HKT",
       "news": [
         {
-          "title": "港股收評：三大指數齊升，半導體、人形機器人概念大升",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fTTIyODRQSUs5a3EyWFFQaHlrdW8wazlrTUJIYmc3cXpQbzJXWk5HRERlZHN0aFNFSFdlenBsbUFzdnVsMU5SY2JZb09tOF9vdWZXdGgzYlc3LVBFR1pBTGVuS2RRdF9yWFE?oc=5",
-          "source": "TradingView",
-          "published_hkt": "11/30 16:40",
-          "related": []
-        },
-        {
-          "title": "港股連升3日 恒指科指11月跌近2%或以上",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbk95b25jT2VnVDl3QVZYOXBpcDBfQi0wRGZPTXdSekZKVm1wNkpUM1VzVmZsbURRSzdaRFNDOGwwb0pNSnNSV01xRmpPZFlSelJkSW5pakphd1hrdy1PSElLV2J4dHFPWUxFNTRRV21EcTZMNk1WMGtJejFCdEZGbDB2X25QZkk?oc=5",
-          "source": "香港電台新聞網",
-          "published_hkt": "11/30 16:36",
+          "title": "【港股收市】恒指12月開局跌101點 老鋪黃金瀉逾6% 內房股落鑊",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xQXlsWkw3SEhmTDduQjFESUFENFJrM1VyaDRSQWUxM2Y0WkhGUVFUV2YwUERNU0xtV0FKRUZBM3dId0JRekd2eDQwcndqZXh5bEM4cWZwaV9YdTIxT09GSFpjVVhkMkU?oc=5",
+          "source": "Now 新聞",
+          "published_hkt": "12/01 17:39",
           "related": [
             "^HSI"
           ]
         },
         {
-          "title": "〈港股盤後〉價量齊揚 物理AI與硬體股全線爆發 恒指上漲0.9%",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BT2RibnhIM1BXR1ZLV0syZzNwajJYLVlYS3plWk8ta0RzQVhScENtTDFmWV9oY0RqYm04Qmc2bjZQZzBrLTAyRkZPcjNCRnM?oc=5",
-          "source": "鉅亨網",
-          "published_hkt": "11/30 16:35",
+          "title": "財經HOY視野｜港股12月開局失利，恒指半日最多回落305點",
+          "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxONkc1Ty1TLS05SnhhaHRzTUFTSE9OanNsZVpPNXJYSmxwejFLVl9obWNCT1VRaFkxNU9PMmpiVE5WYmsxYkF5TWlEZW14Nzd6RGJ3SGdZVEwyWmZiX056MVUwY25xZVhvZlBRSHpoS2E0NzR6QnBoTXZTa1IwMEU4WVVCSTlleUZ2RlN0THZfRVc0TXN4eHdLdnZMaTRIM21WQmdIdFpXTFY1cXJ4WkhQMmw0Q2xnVnRBMVlRY1lTTTVOcHpCMGdnYzJIcHZnU2w2clZwUVhFWlQ3MDVoeXlKSjJEM1R4cnVBUFZMVDFRWkI4dmRLeTc4YjhJWWswWUswU1MyS2N2WHpsRUJva3ZxaWtPU0FmS2VWQ2lnRk5jS3FoaWVJZU1nMjFaOTFXa3REWkxpbFdlbTBXNTVwdnJWTF9VZzNmTUZvbC1JNWtCRThrTUNLLWdEbVg4dVQ5cnVwNFphcERqdmc?oc=5",
+          "source": "i-CABLE",
+          "published_hkt": "12/01 17:18",
+          "related": [
+            "^HSI"
+          ]
+        },
+        {
+          "title": "港股11月最後交易日收高，恒指升207點",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMVpBMURwazVpZ0FXZDJnX2hfQ1JVSVJTUURCMFdXcUk4Mlg3WmtWV1FldE1pSk41SEIxX0Q5bVRYQUpkZEttVnJnTUt0LUtqZW5SN1g1RWxrUW82elJvLUNjUFdyV2UxcVZFeEtQdDNfN3k2NzlqTmpHd2hpMjFIbEY2cm9jME5Hb3ZRdlJ6bXRKYnlrZUtKemNDX1V5dzN4QkpyZXRSc1BwdnJHSzVIYW5sNXc0OEJkMTJ0dWRlbGhhalg1bE5GS3hyQVVNMjlRSHpUSG1lWlNqbDBKM0V1U3hjR05hMmZ1ZWZUQzE1bmE5Q0Z6VW1pR0g5SHEzNnl0WTJZR053dE1zejJHaEE?oc=5",
+          "source": "metrohk.com.hk",
+          "published_hkt": "12/01 16:54",
           "related": [
             "^HSI"
           ]
@@ -152,31 +154,31 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-11-30 17:21 HKT",
+      "updated_at": "2026-12-01 19:57 HKT",
       "news": [
         {
-          "title": "TWA00 加權指數- 11/30｜台股漲1,811 點收41,119，史上第4 大漲點- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tRnBOZmlUV1ItbmN6bEZmLVQzdWNCQWZ2SDFjUWdOaDMyeWFZUmROLVZtTnIwRlJwR1p2YUZGQ2hoTzhWZTFsOUxTM0ZUdWg0a0NUcC0tei0?oc=5",
+          "title": "TWA00 加權指數 - 回測40300再上 - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FZnMxRk5KTC1CU0o5aUVWZmxBMm5RSkQ4QVJzQkd2dkZpVGtYWXE1M2FyNHlSZTlrR2x5cDdwdk9EX21fdlpjWmZTMlo5T29lT0pVcmc4Mi0?oc=5",
           "source": "CMoney",
-          "published_hkt": "11/30 17:10",
+          "published_hkt": "12/01 19:15",
           "related": [
             "^TWII"
           ]
         },
         {
-          "title": "TWA00 加權指數- 跌深股反攻！168檔低檔長紅，誰真的轉強？ - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10ME45UTVPN3JDTTRwNm1RbHNQLUxKcWw3QWFfQU9TSzJQRnNQd3I1bENLT3R0dmNMUGV6ejhrR1JKTnJxNG42eUk1UnMtSHRKb1NxSWhnMEo?oc=5",
+          "title": "TWA00 加權指數- 巴基斯坦出兵沙特，三巨頭合圍胡塞武裝！麥加協議打響第一槍，中... - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FQlJMd0F1cHJCRmFFd0lIRU9zOEtTR1ppdG1LZ1B6NWRGWEJQWEJmdlRselFzbGpFVzJnTHg5bHpaNFVWX05kUW1nSlJ4OHE4Q05Yb1JOb2Q?oc=5",
           "source": "CMoney",
-          "published_hkt": "11/30 17:00",
+          "published_hkt": "12/01 19:03",
           "related": [
             "^TWII"
           ]
         },
         {
-          "title": "TWA00 加權指數- 外資選後回頭！買超台股342億終結連10賣三大法人全加碼- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JRGFENVdCWlNkMVp5R1pwcW81Y0ZBaExEdTZGcGNDOVlaaVBFcHAtRUIzUWtkRnZrdHN5T1ZzZk5ocWRDcFROQ3JxY0NyZ0ZRZDBiRS1EcEs?oc=5",
+          "title": "TWA00 加權指數 - 多頭的月份來了？ - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80NmFiemRKRE92S0NLbVZoaXZpbGNIX2RUeGNmRjgwYkJUSHFtVTVXV3Q4d0pVQTNJOUxLVHh6RWRiYzcwWnJfdkJ5cVVndDNKY3NEaGRYLTU?oc=5",
           "source": "CMoney",
-          "published_hkt": "11/30 16:46",
+          "published_hkt": "12/01 18:39",
           "related": [
             "^TWII"
           ]
@@ -214,29 +216,33 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-11-30 17:21 HKT",
+      "updated_at": "2026-12-01 19:57 HKT",
       "news": [
         {
-          "title": "亞股收盤／韓股漲6.21%、日經收復6萬點台股尾盤成交逾2,700億元",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HaWZmQ3U4ZDRGdGVjbG9XbWZQVl8tR0wtbDVHQnE3V1JOODU4VkRKc1htZm9OV09jLVREdDRqMmlHeWFBckRlVWdEUHV1SFk?oc=5",
-          "source": "鉅亨網",
-          "published_hkt": "11/30 15:30",
+          "title": "【即時新聞】博通與美光領漲科技股，輝達(NVDA)由黑翻紅帶動那斯達克收高！",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOaHhyRldxcmpuZHgyRnhmZ2NocWNKTzFId3BjX1JabTlKQXhnS1V2WkZaY0c1ZldYbGJQWHVxdkdITGV4amNHNjBIZS13ZThRRjlWV2licVM4a0pJZTJpUkY3THFaRGc?oc=5",
+          "source": "CMoney",
+          "published_hkt": "12/01 18:35",
+          "related": [
+            "NVDA",
+            "MU",
+            "QQQ"
+          ]
+        },
+        {
+          "title": "《日股》AI助攻 日經6萬點失而復得/收漲0.47%",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTWY4enY3ZWNIdzl1YTRrUnUyYWpXdlpqdFhPTWZBTmp1dnllQVcwd3FROHVzQUJ6MkxGZXBBZFJoRzdxbmJvSlplbGdySGJEamJGX3hxVng2TXRaVHl1NWZtRHhuTG1weTdieHVLSTA3Y3VMYnIzYlZBcFlNRk5rbGM1Y0wxVlZNa1Y5T1BLNDkxdw?oc=5",
+          "source": "台視全球資訊網",
+          "published_hkt": "12/01 18:18",
           "related": [
             "^N225"
           ]
         },
         {
-          "title": "AI熱潮重燃　日股收紅",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVF9rTUdLZ3lRb2Z2QTRfWFo5cWo4TXlwcVNISW1aY0RROGRBdGVzQURKSVVMTVpoZ2ROY01scThMbzBrd1JHUnd0TjBxMnNPbmhjLUJqeGlucEx6dWRhQUJrakZGWGpGLVdyNFQtTElLLVhybm0wWHJNbWdDam0xOdIBX0FVX3lxTE5HUW5fMTFRSW5Xd01MWnBaSU9EVUJvQjhtclpUN3RjOS04MW1pajlzMHRaNjZhZmZtYnNkZU9KZHhGOXVLMWV3X2xVckpack1rSmYzRUR1VWdlUkl1VWVj?oc=5",
-          "source": "經濟日報",
-          "published_hkt": "11/30 15:12",
-          "related": []
-        },
-        {
-          "title": "日股：日經指數週一大漲1359.64點或2.32%，鎧俠、軟銀、三菱日聯金融股價靚",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU19nQmlDLVktNkFaUkRWdGFJMDRFRW1yZUY4WmtzTzVYUG5XaUl0TFVJR0hEQksxOWJEMVAtTktvcllPb3VscDJmVFQ4TEViRXpNZHNPeHJ4MlJaR0w1anB1a0ZQRU1xdGRjR1dadFJhN3JGT2VSd2k4TUlGTGVMVUhkejBDaGZy?oc=5",
-          "source": "富聯網",
-          "published_hkt": "11/30 14:54",
+          "title": "日股收盤／日經收漲0.47%揖斐電宣布擴產載板、領漲5.5%",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FMmlEQ1lLdHlSUjQ1NkNxOW5sNkZhZnZ6R3BLMHFwNVZQUi01cUxpYTN2OVdQQnZUeExYUkIxVWg1LXU3UEZUZXBsNjJKbXc?oc=5",
+          "source": "鉅亨網",
+          "published_hkt": "12/01 17:00",
           "related": [
             "^N225"
           ]
@@ -245,33 +251,30 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-01 11:39 HKT",
+    "updated_at": "2026-12-01 19:57 HKT",
     "news": [
       {
-        "title": "比特幣曾跌穿6萬美元｜Coinbase派定心丸：AI未威脅加密安全 CEO料已見週期底部、2030年上望40萬美元|香港經濟日報",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTW1Fd284azJfOVJDbC1vX09NcFk1WmM2RnpBSi1XVFZIOU9wMWtJZTJsRUlkaGJBTkJyeDF0ZEZMZkVkbmJWb3poeFFwdWo4d1plMDRGVVpOb05FWGRhYkY0YXF1aWpaU0lOci1rcUFCOEcxMjNkRHU5M2RENTBiVW9ITVRuNUZLOGhqY0xDZDk0NUZJUE5JQVlRRzhwQVV5LTQ4TlNn?oc=5",
-        "source": "香港經濟日報HKET",
-        "published_hkt": "12/01 11:11",
+        "title": "2026年12月1日區塊鏈24小時最新資訊鏈共識（鏈新聞）",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wbzc0RHdVNUxqNmRieTRreURuMWFEQlI1LUJIcWR0UWpVVGxieWZaYmdUaTA0RVVoUUtZemR0QjRSOWc3WV90LWF5ZUN2bFU?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/01 18:30",
+        "related": []
+      },
+      {
+        "title": "比特幣價格預測：11月ETF資金流出達到62億美元後，BTC承壓進入12月",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPN3RvYndGUFg2TEFUclV3QzRkSzV0SndlRXFWQ2tDZ3Z6clJWTFBVSEtvNnZkRy1JNFloYjJ3cjFGX0RzeEFjUG9WNVppMjJrYkp1Z0QyMUdwek54Q3plb3RDbHMzRXZVWjgtYkI5Nk0zU3pmODlDWTJaa2l0REtNYWJLQjNpVFlWT3ozem5qUnRVTUdXaVlOYmJxMHNIek5MRG9QMERZWmJReTdic3lJT1NIbDV1c1lfSXlqRmllNjZFb3dFV293S21vcTlxdXZpcjFrSUg3SEJaandnMXBFX3FXak5MUmRkMkE?oc=5",
+        "source": "FXStreet",
+        "published_hkt": "12/01 17:08",
         "related": [
           "BTC"
         ]
       },
       {
-        "title": "Anthropic 最新密碼研究到底破解了什麼？不用過度恐慌",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcElFdnc0S1FmWDhZemJPNWRJWE9iNE5ZWUhUTHJXQ1d4VlhjZWNVOWpFSEh2NHlaZWFVaTdiZ0VKWTluaDh4cGtTMldlbjBnOEtOczh1SDVlMFNJRVVSTTQwRTZKWXFOMGI5eWRMV2NRLWtHOHN2aXRVWUJJdDZkZDNDOXBqLXNreUxmejRzYm5QWlFOU19HTG00cHphTnltV3FXWg?oc=5",
-        "source": "動區動趨",
-        "published_hkt": "12/01 10:47",
+        "title": "加密貨幣暴跌重創“囤幣”企業十大數字資產儲備公司浮虧達360億美元商業模式遭遇嚴峻考驗作者智通財經",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94MlZxa1ctamlYNXVrclA2YmhTbXBxRlRab1Z2LWc5Tnhtb2hUdEhWLUZqa2dpbUxPOUh6VzRCeTFvTndMRUNoYjg5OEpQRFNSR3NONm82bFI2dHJzM05MRlo4WXJxSnBPWUpLQ25Bb2g?oc=5",
+        "source": "Investing.com 香港 - 股市報價& 財經新聞",
+        "published_hkt": "12/01 16:12",
         "related": []
-      },
-      {
-        "title": "Anthropic傳出密碼學重大突破！專家：比特幣、以太坊暫未受威脅",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdXZweDdyRXc0S2RQSnIzMWF3Sm9iUWpjQmMyVnJlQTl2MDU2Q29jeGdWT3hnVDk5bVVqRFJ6WTQ0LXJrMExUMk9Kc1FIUG8ydW1hYU9LcXhEWnAyUEFHNzNTT3Vqa0tDM2pSOFNvOG0ySW9YX0dpR0lNaTF2VVFrbUtNZXh3VVkzY0w3Q2d1NEFFZWZlTFhr?oc=5",
-        "source": "加密城市CryptoCity",
-        "published_hkt": "12/01 10:02",
-        "related": [
-          "BTC",
-          "ETH"
-        ]
       }
     ]
   }

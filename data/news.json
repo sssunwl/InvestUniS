@@ -32,27 +32,27 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-11-30 12:20 HKT",
+      "updated_at": "2026-12-01 11:39 HKT",
       "news": [
         {
-          "title": "華爾街將迎23小時交易 玉山證券祭手續費優惠 搶攻複委託商機",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51NFFha2Fpa3lBYmxOMWN1amlXMDVFRWo1LW9raWY0WV9EVlFrb19oUHRlMzRBY3Fqa3NaYTRKOWw3dkFpWmY4WDhvXzlvbUJzUXc?oc=5",
-          "source": "蕃新聞",
-          "published_hkt": "11/30 12:04",
+          "title": "華爾街自2008年來最慘11月反彈 AI泡沫與Fed疑慮仍揮之不去",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIb0NMY2dWVUR3Y2tIXzdKQ05RSFRzQ0pFWW1lc0RPRXF2WmRkendZMk9jT2VsTmhmMHFRZTktLXc3ZnFGUEtiNk1Hcw?oc=5",
+          "source": "鉅亨網",
+          "published_hkt": "12/01 11:30",
           "related": []
         },
         {
-          "title": "AI 回報堪憂 全球股票基金失血創 14 個月新高",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc3ZWYXI5cUM1YWhQNGRuM0hVM3lGVG5sRktkLUduUUIzMnlYeFg4Z3Z4Y1ZNZEJOWjUxOHh0SVlqME5hQThSQmRqQUpXS1hqSTZTdm0wRmJabFNVSHZYT3dZRlBzdzRYTzVmNzBpQlc1MVZiVEFHNHhPeHpVR1VxUE84anNIaG9iR2VhNzN6UjUxRFlSTTAwUQ?oc=5",
-          "source": "TechNews 科技新報",
-          "published_hkt": "11/30 11:33",
-          "related": []
-        },
-        {
-          "title": "華爾街將迎23小時交易 玉山證券祭手續費優惠 搶攻複委託商機",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DYzVCQi1JYWEtdmFrMll4RzJsSUFzNWVBalNtbFE2MjlXcnNLaHNXeUJzWTNTWFhuN0xMLW45elFuTVd0ZzVpZWNfdXpBYTZm0gFWQVVfeXFMT2J3VXFBVlJuNUF5WmdCQ09IMUZpelRuYk80bU45VE5IT1pSY2xHSi05U0FZQjVqVzVuZ1NZbXRoVVc5QjZ2blFkUzBrSFAtaXlJbUVmRUE?oc=5",
+          "title": "整理包／美股23小時連續交易本周日上路！對照台灣幾點開盤Q&A一次看| 全球財經| 全球",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YeVU0eXd6OTBNbmppa0FXLTdqRFk2bkJ2T2YxQmNxU1lUdkdLSWVweFNWV3ZWMnNLMTE1SmFNU1U2X29BdjVBVE9SMVlWR2dQ?oc=5",
           "source": "UDN",
-          "published_hkt": "11/30 11:28",
+          "published_hkt": "12/01 11:15",
+          "related": []
+        },
+        {
+          "title": "美股觸底有譜？艾克曼：Fed 會後股市反攻有望",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb0t3LTBnSGoyWG9TYUFzX0RKa2xhc1BpTEVwcG93ZzdwekJiMDZqZkpQd2dsekV6cVNkRVp4N2o0ZVVhb044eDhTZ0YwWHNiclpNSWNzVFpTMW1zRGVVbmZxUWFTeVhDR0g3UjVycE9nM1pGQWN3ZkM1VTF2NDFPcEFpNmdmekxpSHNJbndWeWxVRXloMDczY0dn?oc=5",
+          "source": "TechNews 科技新報",
+          "published_hkt": "12/01 10:37",
           "related": []
         }
       ]
@@ -245,35 +245,32 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-01 05:33 HKT",
+    "updated_at": "2026-12-01 11:39 HKT",
     "news": [
       {
-        "title": "Anthropic的Claude發現密碼學重大突破，但研究人員表示比特幣和以太坊依然安全",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQblU0eHRpLXZSVlFCZ0JBUm92R0NKTW9YOGt5ZHVEU3Z2WmFyX1p2djlQc1lnWTZDN2otdEJyOEMyeS14dnFnMU1aZ3hrNzR5cEpYTXVmTTN4V3EwbDZtanZCd0liUTdsWmQtVXlPNEk5b3BnY1VlNENxMU16d0NIX3JycFlacGVfYnJmZTBEdm4wem5mbTlOaW91RUhLZmZ0Y3U2NVN3VDJTbTFoNWw1VXVKNDJOWXpXcEEzdWdIQUdoTkhaODJEQQ?oc=5",
-        "source": "Moomoo",
-        "published_hkt": "12/01 04:38",
-        "related": [
-          "BTC",
-          "ETH"
-        ]
-      },
-      {
-        "title": "加密貨幣價格預測：XRP、比特幣和加密貨幣——11月30日美國盤綜述",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWURTazlibVBXMUlSbmItUjN0bzAwTVRsMDFKZFEyZTY4bmFGck9PQm15cURHdENXMkhmMzlPa2Ria2tHbjRHUkxSZUt2Vl80a3FqcWxJN0d1dHI3UVk2YUhUMzlOcTJjUDJiNWlQT3VTdzZYNHQxVXZrejlaRUVEejJ0UWNrNEdkSUxfdmNZQkI2MkVRY0RVVXVkQXkxT0NfY25LRHEwSGlrSUtwVV9KcllvRmFOeWI4RFI0YWJ1Z3oyYS01eVNNU2FHUkZpdnV4MlZHOHMyU0hRbmp2VVduQ05LNjhmck1W?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/01 01:53",
+        "title": "比特幣曾跌穿6萬美元｜Coinbase派定心丸：AI未威脅加密安全 CEO料已見週期底部、2030年上望40萬美元|香港經濟日報",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTW1Fd284azJfOVJDbC1vX09NcFk1WmM2RnpBSi1XVFZIOU9wMWtJZTJsRUlkaGJBTkJyeDF0ZEZMZkVkbmJWb3poeFFwdWo4d1plMDRGVVpOb05FWGRhYkY0YXF1aWpaU0lOci1rcUFCOEcxMjNkRHU5M2RENTBiVW9ITVRuNUZLOGhqY0xDZDk0NUZJUE5JQVlRRzhwQVV5LTQ4TlNn?oc=5",
+        "source": "香港經濟日報HKET",
+        "published_hkt": "12/01 11:11",
         "related": [
           "BTC"
         ]
       },
       {
-        "title": "美股週一盤中三大指數走揚！那指漲 0.77% 領軍，美光大漲 6.67% 與輝達走勢分歧",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTU1T1J1YS1fRGd5TWVfbWZvU1hMZXRjWm9vX20zbWJlWUs3cDU5Qk5sZGU2WERJb25oSWc1X3lEQ0hHWllzdVdkTFZSd21pVERlM3dmYUVwQlBzYTk0eEZYQ0hOQUZvTmgxQjlKUmxzOVVNaU9sVGtkdXV6LVlIV1FRNWlHczR0SDZN?oc=5",
+        "title": "Anthropic 最新密碼研究到底破解了什麼？不用過度恐慌",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcElFdnc0S1FmWDhZemJPNWRJWE9iNE5ZWUhUTHJXQ1d4VlhjZWNVOWpFSEh2NHlaZWFVaTdiZ0VKWTluaDh4cGtTMldlbjBnOEtOczh1SDVlMFNJRVVSTTQwRTZKWXFOMGI5eWRMV2NRLWtHOHN2aXRVWUJJdDZkZDNDOXBqLXNreUxmejRzYm5QWlFOU19HTG00cHphTnltV3FXWg?oc=5",
         "source": "動區動趨",
-        "published_hkt": "12/01 00:06",
+        "published_hkt": "12/01 10:47",
+        "related": []
+      },
+      {
+        "title": "Anthropic傳出密碼學重大突破！專家：比特幣、以太坊暫未受威脅",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdXZweDdyRXc0S2RQSnIzMWF3Sm9iUWpjQmMyVnJlQTl2MDU2Q29jeGdWT3hnVDk5bVVqRFJ6WTQ0LXJrMExUMk9Kc1FIUG8ydW1hYU9LcXhEWnAyUEFHNzNTT3Vqa0tDM2pSOFNvOG0ySW9YX0dpR0lNaTF2VVFrbUtNZXh3VVkzY0w3Q2d1NEFFZWZlTFhr?oc=5",
+        "source": "加密城市CryptoCity",
+        "published_hkt": "12/01 10:02",
         "related": [
-          "NVDA",
-          "MU"
+          "BTC",
+          "ETH"
         ]
       }
     ]

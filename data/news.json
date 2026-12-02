@@ -32,33 +32,31 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-02 09:49 HKT",
+      "updated_at": "2026-12-02 11:43 HKT",
       "news": [
         {
-          "title": "《美股》輝達、Anthropic等AI股衝 費半、那指嗨-新聞內容-基金",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY0hsMUlaRUtnUFlxN1FkM0dCaTE1Q0VIQ0czM1lYb2dSLVFnUXI4X2hpenFoV0JsRllBa2sxUTU2THFRWU9iejRxamV6akNtcExUejVVMzVRTW5GdFl2SWhuOWlfVTRYaXczcGVkUkFGalhQYU1zXzUyQzJCWWxtcUtRSF9pLURMZ2lTZzYzSlE?oc=5",
-          "source": "MoneyDJ",
-          "published_hkt": "12/02 07:13",
+          "title": "Marvell 說專用 UALink 交換器沒市場了，Astera Labs（ALAB）會受影響嗎？",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OVVR0WTdFcG40bThVVlM1TmI0dm1QbkE3cm9iQkVLVmt1Q3hES202U184eG1lTHcyX05obFVVMHdya3hSWHhTYi1HNEtiVko5SER4azlLSkdaczFmYmJockx1a2M2Zw?oc=5",
+          "source": "口袋證券",
+          "published_hkt": "12/02 11:04",
+          "related": []
+        },
+        {
+          "title": "黃仁勳被「拷問」、川普喊話國會：快讓他回歸工作，干預輝達「阻止了市場崩盤」",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9NUU84b3JxSk15REs2aXhkRFZMelFHUzRvSHZlX3hMWlJZNUJPTS1TM3dBZjFYZXZuenpyRDE1dUZENEJ4UkFVcA?oc=5",
+          "source": "鉅亨號",
+          "published_hkt": "12/02 10:51",
           "related": [
             "NVDA"
           ]
         },
         {
-          "title": "美股AI反彈！英偉達領軍收高 三大指數回穩 市場信心回暖",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzJfa2ZGMlNNUjJPbjFoZGFGYmJkMlp2SEtwazZjQ1VwVFo1YjFJX09fQ2IydHNNZFZIVmtyVGlRSjJMcmE1ZlZycEl6SmctT3BaSDc3MkQwbTR0emZZb3dTMkRiZVVKdHRrZGVreC02bVl5QVk4RGlMdExrTFhyMGEwdzhJX09CZzhvclZR?oc=5",
-          "source": "CMoney投資網誌",
-          "published_hkt": "12/02 05:55",
+          "title": "美股強勢反彈，比特幣為何掉隊？12 月加息前的跨資產市場覆盤",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUXhvVndWUlNXX2ZtVmpxVnhMSWQ4eGF3U0lZWTBWN0tYZTUxTlptUERKMDVKelpLcXRJUHA2VkJMeFdSaGNnLTJvOURnN2xlQ2lkSl9KaHlzSFd4Si1BQ3ROTFUtaFc0Y3ROWE5nUUZtdEQwaEg3cWN3b1VSU3Q3T0w4T1U5TVh4?oc=5",
+          "source": "深潮TechFlow",
+          "published_hkt": "12/02 10:35",
           "related": [
-            "NVDA"
-          ]
-        },
-        {
-          "title": "【即時新聞】這 2 檔美股創辦人惹議！輝達(NVDA)與Lululemon(LULU)面臨折價風險，投資人無辜遭殃",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUlJKVHg5bHhVZm1WU0ZlOXBqaDdhazhCZnpLYnp0T0ZBODJKbW9XbmxOMjRDQy0zUDZ4S3I1RHBKVnNRcl93QjAtX25JTXZzREhGSFJ2WjdESzBFeUV2bGx4X0dyZGY5eHJSQzlxYWpzOGhFaVZFRWxIOTV1a3FqNFdCRDZjeUlrd1BnNl95Yks?oc=5",
-          "source": "CMoney投資網誌",
-          "published_hkt": "12/02 05:01",
-          "related": [
-            "NVDA"
+            "BTC"
           ]
         }
       ]
@@ -257,8 +255,15 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-02 09:49 HKT",
+    "updated_at": "2026-12-02 11:43 HKT",
     "news": [
+      {
+        "title": "Anthropic 量子研究恐威脅加密貨幣？Coinbase 與 Bitget 齊發聲：不構成迫切威脅",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTVsUVZVdV9Sb0NQWG4yV281b2UyYWhRdnU5MUVJWGZrWGlGbHIwNFZpTkJHVHdyOUlNM3h1NHc4NzRJQkZKT0VvQk5VYVNhU2JFOEtTSE9rX0hXR01nV2ZQa1cteTFFeUU5WVJKbFdNSGJVVU15RnJXUWJfOWdrQVM1MDBEODJvSUhQOWRKdUJsRXZSSG5EUk56Ync?oc=5",
+        "source": "桑幣區識 Zombit",
+        "published_hkt": "12/02 11:40",
+        "related": []
+      },
       {
         "title": "加密總市值摜破 52 週低點！一年縮水三成，比特幣獨扛五成五",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQODlfcGw0cEJzQTNDTF9MTDlNdGYwcTRqUFpaUV9KMEdUTjFIc3puYnJ5N1A4QmtBTDAtYUlMVVcxdWRpbE83NE1kMzNUa3lESmNSSE1kT2owSlRxOFZtT24tZ2lhLUlFbndSd2dza1MwWVFURWFVb2p4VGFaczRkczRkVlJQTVV3ek1kTWVQV1pKdjR4anN4SFlMYw?oc=5",
@@ -277,13 +282,6 @@
           "BTC",
           "ETH"
         ]
-      },
-      {
-        "title": "美國加密貨幣現貨 ETF 11月失血近 79 億美元創紀錄",
-        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPbVE2OHB6ek9zVWdLMnA3QU1uTnhIU3FqU1hHbnZEeTYzTjM0Ql93Vm03alM2TFM0QTNMNVd2ajlnZXR2UnpzdHNjMzdkZ1BWRDB1SndSMExxSFMzdnEza3AxVkRqbWtST2RuenVUVUhfR0hKYW54LW8zM2Z1dmVOUEFOcW5vVXpqUWR1Sm1DeGEydHpvaGl5bkhIUDV0N2kxRkxoUktWbnd1d0taT1pkZXpmb3VqSl9wekdWc2gzZm4xcEltNXdQVEc5VlhVTTJnNV80Z09hLURLWW8wQ0NEb1A3RXJuMjNFR05USlhQdXdXMXJKUEhscXJESE5Pa3dfYWdPMVBCaVA5ZzZEWVpkbnNrYXduRnB2RV9aeU02VDJRQjNZWmp5cGpsOWVsQQ?oc=5",
-        "source": "LIFE 生活網",
-        "published_hkt": "12/02 06:52",
-        "related": []
       }
     ]
   }

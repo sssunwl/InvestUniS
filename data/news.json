@@ -32,28 +32,34 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-01 11:39 HKT",
+      "updated_at": "2026-12-02 09:49 HKT",
       "news": [
         {
-          "title": "華爾街自2008年來最慘11月反彈 AI泡沫與Fed疑慮仍揮之不去",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIb0NMY2dWVUR3Y2tIXzdKQ05RSFRzQ0pFWW1lc0RPRXF2WmRkendZMk9jT2VsTmhmMHFRZTktLXc3ZnFGUEtiNk1Hcw?oc=5",
-          "source": "鉅亨網",
-          "published_hkt": "12/01 11:30",
-          "related": []
+          "title": "《美股》輝達、Anthropic等AI股衝 費半、那指嗨-新聞內容-基金",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY0hsMUlaRUtnUFlxN1FkM0dCaTE1Q0VIQ0czM1lYb2dSLVFnUXI4X2hpenFoV0JsRllBa2sxUTU2THFRWU9iejRxamV6akNtcExUejVVMzVRTW5GdFl2SWhuOWlfVTRYaXczcGVkUkFGalhQYU1zXzUyQzJCWWxtcUtRSF9pLURMZ2lTZzYzSlE?oc=5",
+          "source": "MoneyDJ",
+          "published_hkt": "12/02 07:13",
+          "related": [
+            "NVDA"
+          ]
         },
         {
-          "title": "整理包／美股23小時連續交易本周日上路！對照台灣幾點開盤Q&A一次看| 全球財經| 全球",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YeVU0eXd6OTBNbmppa0FXLTdqRFk2bkJ2T2YxQmNxU1lUdkdLSWVweFNWV3ZWMnNLMTE1SmFNU1U2X29BdjVBVE9SMVlWR2dQ?oc=5",
-          "source": "UDN",
-          "published_hkt": "12/01 11:15",
-          "related": []
+          "title": "美股AI反彈！英偉達領軍收高 三大指數回穩 市場信心回暖",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzJfa2ZGMlNNUjJPbjFoZGFGYmJkMlp2SEtwazZjQ1VwVFo1YjFJX09fQ2IydHNNZFZIVmtyVGlRSjJMcmE1ZlZycEl6SmctT3BaSDc3MkQwbTR0emZZb3dTMkRiZVVKdHRrZGVreC02bVl5QVk4RGlMdExrTFhyMGEwdzhJX09CZzhvclZR?oc=5",
+          "source": "CMoney投資網誌",
+          "published_hkt": "12/02 05:55",
+          "related": [
+            "NVDA"
+          ]
         },
         {
-          "title": "美股觸底有譜？艾克曼：Fed 會後股市反攻有望",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb0t3LTBnSGoyWG9TYUFzX0RKa2xhc1BpTEVwcG93ZzdwekJiMDZqZkpQd2dsekV6cVNkRVp4N2o0ZVVhb044eDhTZ0YwWHNiclpNSWNzVFpTMW1zRGVVbmZxUWFTeVhDR0g3UjVycE9nM1pGQWN3ZkM1VTF2NDFPcEFpNmdmekxpSHNJbndWeWxVRXloMDczY0dn?oc=5",
-          "source": "TechNews 科技新報",
-          "published_hkt": "12/01 10:37",
-          "related": []
+          "title": "【即時新聞】這 2 檔美股創辦人惹議！輝達(NVDA)與Lululemon(LULU)面臨折價風險，投資人無辜遭殃",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUlJKVHg5bHhVZm1WU0ZlOXBqaDdhazhCZnpLYnp0T0ZBODJKbW9XbmxOMjRDQy0zUDZ4S3I1RHBKVnNRcl93QjAtX25JTXZzREhGSFJ2WjdESzBFeUV2bGx4X0dyZGY5eHJSQzlxYWpzOGhFaVZFRWxIOTV1a3FqNFdCRDZjeUlrd1BnNl95Yks?oc=5",
+          "source": "CMoney投資網誌",
+          "published_hkt": "12/02 05:01",
+          "related": [
+            "NVDA"
+          ]
         }
       ]
     }
@@ -251,33 +257,32 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-02 00:56 HKT",
+    "updated_at": "2026-12-02 09:49 HKT",
     "news": [
       {
-        "title": "Coinbase表示，Anthropic的後量子安全算法研究並未破解比特幣或以太坊",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdnk4dmxlYzlTWnVZZ1AxdmNIeDZhb1hMRzhKZEdnWVVkRUdOV1NUa3k5YS15eVJOVkRueEdkaVhlb3JDT1d4WVVpZS1KLU1CR1hKQm1zODBwa2pQQlRsVTlMV3Vrb09lendhM0dhQkxlR2JQV3Q1YUdvT19qVy0tYUdFX3FQTm5tR01xZHBEMFpKMF81akpYUXo0VHVEb2k1TG1VU2tvWllaLVhTYVdTV2JoOEM4aVFSQ3VYTA?oc=5",
-        "source": "Moomoo",
-        "published_hkt": "12/02 00:16",
+        "title": "加密總市值摜破 52 週低點！一年縮水三成，比特幣獨扛五成五",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQODlfcGw0cEJzQTNDTF9MTDlNdGYwcTRqUFpaUV9KMEdUTjFIc3puYnJ5N1A4QmtBTDAtYUlMVVcxdWRpbE83NE1kMzNUa3lESmNSSE1kT2owSlRxOFZtT24tZ2lhLUlFbndSd2dza1MwWVFURWFVb2p4VGFaczRkczRkVlJQTVV3ek1kTWVQV1pKdjR4anN4SFlMYw?oc=5",
+        "source": "動區動趨",
+        "published_hkt": "12/02 09:27",
+        "related": [
+          "BTC"
+        ]
+      },
+      {
+        "title": "比特幣跌破6萬鎂、以太坊回1650！美股AI反彈漲，恐慌指數「持平12」極度恐懼",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOFhBR1h6M1VFMmNLRXdtX1VrZzk2R1Vnd0N0VWo4Y3BITDhxYzBoZ0xIam5WOGNmRzh2SHdMbU1ySVZVbE4tOHdHc2daNjh3LUNIeTRlRjZ5RDd6UGZoSE1jYmN5X3lrSVV0WnBDQzdjWWtxWHBPXzdhaHBiMmhIb29RVTRhaGNF?oc=5",
+        "source": "動區動趨",
+        "published_hkt": "12/02 09:18",
         "related": [
           "BTC",
           "ETH"
         ]
       },
       {
-        "title": "Coinbase表示，Anthropic的後量子安全算法研究並未破解比特幣或以太坊",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTXdPOFNWaGdONjlwM0JHaEJJMklYQW9jejBmQWRULTNONlBiVnZmbE5LTHVVTlp2aC1LSVVtem1hYVc2RXp6YXFITlpfNkpyVTlrVFZMWWptYndpUlkwcWV0QVpTMXAxX282NWNHd29oT3VpazViMXhtZ0RTMHE0M3JiVGw2Z1dIaG9lSFlDdVVoM1lpQTlRTk0ya0JFMER5M0pXLTZCNnlueGNnNy1leENVNnQ?oc=5",
-        "source": "富途牛牛",
-        "published_hkt": "12/02 00:16",
-        "related": [
-          "BTC",
-          "ETH"
-        ]
-      },
-      {
-        "title": "Coinbase解讀Anthropic量子研究對加密貨幣的影",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UZ0JnU19xaGgwMzY0ZExhNk1DTWxYMWZQWjBFeHY0SWFnek5yQVhsTlBHckhtOUJ4ZUVpcUM3N2xFWHZjajRDZ2tJTUp0dG1VYjJDb0ZWc1A4Y1cz?oc=5",
-        "source": "Moomoo",
-        "published_hkt": "12/01 23:59",
+        "title": "美國加密貨幣現貨 ETF 11月失血近 79 億美元創紀錄",
+        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPbVE2OHB6ek9zVWdLMnA3QU1uTnhIU3FqU1hHbnZEeTYzTjM0Ql93Vm03alM2TFM0QTNMNVd2ajlnZXR2UnpzdHNjMzdkZ1BWRDB1SndSMExxSFMzdnEza3AxVkRqbWtST2RuenVUVUhfR0hKYW54LW8zM2Z1dmVOUEFOcW5vVXpqUWR1Sm1DeGEydHpvaGl5bkhIUDV0N2kxRkxoUktWbnd1d0taT1pkZXpmb3VqSl9wekdWc2gzZm4xcEltNXdQVEc5VlhVTTJnNV80Z09hLURLWW8wQ0NEb1A3RXJuMjNFR05USlhQdXdXMXJKUEhscXJESE5Pa3dfYWdPMVBCaVA5ZzZEWVpkbnNrYXduRnB2RV9aeU02VDJRQjNZWmp5cGpsOWVsQQ?oc=5",
+        "source": "LIFE 生活網",
+        "published_hkt": "12/02 06:52",
         "related": []
       }
     ]

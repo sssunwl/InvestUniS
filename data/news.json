@@ -249,34 +249,30 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-02 19:39 HKT",
+    "updated_at": "2026-12-03 02:18 HKT",
     "news": [
       {
-        "title": "如果AI攻破比特幣的SHA-256怎麼辦？中本聰早有預案",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yY0UyQ0FMZGhlNFQ4MFJiNms5bzZRV3dEN2YzTmtBRXJYMUQ2elF4X3dRNTBmeThjaEJxcjdzS1BQUU1FN3N0VnFrY3pCbHM?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/02 13:30",
-        "related": [
-          "BTC"
-        ]
+        "title": "如何安全購買 Monad（MON）加密貨幣",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMkczTXZ6aGpENjh4VGJMVjZneGJIYk16eVpuOXdEM0V0RDRJekxKYmRMdGxWSm1aQ0ZlN2tEclEtOTg2cU1tWUhVTjk3dnd5WkJqT25BeGxhVWJZOXhRRG9DM1h0aVFIRExkNDF5VWREUlQzNjJzcFVid3lvWVNZNkd6Zkk2bkxhdDJ0TWdtZEVMQQ?oc=5",
+        "source": "OneBullEx",
+        "published_hkt": "12/02 23:44",
+        "related": []
       },
       {
-        "title": "CFTC数据：杠杆基金大幅削减CME比特币和以太坊空头头寸，基差交易正在平仓",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2TkRVV19odUlOVHBHSFNrNUVXbDVFM0ltazR1MHVaTUFlY1ZId0tYRlZOVFFnaXJXYzdqZjYwVnA0QzFQX0p5N0tyakpld0FfMXNGRXJ5TGlBT2d6dkFjTmZldWV6UQ?oc=5",
-        "source": "TradingView",
-        "published_hkt": "12/02 13:25",
+        "title": "Monad 在不放棄以太坊開發者工具的情況下解決 EVM 吞吐量限制",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZDlpMmw3UmhJU1V1QWxHNDhYSG4tdWE4MzdQRDFDQlFFM2lZOE1zWEV4Q2J1aWxJWFhUSXliWGI3TmpBT1N1VGlwU0RfLWh5UEdHOVo4R3pMcUZlekl2NnZWbDBwcWVQVnFzS3B1NmYyYUN1b2NMRTFyUVJteW56X09MOA?oc=5",
+        "source": "OneBullEx",
+        "published_hkt": "12/02 23:44",
         "related": [
           "ETH"
         ]
       },
       {
-        "title": "主要加密貨幣行情，比特幣升0.63%",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMkZoeTAtQXVzUHlqSmZpVlJ1MXU3dU9CQzItYjUxLTBnYW82cFRLU2NqdHJoU1RPbU01WDhkWkpzdUpKU2JiRnhkRWV5YXcwM2R5RXZFcjlqQk0tZ2kyc2kzSjQ4OFQyRmJ5emgybHZxeVhWY1FYSHFtSjhCRy1NcWVBNm92Qzg1R0IzcDBGSkVRb3ltU3VWOHNzV1gxRlpm?oc=5",
-        "source": "etnet 經濟通",
-        "published_hkt": "12/02 12:12",
-        "related": [
-          "BTC"
-        ]
+        "title": "ElizaOS 代表向去中心化 AI 交易基礎設施的轉變",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcF9UMWlZel93WURyTmlNblNlckxuTkVwNkd4NnlacmRTSVdWM19xMDloM0lLcWt2WWhWUjJvSEY4N3dDTDdRcEJEMnZCQno3WDE2aGt6UUxCWEt4Q2xvNk4ybVFXYkxSNFVMYnUzcWRaTmEtamtiMm4wa3Z2amR3blhsaVRRcm1iT0d0YzlqMklIV2ZMeENadW11VVkxT3hPU0t0SGI4RDJoNXBQeXc?oc=5",
+        "source": "OneBullEx",
+        "published_hkt": "12/02 23:44",
+        "related": []
       }
     ]
   }

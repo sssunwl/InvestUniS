@@ -255,33 +255,32 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-02 11:43 HKT",
+    "updated_at": "2026-12-02 13:57 HKT",
     "news": [
       {
-        "title": "Anthropic 量子研究恐威脅加密貨幣？Coinbase 與 Bitget 齊發聲：不構成迫切威脅",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTVsUVZVdV9Sb0NQWG4yV281b2UyYWhRdnU5MUVJWGZrWGlGbHIwNFZpTkJHVHdyOUlNM3h1NHc4NzRJQkZKT0VvQk5VYVNhU2JFOEtTSE9rX0hXR01nV2ZQa1cteTFFeUU5WVJKbFdNSGJVVU15RnJXUWJfOWdrQVM1MDBEODJvSUhQOWRKdUJsRXZSSG5EUk56Ync?oc=5",
-        "source": "桑幣區識 Zombit",
-        "published_hkt": "12/02 11:40",
-        "related": []
+        "title": "CFTC数据：杠杆基金大幅削减CME比特币和以太坊空头头寸，基差交易正在平仓",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2TkRVV19odUlOVHBHSFNrNUVXbDVFM0ltazR1MHVaTUFlY1ZId0tYRlZOVFFnaXJXYzdqZjYwVnA0QzFQX0p5N0tyakpld0FfMXNGRXJ5TGlBT2d6dkFjTmZldWV6UQ?oc=5",
+        "source": "TradingView",
+        "published_hkt": "12/02 13:25",
+        "related": [
+          "ETH"
+        ]
       },
       {
-        "title": "加密總市值摜破 52 週低點！一年縮水三成，比特幣獨扛五成五",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQODlfcGw0cEJzQTNDTF9MTDlNdGYwcTRqUFpaUV9KMEdUTjFIc3puYnJ5N1A4QmtBTDAtYUlMVVcxdWRpbE83NE1kMzNUa3lESmNSSE1kT2owSlRxOFZtT24tZ2lhLUlFbndSd2dza1MwWVFURWFVb2p4VGFaczRkczRkVlJQTVV3ek1kTWVQV1pKdjR4anN4SFlMYw?oc=5",
-        "source": "動區動趨",
-        "published_hkt": "12/02 09:27",
+        "title": "主要加密貨幣行情，比特幣升0.07%",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTXFiY0hzUGtvQzhXUFRLb09wRVFEMURPREE1TGdhWjR4eFFqWWNjR2FQY3hhS05GUTlmT2drT3h2dVVIblF2WjBuckV0UUdnQXNudlFSaDRFZlFCa0dEaTVaOUxzZVhDNTAyZnYzRkdGaE1zekFBUWhsMmxjTVVLWll0aHZvOGtTY0U4ZHZaY0hFSXVZZUk3RnlKNk01UVZm?oc=5",
+        "source": "etnet 經濟通",
+        "published_hkt": "12/02 12:12",
         "related": [
           "BTC"
         ]
       },
       {
-        "title": "比特幣跌破6萬鎂、以太坊回1650！美股AI反彈漲，恐慌指數「持平12」極度恐懼",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOFhBR1h6M1VFMmNLRXdtX1VrZzk2R1Vnd0N0VWo4Y3BITDhxYzBoZ0xIam5WOGNmRzh2SHdMbU1ySVZVbE4tOHdHc2daNjh3LUNIeTRlRjZ5RDd6UGZoSE1jYmN5X3lrSVV0WnBDQzdjWWtxWHBPXzdhaHBiMmhIb29RVTRhaGNF?oc=5",
-        "source": "動區動趨",
-        "published_hkt": "12/02 09:18",
-        "related": [
-          "BTC",
-          "ETH"
-        ]
+        "title": "Solana六年價格表現紀錄預示年末前需保持謹慎",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUEp0TVZ2Rm52ZEZyZnEzN0U4LVk2Q0VtX1NfTTdHQXluT3VqbXV0cmtzVUZnRy1hMy04VGljNVp4WUswLTB0VHB0TzhaY0draXZ2eW00d1pZcmlMenZPV0ZmRWZ6NVF1eWZLS1o0cHJ5TjZqeXAyOUUteVdHaUtiM1E1eV9EWkFfck91eEFqenlFa2Q3c2c2VUpNaFZiZjVVdHlXM0dranczYnFpM0VvZEwzZlV3OTRyQlZPVi15a0lGY0ZjOVYwc0NLZzJrenR2M0VzdFItNi1RWDNNMXc?oc=5",
+        "source": "FXStreet",
+        "published_hkt": "12/02 12:01",
+        "related": []
       }
     ]
   }

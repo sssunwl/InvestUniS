@@ -158,34 +158,33 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-02 19:39 HKT",
+      "updated_at": "2026-12-03 14:45 HKT",
       "news": [
         {
-          "title": "TWA00 加權指數- 美議員爆： 黃仁勳改口承認悉知晶片轉運中國跟川普說的不... - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01QjQ2Q3VMZVVzSkpNNkRnSEc4RVFHR1hZQ2Jac0J3c21TRkU3aU5xbUFKYnJjYmdSMkJ6enRZVEM2b2FPSGJnSmZZcDZWNmwzNkxQSkRWRTg?oc=5",
+          "title": "TWA00 加權指數- Buy-and-Hold：無視市場雜音，明年股息值得期待- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LeHI4OU5PYmlTN3hKcGl5SHhoSzA0bXFmWnNRdjE1d2Rwb0pGYkNnM3k1SnhGUnBibk15OXNOalc3S1hZbVN1VGNZMzIwX1Vtdm1yX1J6d0Y?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/02 19:27",
+          "published_hkt": "12/03 14:07",
           "related": [
             "^TWII"
           ]
         },
         {
-          "title": "TWA00 加權指數- 加入Fanbar將會有語音直播！12/3 - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lSEVVaEJTNGJzX3hLTEw3bWZ4eWFKUHZ4Mk9lMkZsMzBEY29uamE5OTdGRGZoWk1WeXdQN09uM0lQNEI5cWZMNU5nOENUQnAzdy05Q1g0SEM?oc=5",
-          "source": "CMoney",
-          "published_hkt": "12/02 19:14",
+          "title": "台股強彈近800點！加權指數收4萬2043點　台積電漲5元",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtUDFrbU1jZ2wxT3hSWFl6Z0tYNW11anpUTmtObVRoV1hlSllFQVFWS1haTm50N1RpV1dUTEQ0dzBzNmFoSk8zTmRIaGbSAVJBVV95cUxPRGJGU1o2eVFGYklDWEl1WEd0REtjOVNqbFN5dXRTd0lIS214TG1MWkR3Z2VXTGFKYXNxTTl1QlpZUVNzMGgwOWVYWmszbzFNU1pB?oc=5",
+          "source": "NOWnews今日新聞",
+          "published_hkt": "12/03 13:47",
           "related": [
+            "TSM",
             "^TWII"
           ]
         },
         {
-          "title": "TWA00 加權指數- 黃仁勳赴聽證會免驚！多頭總司令張錫喊台股落入委屈價2027 年拚6 萬 - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3dWlwODdLQ0FLbDRnWFh1Qk9zRHVpR2s0OC1QVjJDRXlGVDVobkdtWEE3X3JncjJDalNsSGZtQVZGWHBBMFl4aHREa0xIRmVJUVdRS1psU1A?oc=5",
-          "source": "CMoney",
-          "published_hkt": "12/02 18:58",
-          "related": [
-            "^TWII"
-          ]
+          "title": "台股盤中／黑翻紅一度大漲逾900點 台達電漲停、被動元件強漲",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WOF9VOHdYaUw1dDlhNkZUY2lwY3NHbnFIVzJRVC1xZ0RCZ0Z6VnNJazI5dEp0RndWWGdDWW40UjZndkxEbHZnaXgxUjBQVWM?oc=5",
+          "source": "TVBS新聞",
+          "published_hkt": "12/03 13:42",
+          "related": []
         }
       ]
     }
@@ -249,31 +248,30 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-03 06:18 HKT",
+    "updated_at": "2026-12-03 14:45 HKT",
     "news": [
       {
-        "title": "比特幣熊市逾400天創史上最長紀錄 跌幅僅五成遠比過去溫和",
-        "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOa1FCVEZ4cEdDaHVUM2QtU3kzWHFFZVFWVnZNUlRsdTlvTUNqOUZvb212TUR0dHdiQ25yNWVXVjRXTzlxRXlvUm12S1E0YnRON3dUMDNMZHVfZFN6aE1mYXA2R09abU9kakw4T29FSFZSaHoxZkRKRGNjeUxkdVRKMms0WTlSa3NHUG9hbHhmWTdPR0dHRzIwUUJwYkppVGdtY21qS251UjhvZVptOGxOTHhURDhLbWMzTG81YThxSFdxV0FPbTlBSFRKdHB1Z2xoTmZJY3pSSmhXOTdFVFpCR04xcl9TYWpmZ2NvYjNnYVFMOHUyX1hGSnhGSkd2bi1URkNhc3BhOWo4Qi16LS10YlFqWllXZXZjeHlHcWlNYVRMU0ZOMndxeFhIWnlnSTZoa1VUakZMdnFtSm9fT0RoNmtMcVVXZHJSdHZQQllsMXVtUkJKT0hERjE2MWhGZEpJNEtZZ0x4azFfbHBPLVQ3RzF0cTRXM0ts?oc=5",
-        "source": "LIFE 生活網",
-        "published_hkt": "12/03 03:59",
+        "title": "昨日美國比特幣現貨ETF淨流入1.902億美元，以太坊現貨ETF淨流出820萬美元",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGRm5qTzJVSnM4WldzbFJWQTFRSEktTUxoWE1vRFpFTFB2ckpDd24tcU1CT1VXcVFZUHozQUZNYks1dDB6NW9JaVdYYw?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/03 14:05",
         "related": [
-          "BTC"
+          "BTC",
+          "ETH"
         ]
       },
       {
-        "title": "Metaplanet向Superplanet注资2100枚BTC，后者12月3日纳斯达克上市",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1eTFYWlJ2SDZUM2hEZ2w4T3VlSWhuSndEQXBuZVhTeDZBVVNXZHdWNjJJVXo3bUpJQVdwclRSQk1oeVFZWnU4WThlYXc1amlKSzcxUzFkei1LMEE3MjdmaVF4Q2RpQQ?oc=5",
+        "title": "俄罗斯财政部拟豁免USDT交易22%增值税，计划年底前通过修正案",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xTUNlVTh0Z0RMUGhyeS0zZ2thUWFHcnpiM2NFLXV2OENCc0Nac2RHTTZrZUFIeGtYSWxwNFgwZFRad0g4clZxRVNBbFNQa1FFU3pVM1hVSUlfemszVE1QYk1HM2JNUQ?oc=5",
         "source": "TradingView",
-        "published_hkt": "12/03 03:41",
-        "related": [
-          "META"
-        ]
+        "published_hkt": "12/03 13:56",
+        "related": []
       },
       {
-        "title": "快訊》ApeCoin 跨鏈橋疑似遭駭！1.38 億枚 APE（約 980 萬美元）被提走",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlWW5RaEIwQzhVanFmdERwWHEtTVVIVkFmUTVsODVHRlZoOWFjeHpTMlljZ2Z3SUVnWDRuS29QSDRFZ29mS2hSQjlCa0wyWWVreHVOdmo5RFBsVHExQ3h5WjB6NktYRVNFWUhYcUltRnFyVUtiVXRkQQ?oc=5",
-        "source": "動區動趨",
-        "published_hkt": "12/03 02:46",
+        "title": "MEXC Alpha Trader-行業日報(2026.12.03)：貝萊德 ETF 地址向託管平台轉移大額 BTC",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVjRiWjRwT1NXaTlwaVBuWTQzYjJkWVhnOC1HS2JKd3ZYc2NhTWFEY1l5cjdCSDVseU9OajU0VVFZOWFndkZxQXZGWXhuZWVPRE8tYWlpb1JKZ214akNHazc4MTdJRFdsbzNGR2NCY2JLTXhDRnRZZjkzZEgzOXdWSDA4NlY4STNIeHEzYTB5X1drZWJfTEV3Y1FleF9DZFFjUGozTTU2Tnl4VGc?oc=5",
+        "source": "MEXC",
+        "published_hkt": "12/03 13:54",
         "related": []
       }
     ]

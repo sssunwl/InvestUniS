@@ -249,27 +249,31 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-03 23:42 HKT",
+    "updated_at": "2026-12-04 06:10 HKT",
     "news": [
       {
-        "title": "重磅！加密貨幣價值要清零？八大巨頭緊急聲明：現有密碼學正在動搖| 區塊鏈",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBjQkVGMEVkX2VGcDRtVGVySG9CS0FOWC1pZ0M3dk03Mi02cTEzUUtsUkZGX2ZBU3NvWWRzNTZjSC0xYVBTc1ktSg?oc=5",
-        "source": "鉅亨號",
-        "published_hkt": "12/03 23:06",
-        "related": []
+        "title": "量子威脅疑慮震盪加密市場，以太幣單日跑贏比特幣7%",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16QnJIUER6ZEZUVUhEc3l6d1hYSzZJS0FoQ0FQR1NFbU5SMVBINDVieWJETVBTaVFoRTZ1elNZd3YyWi1oMFV1YnowSnhlVzFKa3cxTzZNblhTZFFBcm5oMGJJcWN0c25mZWRTcFFLTGlDN3IwWHBmb0Jn?oc=5",
+        "source": "BigGo 財經",
+        "published_hkt": "12/04 04:05",
+        "related": [
+          "BTC"
+        ]
       },
       {
-        "title": "黑天鵝突襲！剛剛，直線跳水！",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1pVHEzdDRmNmpCVXdGV0NhOU53ai1ITWxHZlBTcXVyT3lXY2t6Wm5LLVE0eU9DWHAwUU5SaGI2N0NJZkRyQk43OQ?oc=5",
-        "source": "鉅亨號",
-        "published_hkt": "12/03 23:02",
-        "related": []
+        "title": "美國量子安全警告震撼加密貨幣市場，比特幣重挫跌破5.1萬美元",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNEoxZjh6Q2VHenMwV25Fa1BuZDZhTThfYzNpWGluMGQ0M1U2VVdMZFZycnNzbml2b2F0QU9WY2xJQWI5X181WVVfdVBGN0w0aVl4dDdBSjVIUmUzQ1Z2YnV2MFNtZWhhYUxQWTAzUXVfU2gxQjF5Ui0xVEJteEpfSkF3bHVKdVZ0UmtjNmVJWnN0NnZnUGdDWTFyZ0R4dzRodThrcURzY2FzbWlBeU90Tm9fV2xFUTk4Z1N6SFByeUhySE5MRlpuRHFadFMxUnhWdEtCSA?oc=5",
+        "source": "www.tmgm.com",
+        "published_hkt": "12/04 03:07",
+        "related": [
+          "BTC"
+        ]
       },
       {
-        "title": "AI安全恐慌席捲幣圈 比特幣重挫11%創兩年新低 多頭遭「集體屠殺」",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBENllkN21DTnNQUWlKTlhYQko2c1lrOGJiS0puTnloQ0tjQzdPWGwwZ0dKM0lleGcwd29ib2lYLUxyVXpKRXl3RTh4bUJfTDQ?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/03 23:00",
+        "title": "加密警告引發恐慌，比特幣跌至兩年來最低水平",
+        "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQRGw5eTRjbFJlcXRUTXBILWI1UDFJSXI0QlFVN1NRb3lJck1VaDZVLVNBcVpTRmlsX05ZUXVqU2tBakRqdUhrZC16d3dUek1laG5jbXFKVXljd2d1eUlBMThUTElBcGhWVzFjaDk0RXZROElITHZDMjhTYWJfdzZJUzgzNDM4N3ZqYndrWGVJWGxQd0ZLTFdVMWw0STl1cmVoZ0c3NWgtbHlrYmFCQjc1TjNEZFY5UE9RbTZWaGhGbnItSDNSVGZZd1dpWnJ3UDhyTTRTUl81QmhwODRhZE9xZXZTcUR3VGNBYXVGZ2NnRVV2SHcyMTduVHRvUkQtazlzdWI0TmN0b0tNa25yQnVQMWhpWnVYS3N4OXZKSTBzZmY0QXAwdFZMMlNGR1JLTm9XenBkTU9jdzhhQy12MWU3dVEtU1ByUXBFamNrWUpzRC1WVGpJLWxJTVUtVTZBQXc2cmNweEh1OU9YMVkyZ1ZZWkZEWHJSazhPTkE?oc=5",
+        "source": "ARCH雅趣",
+        "published_hkt": "12/04 03:00",
         "related": [
           "BTC"
         ]

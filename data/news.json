@@ -158,33 +158,32 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-03 14:45 HKT",
+      "updated_at": "2026-12-03 16:23 HKT",
       "news": [
         {
-          "title": "TWA00 加權指數- Buy-and-Hold：無視市場雜音，明年股息值得期待- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LeHI4OU5PYmlTN3hKcGl5SHhoSzA0bXFmWnNRdjE1d2Rwb0pGYkNnM3k1SnhGUnBibk15OXNOalc3S1hZbVN1VGNZMzIwX1Vtdm1yX1J6d0Y?oc=5",
-          "source": "CMoney",
-          "published_hkt": "12/03 14:07",
-          "related": [
-            "^TWII"
-          ]
-        },
-        {
-          "title": "台股強彈近800點！加權指數收4萬2043點　台積電漲5元",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtUDFrbU1jZ2wxT3hSWFl6Z0tYNW11anpUTmtObVRoV1hlSllFQVFWS1haTm50N1RpV1dUTEQ0dzBzNmFoSk8zTmRIaGbSAVJBVV95cUxPRGJGU1o2eVFGYklDWEl1WEd0REtjOVNqbFN5dXRTd0lIS214TG1MWkR3Z2VXTGFKYXNxTTl1QlpZUVNzMGgwOWVYWmszbzFNU1pB?oc=5",
-          "source": "NOWnews今日新聞",
-          "published_hkt": "12/03 13:47",
-          "related": [
-            "TSM",
-            "^TWII"
-          ]
-        },
-        {
-          "title": "台股盤中／黑翻紅一度大漲逾900點 台達電漲停、被動元件強漲",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WOF9VOHdYaUw1dDlhNkZUY2lwY3NHbnFIVzJRVC1xZ0RCZ0Z6VnNJazI5dEp0RndWWGdDWW40UjZndkxEbHZnaXgxUjBQVWM?oc=5",
-          "source": "TVBS新聞",
-          "published_hkt": "12/03 13:42",
+          "title": "《台股盤後》開低走高 量縮收漲791點/重返42K",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSnRqVk9BLVdHMkJabmZBVlUxZkRsZUxwZ0hMdGQtWjlHcElsYl9TZGpCZHl6eG9veWlSTFRNalk1RFZtRjNoRTA3MFlxbzF6a1N1eUJVV1hreXFHZkljeUZGZ2NMa2tSMHlyZmdGWElPd01XVTdpejd6TUV2alN3NzRRWUg2S1ZwTWxuVjQxdUJyQQ?oc=5",
+          "source": "MoneyDJ",
+          "published_hkt": "12/03 15:36",
           "related": []
+        },
+        {
+          "title": "TWA00 加權指數- 今天台股好猛😆大家看多少🥰 - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Venk0aUg2Z1FyTm5QN2Y0dWJCOHF5QjBfOGc2dTVFSmcxY09XcGp1U3FaVHQ3TXduQlA2SHNwOXM3Uno5UUM0RHhWbzdRY1JfMTVZbVpwano?oc=5",
+          "source": "CMoney",
+          "published_hkt": "12/03 15:11",
+          "related": [
+            "^TWII"
+          ]
+        },
+        {
+          "title": "TWA00 加權指數- 空頭市場做空絕對比做多有利且安全- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iWlNKV1BBOUZDUTByMmZqNEJYcnFkdXpRWVlTZ3B0MUdJNV9hWTJTaWhJeWJFVnJybGdKX3ZRekRlQWc2NXJhQzFnd01hQUJadWhpOE9ISHM?oc=5",
+          "source": "CMoney",
+          "published_hkt": "12/03 14:50",
+          "related": [
+            "^TWII"
+          ]
         }
       ]
     }
@@ -219,60 +218,64 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-02 19:39 HKT",
+      "updated_at": "2026-12-03 16:23 HKT",
       "news": [
         {
-          "title": "《日股》AI、半導體股續撐盤，日經收漲0.46%",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQczBrQWhjZkNFNlF1a0dNeGdoZzhGSUtxSFdoeHJXYWJaMHAySW1kQk0wT0RQb2V2TF83cFhaeGYzQkFUS2g1NUlOeUVfNUVxZUFWeUVVVUljcWtYekxiTDJIb19SZHJrckJjN0lFaE9HdGFVcE1xa3ZIdjBNX25fZEwzaGJNTVNiTHhQMG5IOVp1UQ?oc=5",
-          "source": "台視全球資訊網",
-          "published_hkt": "12/02 18:32",
+          "title": "日股：企業獲利穩健等利多帶動，日經週四飆1.61%，古河電氣工業、軟銀股價靚",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRzJDbmhDSGNQY21QZXVuWEhPanA0WU5FcFQ3amF4RDI2bUhpOTFzVHdHUklubUFwanVPd0lFY19FaHdtWTRhaXBqWVl4cktSajVCb0otQzRvWWpvWUpPa1JpUlMweWhqbnhncXQtQTR2QUlLbko3VTQ4UUpjWlFUeU9Hcmp3NFpW?oc=5",
+          "source": "富聯網",
+          "published_hkt": "12/03 15:01",
           "related": [
             "^N225"
           ]
         },
         {
-          "title": "巴菲特投資日本五大商社6年平均回報逾500% 丸紅股價漲731%",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TalNlZVptM2tEM1J5ZkwzSU9reG9FYUJFS2lDd0VMNk9YbVFFS2ZkSUJjX1NkcEJkMGlyVTVSSkRiNzlKaGREZnVqUWFRd045REpkVTBiZmRJSEZ1Q05fNmdILXlrOHpwdnZkaHVPX3RiM016WExR?oc=5",
-          "source": "VOCO News",
-          "published_hkt": "12/02 18:14",
+          "title": "日股連6漲　企業財報穩健及美經濟韌性支撐",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVXpRekhYR0dfdGt3eUJMc1dmY3lQejk4SmVwZU5xTXdLYW1jeTFuemxTdnctdVk4ZS1fZG1Yd0NBaF80X0ZkNkNQYTZycEZRLWJaSXB1aVZ5Z3BUa0lBMi0wTjBFdmI5NzhJSVZpNDUwVTZKeGZQZVhCcEt0cmgyS0VR0gFfQVVfeXFMUDhfb3piazBfQ2ZGNHNpMlR3djhaY09tRXJRQWFneDllZEhXMGlTZWlRaDNYYkdheDVNTWgtazNkZWQzN0FEdEpaQ1JOUldtOXFvTEVieXdqSWZTbnVxX1U?oc=5",
+          "source": "經濟日報",
+          "published_hkt": "12/03 14:54",
           "related": []
         },
         {
-          "title": "亞股收市 | 台股上演千點大逆轉！港股續跌，A股能否延續獨立行情？ 作者 Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lWC1QcGFrdnJvMUJhS1NNYlhTcDBkSGw4RW93REFVZldsbGJ5ZDBDVnBJVGhxdTIzMlhlQVVZbjQtLV85QXlBYUxISmpWalctbmE1YkR3aFBFM01scGhINW5CWnZ3aTBZOU5yTXlocGo?oc=5",
-          "source": "Investing.com 香港 - 股市報價& 財經新聞",
-          "published_hkt": "12/02 16:56",
-          "related": []
+          "title": "《日股》AI股氣勢如虹 日經晨收漲逾800點",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZFFzdjJUM2xSWC1NVnFodkFzM2ZDXzlHU05GYU9pUUpkbGd2ZVA2eTV6VWI0b0hZVWtLS1ZsRkNOcUczVFdmZ2hjeUtKUGhBbW9ReTA2UjF5YUtkdmNDeVE0WEZ6bnV3cUtlVlU3LTZhLUFSZmt2VHlGQW1lZmlWWjJoVUVNWTVw?oc=5",
+          "source": "富聯網",
+          "published_hkt": "12/03 11:59",
+          "related": [
+            "^N225"
+          ]
         }
       ]
     }
   },
   "crypto": {
-    "updated_at": "2026-12-03 14:45 HKT",
+    "updated_at": "2026-12-03 16:23 HKT",
     "news": [
       {
+        "title": "#密码学危机再度引发市场担忧，加密货币面临多大威胁？ 社群見解與市場情緒 | 幣安廣場",
+        "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNb05fQXhQR1o3dmZfLVhwaThMcGdaZVRGeVpFeHAxNDlsSXhjalNBbXYxR3h6VjJrZlVqeWY3Ny11N0p5TS1VcDQ0SXV3bDd3cDhDMEI5SGxydEw4eEh3dzktZ19BNW55dXBJbDlFbU1rRFp6SGZjQ1BtOUJRQkdEb0ZPM3EtbGxHRGRLY2J3SDY0dURqaWtoTVZzdDluWE9oY2xQdmYxQ0d5LWdUN2FGakh5UjFOTWtOQTZFVkJ5dk1Ec21ITGQtOXpXTVdQOFp3YkFIaVh4TG13YWY0bWd5cmdjUHhJZFVNNm1OcWRjMDhwRWhjTlNNWWl2SUhhM3ptYkFUdkptRzN2aFZxYjFXSnhUVEZfUXhTaGNyRVY3VkN4NmdKODBNZ2l2enM4QkRvaEdmbGFDZEdqTEVickxPdHhuTjI0Y0RfLTFWS1lsQTBkc2hnNnNtQWpXdkhJeUJ2U2szNmRVUG5BSDZhVFdBT0VzNzMtM2dUWFl4eVRlMHp1d0hW?oc=5",
+        "source": "Binance",
+        "published_hkt": "12/03 16:05",
+        "related": [
+          "BNB"
+        ]
+      },
+      {
+        "title": "慢雾创始人：AI确实正加速比特币量子威胁，但相信人类有能力解决",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPYzRNZmhVSnczelJVVmU5T0hqRVg4amxRWG90NGNKaVBxbktjdXBtQ1ZlQ2QxTnk3UlNZQWZlQm1ZREtEcUpFQjhYNTdSWC1McVFYR19XaFFndWhRMTdXX3dSOUVoZw?oc=5",
+        "source": "TradingView",
+        "published_hkt": "12/03 15:45",
+        "related": []
+      },
+      {
         "title": "昨日美國比特幣現貨ETF淨流入1.902億美元，以太坊現貨ETF淨流出820萬美元",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGRm5qTzJVSnM4WldzbFJWQTFRSEktTUxoWE1vRFpFTFB2ckpDd24tcU1CT1VXcVFZUHozQUZNYks1dDB6NW9JaVdYYw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84dXQwWUx6alI5TG42eUZQLTFpX2NBRmhyNnFGYV95U3VlVW9UY3lIblRJamR3N3ZDSXdDdTI5Q2RnOG9tWlI2dDA5eWRucHM?oc=5",
         "source": "鉅亨網",
         "published_hkt": "12/03 14:05",
         "related": [
           "BTC",
           "ETH"
         ]
-      },
-      {
-        "title": "俄罗斯财政部拟豁免USDT交易22%增值税，计划年底前通过修正案",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xTUNlVTh0Z0RMUGhyeS0zZ2thUWFHcnpiM2NFLXV2OENCc0Nac2RHTTZrZUFIeGtYSWxwNFgwZFRad0g4clZxRVNBbFNQa1FFU3pVM1hVSUlfemszVE1QYk1HM2JNUQ?oc=5",
-        "source": "TradingView",
-        "published_hkt": "12/03 13:56",
-        "related": []
-      },
-      {
-        "title": "MEXC Alpha Trader-行業日報(2026.12.03)：貝萊德 ETF 地址向託管平台轉移大額 BTC",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVjRiWjRwT1NXaTlwaVBuWTQzYjJkWVhnOC1HS2JKd3ZYc2NhTWFEY1l5cjdCSDVseU9OajU0VVFZOWFndkZxQXZGWXhuZWVPRE8tYWlpb1JKZ214akNHazc4MTdJRFdsbzNGR2NCY2JLTXhDRnRZZjkzZEgzOXdWSDA4NlY4STNIeHEzYTB5X1drZWJfTEV3Y1FleF9DZFFjUGozTTU2Tnl4VGc?oc=5",
-        "source": "MEXC",
-        "published_hkt": "12/03 13:54",
-        "related": []
       }
     ]
   }

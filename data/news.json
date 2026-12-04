@@ -255,27 +255,31 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-04 23:28 HKT",
+    "updated_at": "2026-12-05 01:11 HKT",
     "news": [
       {
-        "title": "金色Web3.0日報 | 量子恐慌引發加密暴跌 BTC一度跌近15%",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51dFhmaF9yemdDcGk3bzhsRTczeEdBcGx2V3JWMnVldS1XQzBESW1rMHRTMTdlYmdxcmxXOENucld2bFZtRi00Rk40RGN1QTg?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/04 22:30",
-        "related": []
+        "title": "花旗解讀幣圈風暴：量子風險撼動比特幣“儲存價值”根基，黃金避險吸引力上升",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LNnc4dzcwT2g5OUhYSTFWall6LXpmcEF4aEZlZHFwN0NnR1lvMHpyUnVxN1ZmUXBSdTFaSGczUUJjTWdRcGNkRFkteWFYZGZ2ZjlaTHBxZXJfWW9xUnc?oc=5",
+        "source": "鉅聞天下",
+        "published_hkt": "12/05 00:10",
+        "related": [
+          "BTC"
+        ]
       },
       {
-        "title": "非農公佈後，現貨金銀、加密貨幣短線拉升，美股期貨跌幅收窄，DXY日內轉跌",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RLWc2c21EcVNzOTRCSnVLZnVSMWxLZE45TjJQR2xUYktPMERkWUJRbmhqdHVWM3RkdEhSaTJub2tBdEVMV1AzcmNHV3VzUms?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/04 22:05",
-        "related": []
+        "title": "美國示警量子與AI威脅密碼學 比特幣單日重挫逾11%測兩年低點",
+        "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNaE1KdTJUdGhxenF6bURuYmoxWnVuXy0ySi13NTRXSi15aS1WTjFlREpGVnU5aFQyeFZVZHg2UmlkQTR2RG5SZnhjX1lYc0dQbTF3LW9XYjBqYW9LSjNUVXpNV1pnTWNYOWFDNDJpajcxSDFoWHpCQzd5ZFVpTnBYLUJadExabnpRYm9KbUpHSFl2aExkX3ZrQ25pbmwyMGgyc1gtcnN0MkQ2MDM0RmI2Q19ib216Y3R2UWhId3ktcVM1U2l4LXotRjA0UjdwdGRIRHRiR3VOdTRrYXVsN0hFOGFwNm9Ka2g2d2NkcndaUHoxUDNOM0praFJPa1VKb0tPRXhaaTQxZnY3VDdtbHJIek5wZUNqQnV5RHJCVmFSY0diNDBOamEzcEl0akl3S0k2b19NcGJzUDFrZ2RmdHExZmJTVDBCbXVxeEprdFQ3TnpoTFhDbjctX19NbVJBdWQ3LTNFTXJubDhEcVA5bHZEeUh0YWNjRzRIRlFuNlJpb2NZZkxMUEttRnZhSldvVG8?oc=5",
+        "source": "Yahoo股市",
+        "published_hkt": "12/04 23:38",
+        "related": [
+          "BTC"
+        ]
       },
       {
-        "title": "警報又響了 火還沒燒起來",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMUjAtUFpDWVhsTGpEb2V0TXJLTGpxVWh6d1BPdGgzZ2g4eENTZDZNQmtYWEV3dTBLQlo5a3ZLOFNoMGNDMmtXTW5aazBMaW8?oc=5",
+        "title": "當 AI 開始挑戰現代密碼學：Crypto 究竟在擔心什麼？",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YbnR6MFJYQ0dmS0lyQjNCR2k3N2c5aGh1SzlmRGJaTG1Pa1hGQXhjLTZ0S3VCQkNCMHRiNDUySVB2WXF5elNWZUFvMVMxZkk?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/04 22:00",
+        "published_hkt": "12/04 23:01",
         "related": []
       }
     ]

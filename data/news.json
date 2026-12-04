@@ -32,17 +32,8 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-04 09:22 HKT",
+      "updated_at": "2026-12-04 09:39 HKT",
       "news": [
-        {
-          "title": "《大賣空》傳奇投資人：明年市場回調 輝達融資比資料中心禁令更令人擔憂",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EZ3U4eFUtcTZCYnRHS3BtQ0FhbWhCUk1UWmZxLXJfX1BQX0p5bFZOX3pzd3U2c21sOVZCNWx0c2h1eHoxeGlUVHJjRWYwTjQ?oc=5",
-          "source": "鉅亨網",
-          "published_hkt": "12/04 09:07",
-          "related": [
-            "NVDA"
-          ]
-        },
         {
           "title": "AI巨頭，暴漲創新高| 美股",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhbktsaDA5UTJkOVVPbk1ZekdLVV9ZWVQ3ZFBjd2c4WnRPUXJSeE5lUm92aWhkeGxNd1ZpUHNzSWc4ZGVGWmRKRg?oc=5",
@@ -58,6 +49,13 @@
           "related": [
             "BTC"
           ]
+        },
+        {
+          "title": "美股：市場看好後量子加密升級商機，IBM週四股價大漲8.71%，近5個月新高",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaU10LWpGUzdQcHlUNlhsMktKZGJvYWEyZ2tJMUxveHRadFQ3ektjaElFV21LVl9qRFl0WktCZkkzX3FaYUFfbXliUFB1Ql94UWdENHpybG13N0lIOGY0cDRDUkRrWmx0b3RNdWVKYXUzaDVia0RzNFFXSkR6a1prRG8zM2tKOXlG?oc=5",
+          "source": "富聯網",
+          "published_hkt": "12/04 07:50",
+          "related": []
         }
       ]
     }
@@ -253,31 +251,32 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-04 09:22 HKT",
+    "updated_at": "2026-12-04 09:39 HKT",
     "news": [
       {
-        "title": "比特幣遭拋售，黃金和白銀上揚，網路安全擔憂推動“無法被駭客攻擊”交易",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSEJYSm9tNDl6bHRESzJBRS1XbGFKd2tXOXRSZFBfTTBNaWlxbW80Ny1pclpnMHZjYkhUbkRINmxWMGE5TFp4TXlZNU82TWVZZzJqSUx6aTZPb3dmdTJGZHFVOGJDMVByYTBTc2R2elNPSkdSX3JTWjZLUFZtWXlscVkweVYwaWtwRXBZZlMxclVzTm5QMGJjV0ZqczhnbUtqbGZfaVFVbHhrQXRtQm55LTdHUVBvMF9xN3FPRmFFeGtTanlTQml3LXU2MXozdjFpYzBhajd5RVVZSF8tT0xjT3B4VHZ4eHJNSUx0ZHNYMjRFYURvbG9FcA?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/04 08:51",
+        "title": "量子運算威脅幣圈安全，科技巨頭促升級防護比特幣重挫",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84RVFKY2hEV2FTdV91cHVUY2RzMWdQLVVtWGFEZmMxVWxXRlRYeEdUUzJNd3daRkk1QUtOV0E4cENpblV6ZmUxN2NDVjA?oc=5",
+        "source": "聚財網",
+        "published_hkt": "12/04 09:33",
         "related": [
           "BTC"
         ]
       },
       {
-        "title": "金色早報丨BTC開發者計劃1月底前提出量子升級方案 美國安全局要求限制密碼學研究",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CQldFWjc2VDB5aUpYclUzTHZDSlpQejA0QnNDSTZEZUFZUTVBb1Q2c1A5LTl1eGUxV3lJMC02MmdrMkE0M1h6YTRfRmNqZEE?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/04 08:30",
+        "title": "馬克庫班開砲：加密貨幣走偏了、智能合約是一場空",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15ZXhNNDhZOVVDYmtyXy1mdkdzUkJTR3ZfaE16SnlRVHM4eVJzeWxwVGVaYkpLeWdfZXFCYTdtaWt1aFhONzJ0QW5TWGRNSFFzV1RaVmNuVlhkQW0zZHhOajRfVDJTVGVueC12WGN6cTZGMm9QUUVucnN0V2pyWlU?oc=5",
+        "source": "動區動趨",
+        "published_hkt": "12/04 09:24",
         "related": []
       },
       {
-        "title": "BNB Chain、Solana、Zcash 推進後量子安全計畫",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcThGTW9nRGVCV2ZjZlpzZ3lCVDZ2WDAxc3VPckpDeGRZWG9IeFA0a3RkdkJEcXNaS2ZBSi1TX2ZRM0lIdDQ2emNBV2hmd25RMWItb3UwaDlwYnNqdExxZTFhb3hRbHRLZkN6WUc3VnZkM1hsSGVhUk9mUEJFS2s5NWdfeVJwVjFKNmN4SnN2cS1rT2FsaV9KS0RQZ1F5QTlZVnBEQWI0dHBZNnRnWFRqV1Z5aWxtbWJ0WHlaSDJCMTc5RTQ?oc=5",
-        "source": "www.tmgm.com",
-        "published_hkt": "12/04 08:23",
+        "title": "比特幣殺穿5.1萬鎂關卡！NSA量子恐慌引爆單日14%暴跌，以太坊險守1,500鎂",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNmZrQUl5eWhTLWZFVFRpVWlBNzc4V2ZpdlhHV2VkZER5czBhTEg5S2ZodWUyR09GaG5mQjYyUm94azdUMXhPZ0ZsRmZLVlhvMVF3a1V1WWJSUkxxR3JIMjYwQ2Zab0VEelVIMUQwd09qY2E0ZlZFeDk2Z3RsQ0d3Q3pNeWdUdHcxUmxR?oc=5",
+        "source": "動區動趨",
+        "published_hkt": "12/04 09:21",
         "related": [
-          "BNB"
+          "BTC",
+          "ETH"
         ]
       }
     ]

@@ -251,34 +251,30 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-07 17:19 HKT",
+    "updated_at": "2026-12-08 02:54 HKT",
     "news": [
       {
-        "title": "比特幣會被翻轉：後量子時代誰主沉浮",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mSWxDM2FkaGt3N0w1c3VKNDNudUlBRXVXUFhhSHhuMjVUN1NtS0stcGpoejNBSEVJRkhDQjJ5MTN5bDV2cjNhSjdwRG9FZWM?oc=5",
+        "title": "看多 BTC 價格，看空 BTC 價值",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUnZmbEt0X0JCVGR1b3BvUlZ0Y0NhTDFSSjdRWm81eFVLbzNGZHAwSHlLSTFieXB0MndubTdsOXRsMzcwMlhIVFZrVEtlcUxOUjhoVmc2d0R1TXBnRFV3eG9NTXE0VmRBTDdZcWJ3X29xTm5kWUlMNk93ODI5ZWhCNlF3dkdZQQ?oc=5",
+        "source": "PANews",
+        "published_hkt": "12/08 02:25",
+        "related": []
+      },
+      {
+        "title": "Coinbase已停用ZetaChain交易及充提，將自動兌換至以太坊版本ZETA",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VM3F3OUE5TERLTHozS0pXT3lMOVVnRS0xc1pOdWtEMTNWSmNyQlJNaUZtUE03all1MFNwYnRaMUpvZE45a25HU2FRbDZIZm8?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/07 17:00",
+        "published_hkt": "12/08 02:06",
         "related": [
-          "BTC"
+          "ETH"
         ]
       },
       {
-        "title": "聯準會議息對加密市場意味著什麼？比特幣價格能否重返5萬美元？",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYTBVOXFaekZPbVBEY2xYWGhjVk5yWkszOWdvY3plbDZZZWwxOHRpelh0SnpKZXFJSUNRVU5ITFNtWjVrbC1la1F2Mlkzb0RFR0xXaGhIdjhUb3hXcHQxbUNPZ3JMNWRZYllZUnZ2b1Bhc2UyRzVHZW00U3hXbFBEOEs5RXNDYVQ3UmhJVU44MlRvU01sb292aVNqOEZCTXFtWU54NkJwLXNRTmx6RU0tS2p6el9GX043ZXFDNUxkMHFiNnJENnlhME1R?oc=5",
-        "source": "TradingKey",
-        "published_hkt": "12/07 15:58",
-        "related": [
-          "BTC"
-        ]
-      },
-      {
-        "title": "塞勒稱比特幣現行加密仍安全、不背書凍結舊幣 Strategy再釋買幣訊號",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXZU9KQmJkNnBQamV4OW5KLTVZalBlalN4T2lXaDdRQlZKRkNUWVEtaThzanhFMUN5Rk1UckExVE9mbS0zOEI4VXdvSXh0YjA?oc=5",
-        "source": "品傳媒",
-        "published_hkt": "12/07 14:52",
-        "related": [
-          "BTC"
-        ]
+        "title": "数据：15552枚BTC从未知钱包转至另一未知钱包，价值约7.37亿美元",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80UzZUNExzcW1SNjlkZVU0QnVsWEotY0N0Z09kclBuM1V5RVhDWFUyZWNCTnVFRUltczB1ZEhwVmxMdlFVSWF6T1JndDZ3RjlGbU44bFN4YlZIYzBfRTdYVDNZcE9wdw?oc=5",
+        "source": "TradingView",
+        "published_hkt": "12/08 01:57",
+        "related": []
       }
     ]
   }

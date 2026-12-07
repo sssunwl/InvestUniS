@@ -251,23 +251,23 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-08 04:19 HKT",
+    "updated_at": "2026-12-08 06:00 HKT",
     "news": [
+      {
+        "title": "交易時刻：量子恐慌暫緩但反彈阻力重重，比特幣5萬關口及5.2已實現價格仍是關鍵考驗",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOGYyVmpNbWRabDIyRlN6M1h2RXI4RGs3UlpNNDhsOHlEd2ZXMzJNczdndlNJbW9ObjcxS1dfb1FGbE5oRFZVaHZmN2ZTRVhOWU9aaC1qNDFqOHk2eDFlWFFpZHp3QUZIX0xwSFhLU21UdGhPNnlUa3NzQWVEWXo3VkFBWHMydw?oc=5",
+        "source": "PANews",
+        "published_hkt": "12/08 05:01",
+        "related": [
+          "BTC"
+        ]
+      },
       {
         "title": "以太幣價格預測：量子運算引發賣壓，BitMine 仍持續買進",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNkV0MlkzSW9CTF9vVjJaQWxhZG9JMzNpblNaTkNxM3BOZDRLNmd2ck96Y0hPZmFfVjI4bW9BaVFLYlRZQ0Q2QnRjTDhBek1oNXMweDBQYy1vaVJuU1pOMS1rTVctdl9vMUJELWZ0U0tsMjhkUDZvbDZ6TTJEUElQaGpQeFhJdURCdjBSaG8wcDJUc1BqUFA4bFhNc0pJSmF5N05yT0FRcjk4aEUzWXAzSFZDbVhVa0RBLXBrTFZGYkVORTI1MkZ6SnNqZTlsMmw2THdaN1B4VzdmdWV4Rnc?oc=5",
         "source": "www.tmgm.com",
         "published_hkt": "12/08 03:08",
         "related": []
-      },
-      {
-        "title": "Coinbase已停用ZetaChain交易及充提，將自動兌換至以太坊版本ZETA",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VM3F3OUE5TERLTHozS0pXT3lMOVVnRS0xc1pOdWtEMTNWSmNyQlJNaUZtUE03all1MFNwYnRaMUpvZE45a25HU2FRbDZIZm8?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/08 02:06",
-        "related": [
-          "ETH"
-        ]
       },
       {
         "title": "数据：15552枚BTC从未知钱包转至另一未知钱包，价值约7.37亿美元",

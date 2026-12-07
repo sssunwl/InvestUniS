@@ -32,29 +32,27 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-04 09:39 HKT",
+      "updated_at": "2026-12-07 12:21 HKT",
       "news": [
         {
-          "title": "AI巨頭，暴漲創新高| 美股",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhbktsaDA5UTJkOVVPbk1ZekdLVV9ZWVQ3ZFBjd2c4WnRPUXJSeE5lUm92aWhkeGxNd1ZpUHNzSWc4ZGVGWmRKRg?oc=5",
-          "source": "鉅亨號",
-          "published_hkt": "12/04 08:39",
+          "title": "美股開啟首個23小時交易日，市場接受度仍待觀察",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91VEkxLXVxcnNjR1VkRzRpZU5rRnpvR0Y5Xy1mOHFURkFKR2ctOTN4eWFZNmhyRlctaXdENDkyRHZxeWZLWjRZR1loT0E5X1F3bE1yV0dxRHMtRC1zdkpESHNMaVVsdHdKeFBsOUNIUlN5N2dKVDRj?oc=5",
+          "source": "TradingView",
+          "published_hkt": "12/07 12:13",
           "related": []
         },
         {
-          "title": "AI威脅加密技術引發市場恐慌 比特幣週四重挫失守5.3萬美元",
-          "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxOZ01XemZScmNPTnlBeExaZVlUVG9EQjQ0NkFiRzRoMXNZMFQ0Y3V1eGtuSlk3WEQ1X1BYRjNuYVBZemU2ZlV6cWh2emp2eDZpSE00RXVYZ1l6cTZsMXI4UWpwdkxycHlpU3RTWll5bUlzSFZOYWZLUTBvYjBQUnlsVVRyNWp6NTR0WGVMWFZsbXFkRXhONURmeE9UNzNwM183dy1UdHhCeGV6Vm9OOUNIM2o4NlpqWnBfMS1qN2JMcVNsWG5ocVZtWjNla3duUGRHTWpMWXU0X3JYVmJBME9jVnRrYlNQMi1adjRiM19ZdGpmaXhoTUo5RWU4clJPS0NEU2tIVW1FZjNmVzhZcXhwMWlnQmwxTE84NFVNZ1oxVGRDRGxoS3g4cXVNX3NCeUwyb0lfbFBwWHdlMzQ2WnVFOEFwZktRM0QwTzhpUF9IMUw4N2JPOVJGMWljOTRUMF9wNkVVV3ctbjFxek0wWGtNUV9zTnVPTkx6bmVueUp1VnNCcmdxMUVvSFdR?oc=5",
-          "source": "商傳媒",
-          "published_hkt": "12/04 08:14",
-          "related": [
-            "BTC"
-          ]
+          "title": "台股零股同步開盤、美股23小時交易！新制上路帶來的影響一次看",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkVnFDM0l4T2dyem1la3dOQ3U5Y21yRGhLdUdBNWtvZmFrMEYyRTg3VmRUclRwLWR2U1BSZ2NfSkxqN3BZR1RaYURwOXBLSjg?oc=5",
+          "source": "鉅亨網",
+          "published_hkt": "12/07 11:39",
+          "related": []
         },
         {
-          "title": "美股：市場看好後量子加密升級商機，IBM週四股價大漲8.71%，近5個月新高",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaU10LWpGUzdQcHlUNlhsMktKZGJvYWEyZ2tJMUxveHRadFQ3ektjaElFV21LVl9qRFl0WktCZkkzX3FaYUFfbXliUFB1Ql94UWdENHpybG13N0lIOGY0cDRDUkRrWmx0b3RNdWVKYXUzaDVia0RzNFFXSkR6a1prRG8zM2tKOXlG?oc=5",
-          "source": "富聯網",
-          "published_hkt": "12/04 07:50",
+          "title": "聯準會2026年收官決議領銜「超級周」：升息幾無懸念，2027點陣圖、CPI與AI業績共同檢驗美股脆弱反彈",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5OMERPSTZQM3ZrVnp5SnBFb2xXUUJLTi1qWTdXRExYUHdRWHRvMVdIa0lZVllGMnJlRE1wcXFycXhXNzhXQmxHdg?oc=5",
+          "source": "鉅亨號",
+          "published_hkt": "12/07 10:23",
           "related": []
         }
       ]
@@ -255,31 +253,29 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-05 05:24 HKT",
+    "updated_at": "2026-12-07 12:21 HKT",
     "news": [
       {
-        "title": "比特幣自2024年8月以來首次跌破50,000美元",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxONG5oZEJTUEtSQUpPbXlVLTlvdkJiSUpSZEIwM091ejdGa1hVRXJ1NnFnZG5BbkNBOHhBRk04ZkNJM0Jqa0NoX1drZkVhcHdsRzRhWWQ0OHhaazV2VEtHT3g0R1Y3ajU4bTJTZXpacXRlV2FEWjZPZWc1NUstdkJVU05fSU84ajEtUEdjSTU0LXpvNmhkc2x5WmpfdHY0SFUtYmxiSWhCdlZsX3k0Z2p0MEJhdHl0R2E5MGJsWFFGSW1UTHZkX1E5VTRLZVE3bWd0RWlVNmJMaDFISnBpcG11dGtLZlhVa1hoY1pPRG5QS3dGZzMyN19MSzZfRUZzVFZ0NkR3RmRObmZwTGx0amM4NlVKVk1iQQ?oc=5",
-        "source": "RFI",
-        "published_hkt": "12/05 04:23",
+        "title": "比特幣高點暴跌67%！已實現虧損達2840億鎂，比上一輪熊市高出近4倍",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRXh3MVRyRzVVbmRxeHRtS0plVGV4d3lDVWg4QzBwTVNvVzlRRnF2RjVqUmsyc2xRN3kxOG1wX2lHdHVLZnFIR0dQV293RVdySDdlTXA4QmRHY1NEak1kYTRUOG1oMEhTT1ZYU0lJUHA1b1I0eE1OOEg5dlZ4QUl5ckRSUEI4QQ?oc=5",
+        "source": "加密城市CryptoCity",
+        "published_hkt": "12/07 12:12",
         "related": [
           "BTC"
         ]
       },
       {
-        "title": "快訊：比特幣自2024年8月以來首次跌破50,000美元",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRHd0NkVod182VEtwUkxTWEN4azdncEc5cXJpejBMdHdZd2FPT1FlQ094blVaREl6VURtQXowNnBDRldmZkN3YWhqN0hBTEJCTC1BRkY0QWJhbzBoUmV6b09lQnJvWUMxMS1kdW5tWGRuazRhUGt5cW9qRG92WHJySGxtRmRxVnlyRVpSaFNRcnRmTlNhSkxSS0ZJQ3ZkR2lBaUZHOWxXUE5PYXVWRllma3BtbGRRY2FmY3U4VmMzZWhxTFQxbENhSGxn?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/05 02:33",
-        "related": [
-          "BTC"
-        ]
+        "title": "Aztec Labs 開源鏈上隱私安全協議 Oxide，稱 zk .money 已受保護",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHYUhNM2U2QzdiN2pKQ25ZYV9zUENoSGRCQWxKT3doYk5sSHRJbWI0SFc2TEljc1h6QWlEZmNSZFFhYTduTzh1a3l0UWtFQ1E?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/07 12:06",
+        "related": []
       },
       {
-        "title": "密碼學家推測：AI 能大幅壓低橢圓曲線 P-256 運算次數，但 100 MW 機房硬算仍需 9,000 年",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWUwN1NQMjlGYXM5S1I2NXhsa1RtUUdYTGxyU1Q2NExRaWJoVFp1aDU5SWNKS0ZKdHFmTG51S1FsRlp2M1FJTHh0Q2FEZl9feGU4Sk0yWTA1YkRhNDFqZjdkcnBwQjFYUzE0MEIzZndSN2VtM2NnNGxyR2dPVm9vaExlcGJ3dmhxT2ZxWkZFMA?oc=5",
-        "source": "動區動趨",
-        "published_hkt": "12/05 02:28",
+        "title": "DeFi代幣領漲反彈 Raydium單日漲逾2成 AAVE、JUP同步走強",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WTExkMEdTTFJoYnRNOHI5VDFCc05EQU5ZWUJGdWgtZDM2ZEN2ZWNrcXN0Zkxqel9lZkFwcFJ4OFc1bVZOb3BGV0tDT3JYZzQ?oc=5",
+        "source": "品傳媒",
+        "published_hkt": "12/07 11:52",
         "related": []
       }
     ]

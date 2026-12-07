@@ -92,29 +92,31 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-07 16:48 HKT",
+      "updated_at": "2026-12-07 17:19 HKT",
       "news": [
         {
-          "title": "〈港股盤後〉恒指升0.36% 內房股午後拉升 大模型股走勢顯著分化",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3VjdLQzZzQU8yWE1aTTZrY0tJeGdoME1udEZSODF5TG5kODVFTEhwMUFrMGM5YThSeVZLakdISl93aF9oOWRkcWs3V0JrTFk?oc=5",
-          "source": "鉅亨網",
-          "published_hkt": "12/07 16:33",
+          "title": "《港股》恒指全日升79點 MINIMAX續漲12% 美團升逾3%",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JRzVZQ3NkRXBOdDVXN0pXd25vdGxNSUxBZDBLLWxjXzdWVHRWTl93OUhBeDBXLXZTYmpRY19DeVAtbmpNOWJyOEtNUVJGMEpIMGQ3Z0FkVy1reHAxZlNOYkVfaXQ4N1dwaGJOYzBibUw?oc=5",
+          "source": "AAstocks",
+          "published_hkt": "12/07 16:44",
           "related": [
             "^HSI"
           ]
         },
         {
-          "title": "港股收市升約0.4% 金融股逆市下跌",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EYmxUVExKbEhacllDQ2RzRWNsUlNSVUtOa2hTcVpPMzNfU0lXMWFwWFZRc2FTX09qczBqYW9mbjZVV1hkZFYwZC1nMlpxenNDVWR5aDFDZFlFXzRVbFE3eHcwWnFOZ3FrcUlQVTh6cw?oc=5",
-          "source": "香港電台新聞網",
-          "published_hkt": "12/07 16:26",
-          "related": []
+          "title": "港股收評：恒指升0.36%！茶飲股、黃金股強勢，內銀股下挫",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EWVJzWlFQckY1WFdqS20tNFR2NHBPQTU1TGIzZWhyMmo2MFRabGJoRThoa3lRWUx6ZmJKTW4xNXdBRG8tV1ZXd1NSOVNONWJhZmlSY0IwYTVjdGpUNkZXMWV5Z2o0RmtwWkE?oc=5",
+          "source": "TradingView",
+          "published_hkt": "12/07 16:38",
+          "related": [
+            "^HSI"
+          ]
         },
         {
-          "title": "恒指收市升79點北水流出96億元新股袁記食品無升跌、貝斯特材跌10.4% (16:22) - 20261207 - 即時財經新聞",
-          "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxNM2c4cVRBeDkxUU5XNm94WlBmM29DRHdhRkNiTkk2ZldCUTJrTF90QVZ3TDdnVjQtamJxMjR1R21iYWNzRm9XSkJSYnBFNTBFeTh0Yks4VDFTMmdLVGxLc004T2pQVm1sZmJ3YTJ2Z2V3NlFiZ3FaYmN0NE5YOXNqWjBELUNxbDF4RnBfX0NMSlNycGhYaElEMV9leW9QbzJ3Vk5fd0xWU0kyV3piZFNRX2ZEZU9WaGY5VkxobmVqemlvamZBemEtdEtwbzhuMjc3NnFuT0ppYUQ3djlPS3NXV3ZMOHN3VmJFSjhIZHlRNU43bVpJRFRNTFFlMGZvVDFrNFV5cWdsOFYza3RUaFBncHhOd3JoMG90dGFtLWx6b2Y0eGVyT0tidVp3VDMzRFFtTEhnREtTaEtubWZPbWFoZVE5WFM3TzNVTVd5bXdpXzBCUUZacUVuWTNiQ2xHS1U3YXRsdW9ZdzBaekZjczZycnBmY1Z3UVpIZHJsckhITG80clJRTzlFRG1jYmM4MGZPQ1VuNHF2Wnc0UEpFVnRXOU9CTVlXV2RmeFE2dExtSlBINDAyNkd3Vw?oc=5",
-          "source": "明報財經網",
-          "published_hkt": "12/07 16:23",
+          "title": "〈港股盤後〉恒指升0.36% 內房股午後拉升 大模型股走勢顯著分化",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3VjdLQzZzQU8yWE1aTTZrY0tJeGdoME1udEZSODF5TG5kODVFTEhwMUFrMGM5YThSeVZLakdISl93aF9oOWRkcWs3V0JrTFk?oc=5",
+          "source": "鉅亨網",
+          "published_hkt": "12/07 16:33",
           "related": [
             "^HSI"
           ]
@@ -156,28 +158,34 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-07 16:48 HKT",
+      "updated_at": "2026-12-07 17:19 HKT",
       "news": [
         {
-          "title": "外資大屠殺 連兩日狠砍「這檔」50萬張！股價重挫逾7%",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44SkJoNEZRak5nZEVPWURjNmhDd3JIdEd2bjhMRXFpWnM0dU5WSGM2NmRxM2g2SEV1bG9sRmxaMXJzZjI4R1ZGTEJKYw?oc=5",
-          "source": "三立新聞",
-          "published_hkt": "12/07 16:37",
-          "related": []
-        },
-        {
-          "title": "外資連兩日砍這檔50萬張 股價重挫逾7%",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxcS05SGdlSDM5RXRWaWxhVVdYUDEtbDhvTi1neFhIeFF1bXlSU0VHaXg2MG1DQkJVam55b0htS1JQZG9DUEwyQmthekgyQjV1TWhpbk9lZ1J3WTAzYWc?oc=5",
-          "source": "鏡週刊Mirror Media",
-          "published_hkt": "12/07 16:34",
-          "related": []
-        },
-        {
-          "title": "三大法人僅賣超207億、成交量縮到6,606億，指數卻大跌",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jUHhmRkt6cUtGT0QtbzZyZ1M2OEhMZE5SNGVWOFFfM3JrUnRwd2JCSHZvU1doeWo4eHk1UjZoVVA3bjljcmFBSGx0Ykp1NlV4ZnVCT095czM?oc=5",
+          "title": "TWA00 加權指數- 外資今天把錢放在哪？賣超107 億，買賣超透露的三個重點- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EZ3hsVWRrZ01zM0paRTA0Z0dHSGtYV2hqZC14MHdRWXJzb3R5NmlINWRYRVJDTTFzcGRMUzRLUHBRUENIWjFMTC11T3FwWDRGMUhsOVRrYUY?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/07 16:25",
-          "related": []
+          "published_hkt": "12/07 17:11",
+          "related": [
+            "^TWII"
+          ]
+        },
+        {
+          "title": "加權指數重挫 2,077 點，創歷史第 4 大跌點！股災 3 大潛在原因、重災區與避風港一次看｜股市話題",
+          "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxQek9MWXprOXRIMlpEUDlMaGlDZUhsSDlveWJXLUdOc1l5bkRqYUpDYnZmbnVJQTVvZHZXYUdkS3hXQmx0OTB3bkhHc1pCbm9keTg3MW80RWl4TUZORnh4NU1jMUtybXRmXzNsYURaaGdaNF9wU19WUTgtYTNKSmVYb2lxMndIWENibjBkb0lFcWxlMXNGNUZjT0xVV2NRaE5wdmhwR0hQZENoeDd1a3BZN0NXTzY5ZEZ0X1VIUGEwV3RjSFc0VWwzOEQwNVhEeGlGQ2JRSEh4Rkt4bk1iNUs5TVlwMTQ3OWNnNUloRE5YTzJSUzlqaUpqSTRKTzM0S2dfdmNNUmxubmljbnRNekNrTWllSEwybm1SaGluQjFVZzFiczlMazJITVJyMkJTNGIya05aNURicXQtNkZua0xtZmZHcW5hUU0xWEVqTy1mSWlqb295M29vYUpmUnMwRVM0RFFPb0I0emVEU2tQLTh5NkpNZk5RT2hUMEZibU5oeUFVR0s4Yl8yZ2lULTJFS1pQV2c2UU8wRVVSZjZmbGtBUXpzTHQzTldPaXV3Z0ZsUlA1c2c3VjgyUlo2ZE95TWVvbEZnWnlQSDY5NFJYb2tSU2FtZUlYNHJoUkdIUHUwblltOF9fNmx5aXJheVJRVnphd2VuSkFnTnl5aGFZM3R5ZjU3Q0UwMVpFdWxSanl1MHdKRTI1UkdxbU1rZDRaX0JHMWluRHFBeHF0T3Q3U29WQ1NtZDRTOXM?oc=5",
+          "source": "永豐金證券",
+          "published_hkt": "12/07 16:40",
+          "related": [
+            "^TWII"
+          ]
+        },
+        {
+          "title": "《台股重要指標（3-2）》加權指數 9日Ｋ值為63.87，9日Ｄ值為68.38",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUV9SZ0Q2MlBNbkUwMUxrRi0yYzFYTDk0NU1VbllYdWZaYnhOX2loYTV4eWhlSmNURk9FaXQwOTZtY0tpOUVnbWRWOEZoa2RvYkN2V2lxQjRWVVhiRnFWRmItMi1nTXUxNzlhbGRLUUNOclM3WXpWWXdOVk5VT04yY3pRcGhra05U?oc=5",
+          "source": "富聯網",
+          "published_hkt": "12/07 16:38",
+          "related": [
+            "^TWII"
+          ]
         }
       ]
     }
@@ -212,8 +220,15 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-07 16:48 HKT",
+      "updated_at": "2026-12-07 17:19 HKT",
       "news": [
+        {
+          "title": "日韓小跌、台股卻重挫 他驚問「是被狙擊」？ 法人揭3大主因",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2cnRUN0ZTN2hqSGVRZ1BiZGVYQ3l0Yi1wSzdaSlduX0Ezcnp3bm1vdXE0UzJRT2VwVlhtSTNKc1otYks3bUZzWC1HWGFqQjFMWWxtcHFrbw?oc=5",
+          "source": "東森新聞",
+          "published_hkt": "12/07 16:55",
+          "related": []
+        },
         {
           "title": "亞股收市 | 英偉達財報風波持續發酵！台股重挫近5%，恆指逆市造好 作者 Investing.com",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oWXpvaEY5U2JjWkFoMmNVQ1o5V2FSWko2RWVWdkZHb2R1cXB1NHRmM1B4OHUzWWxIRmJqWjl1UXVEVVdKcHlJdkRTT1ZBclItdGtKS0NvVWNweDVIWGhJZU5SeFRwRWRvQmRXc3JTY28?oc=5",
@@ -225,18 +240,9 @@
         },
         {
           "title": "《日股》AI擔憂揮之不去 日經連2黑",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQajMxTEF2b3RmUWstMVVzOE44QlRLbWlvV0hrWXRZLVY2aTQ2dXdMZzF6TjRmcUI1eXI0dTRWOUo5cnloSjdQMUx0ZTJNUFFWRmw2Nm50eWp1X2NmN2xOVXhrRTlpcFFVYWllTDZ0QkNSbjZxQm1zSFFEa2RxNGpSNzlNajY4TkdFSktxRXpzeTlSUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmhNSWNvS1V5X00zOTBTZlhpZUdWeXZ4MTc1Vjd4ZUxCVzZIUUxrcmp0dEhEbF96TGpTVkY4ZEFtNW1VZEpmbFVQSkVfN05QN0JEVWtMbkFVY3ZXMDVNMnlycXV0SkFhVnpub3BEdC1ST1phRkFWdURWQ1NXWGR0STNjTkVSRmNY?oc=5",
           "source": "富聯網",
           "published_hkt": "12/07 16:14",
-          "related": [
-            "^N225"
-          ]
-        },
-        {
-          "title": "《大行》摩通：日股可成AI及利率波動中錨定 料日經指數明年底見73,000點",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3clI2NjIxaklQVWwwTVlrZjFTSEJPWV82SnJpX1JNX2FRMFJELUhwSllrcTNxcEZtcG5kV0h0UHp3bnZXTFZHQVN5R0FrSmZEcTVSMkk2SWQ1dlpKNXFhbkhtc3pDU1N0aHFFTVcwLXc?oc=5",
-          "source": "AAstocks",
-          "published_hkt": "12/07 15:53",
           "related": [
             "^N225"
           ]
@@ -245,8 +251,17 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-07 16:48 HKT",
+    "updated_at": "2026-12-07 17:19 HKT",
     "news": [
+      {
+        "title": "比特幣會被翻轉：後量子時代誰主沉浮",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mSWxDM2FkaGt3N0w1c3VKNDNudUlBRXVXUFhhSHhuMjVUN1NtS0stcGpoejNBSEVJRkhDQjJ5MTN5bDV2cjNhSjdwRG9FZWM?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/07 17:00",
+        "related": [
+          "BTC"
+        ]
+      },
       {
         "title": "聯準會議息對加密市場意味著什麼？比特幣價格能否重返5萬美元？",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYTBVOXFaekZPbVBEY2xYWGhjVk5yWkszOWdvY3plbDZZZWwxOHRpelh0SnpKZXFJSUNRVU5ITFNtWjVrbC1la1F2Mlkzb0RFR0xXaGhIdjhUb3hXcHQxbUNPZ3JMNWRZYllZUnZ2b1Bhc2UyRzVHZW00U3hXbFBEOEs5RXNDYVQ3UmhJVU44MlRvU01sb292aVNqOEZCTXFtWU54NkJwLXNRTmx6RU0tS2p6el9GX043ZXFDNUxkMHFiNnJENnlhME1R?oc=5",
@@ -264,13 +279,6 @@
         "related": [
           "BTC"
         ]
-      },
-      {
-        "title": "艾達幣ADA連日反彈重回0.13美元 Cardano鏈上活躍位址單週增逾三成",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DbTNoeUozMVNjMlpCcW5jQ21ZYkxNa0hRMUNhLXdsUVY3Zk9iSGxvNXQ0Qk85TnJ0QVM4WkhpRlVndjdVazVtbURrQ2d4V2c?oc=5",
-        "source": "品傳媒",
-        "published_hkt": "12/07 14:51",
-        "related": []
       }
     ]
   }

@@ -94,31 +94,29 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-07 17:19 HKT",
+      "updated_at": "2026-12-08 19:09 HKT",
       "news": [
         {
-          "title": "《港股》恒指全日升79點 MINIMAX續漲12% 美團升逾3%",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JRzVZQ3NkRXBOdDVXN0pXd25vdGxNSUxBZDBLLWxjXzdWVHRWTl93OUhBeDBXLXZTYmpRY19DeVAtbmpNOWJyOEtNUVJGMEpIMGQ3Z0FkVy1reHAxZlNOYkVfaXQ4N1dwaGJOYzBibUw?oc=5",
-          "source": "AAstocks",
-          "published_hkt": "12/07 16:44",
+          "title": "Top 5 港股千億以上公司漲跌幅（12月8日）",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPOHJsWm1QMTVFb3k2WVNDc3RzeG95UVdkN3ZZRkgxVGRJdGt2S1h6UVhXWGJrSkE0Y2prMklla2RaTW5CYklaa2JxNjYwVG95ZjV5YTBPQ3FjQkg1ZzdYSm5ScEdKWTkwRjNUczJrbk1GdEk0Y3BXRTdHRWQxNUhqS2ZOWkJHRXdyeEZPWTJycWJiamxWbmdpZkpEYnNnMjlZOHdpR1k4NG5qUUdGbUJkcngxTGN5N0dXN0JZRXBKTzBBMzAzY3BOY1lQZldlaDZ1cjZzcFNHVTE4WFBWR0hoM2VfODF4Z2F6eTlsTWRVV0FGN3FhN29URDExZFlNQ0NscHFwZllfS1lUR3FuN2dnTzhn?oc=5",
+          "source": "HK MoneyClub",
+          "published_hkt": "12/08 17:22",
+          "related": []
+        },
+        {
+          "title": "【港股收市】恒指升200點 「寧王」逆市挫近5% 生科股買盤勁",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pWW9rZDlEMXpWVGFoLVBlU0JBS3pNN0ZwZnZFVWVGeE5EZ0NOWG5KMTk2YmtPM3RJc05HMmFjWTZDX1I4NVkyb1g2RWZJcWlHX0JobW5CZ0p2QVBXa3phZXNEMENzU3JiSDlfZ3VB?oc=5",
+          "source": "Now 新聞",
+          "published_hkt": "12/08 17:15",
           "related": [
             "^HSI"
           ]
         },
         {
-          "title": "港股收評：恒指升0.36%！茶飲股、黃金股強勢，內銀股下挫",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EWVJzWlFQckY1WFdqS20tNFR2NHBPQTU1TGIzZWhyMmo2MFRabGJoRThoa3lRWUx6ZmJKTW4xNXdBRG8tV1ZXd1NSOVNONWJhZmlSY0IwYTVjdGpUNkZXMWV5Z2o0RmtwWkE?oc=5",
-          "source": "TradingView",
-          "published_hkt": "12/07 16:38",
-          "related": [
-            "^HSI"
-          ]
-        },
-        {
-          "title": "〈港股盤後〉恒指升0.36% 內房股午後拉升 大模型股走勢顯著分化",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3VjdLQzZzQU8yWE1aTTZrY0tJeGdoME1udEZSODF5TG5kODVFTEhwMUFrMGM5YThSeVZLakdISl93aF9oOWRkcWs3V0JrTFk?oc=5",
-          "source": "鉅亨網",
-          "published_hkt": "12/07 16:33",
+          "title": "恒指走勢丨兩連升再彈200點返10天線 寧德時代跌近5%",
+          "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOSDM2cmlhT1R0NWtmLTRaMHhoeXZwYXB4a2JCV1E2bVkyUThMNlpYSU41Q1dvVXh0djJyU2FaRXZvTXNOakdJN1U1SEhBbnNTOWtqY3h3YXRiNWQ4X1ZNWU84MkptazFnVFhYUEZnRG1qMHZUNmlHaHlLSGdaampSVjlfcV9oZGdnQVMyRnJTZWlBQVpqanhRdi1hSTRmbWtkY1JOcTFQUThxbDJuNXhkenI4MmFfMThVdUQ0RnBKQ1A0Yk92UGprTnE2YUFMd2M3NE1veTdJaktqVlJUTkx5RV83X0pfb29lMjZuZm1XQzdYMlB1WmtoZ0VHa1BIeUxnYVRUY3BPRXp4X1pqTlppTjh5VkpJMHJVTklCaFhmY09QaGRVVDN1ZlpTb3J3cXBQLXVfaUtQMVpkWG0zUU80Wm4wdE41b1lLSzdxb0tsQm0zaWtkckxLU0ZpMEE?oc=5",
+          "source": "信報網站",
+          "published_hkt": "12/08 16:49",
           "related": [
             "^HSI"
           ]
@@ -160,29 +158,29 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-08 16:20 HKT",
+      "updated_at": "2026-12-08 19:09 HKT",
       "news": [
         {
-          "title": "費城半導體再度回測，頭肩底型態築底失敗！！",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XVlFHVW5yd3JxLUdZNC1oX3JjdE9lUHRqQ2VNYk1oYWJ0VzdwOU5FdjIzWndDaDN3Mjk1aTVZWk1kdC1tOE1zN2haNE9qVk96eVJzZlBLS3p2dzZjaEtsUFkzU2lOVEIyOXZtQjRXQUY5V2VYWEVxSTdB?oc=5",
-          "source": "華冠投顧",
-          "published_hkt": "12/08 16:06",
+          "title": "外資賣轉買！國家隊同步加碼「這檔ETF」7萬張",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsUTQ4SThoTXB1ckg1TjQ0VHIyZ29yVGJZYlZVRTBKNjBNNVdBNTFIeHlBeGhqMkZKVmNvN2xMOEZtU04wYWpZQkJWaw?oc=5",
+          "source": "三立新聞",
+          "published_hkt": "12/08 18:47",
           "related": []
         },
         {
-          "title": "TWA00 加權指數 - 台股小漲 90 點 三大法人卻賣得比昨天多！今天賣超 281... - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94SXc4ck9zSGVwckFkV253OF9teUlyUHN3dzZwaEl3b25udmJ0T3k5aC1QM2tNbTA1N3B1dWRYZTVPVFZjVW1mVTR2ekdKT3JZOThOY1lzSWw?oc=5",
+          "title": "TWA00 加權指數- 美加嚴晶片出口管制，台伺服器廠出貨穩健- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oMzU4aXhpNjk1UGRQUURYVTJYRnNVSXRMcnRUbGVGVUYxcWNNaDByVGFJOVBvcno1OFY5ekkyRml2MzZXUnY2WGFRQTNBWVN2ckoyRDRFTHg?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/08 15:40",
+          "published_hkt": "12/08 18:33",
           "related": [
             "^TWII"
           ]
         },
         {
-          "title": "TWA00 加權指數- 墊墊買！ - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01dHlnT3UtVERfc29TVEJyWlFTOTIzbm1WUmo4THBBMm5VaHRMdm8wdXBuTnhMaGZCU3hub09ZZ2Vjb1lLT2pZeVN1d0pJQTFaNzNZQW9IWHQ?oc=5",
+          "title": "TWA00 加權指數- 今晚內部訂閱直播。本篇滿100讚才有開放外部看回放。 - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CaGJ6SE9HYWdTLVVNRHpHbmRjSHNVMVEtR1Zac05BR3paX2x4cjh2VWRSbm9IYTA1YnlaSGxtczJHQlhKSmkwUVdVSy0xWXFvN1YxU1ZyQkk?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/08 15:37",
+          "published_hkt": "12/08 18:14",
           "related": [
             "^TWII"
           ]
@@ -220,57 +218,61 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-08 16:20 HKT",
+      "updated_at": "2026-12-08 19:09 HKT",
       "news": [
         {
-          "title": "《台股盤後》量縮收漲90點、日K翻紅，39K得而復失-新聞內容-基金",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZlNzT21MZkNJU2MwNFBQOURMWG1VSzR5RWlzTTU2WjhILUFYbDAwTVRFMTZjQ3ZvU2M2dUNhOFdZRU5kdDI1WkpsSUoyUlg1dFBEbjVobzRRZ1QzdUFPZEw0c1AwV3NCclozblNvT1ROYURJdURYRHloelNJLWVrVTlSbWxyWTlRTExTcXRteTQ?oc=5",
-          "source": "MoneyDJ",
-          "published_hkt": "12/08 16:08",
+          "title": "《日股》日經收漲0.65%，重返6萬點",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeThlNXZyRU5HNEZkNF8yVUdwY2pBanlGbmNXRkRxbEVfYkRaT0daNjZ1RkFPVjF5aVM0MlZ4TUE4Q3J3R3Bad1hTR0pTNGY4cjdHcFVVZGFFeVBRZ0hfSTVmcnkzZTRxdE93Rk5lZ0NZQVAzLVFPbTFxSVNHUXNGUkJ1OVU0bnZCdlVLaEZJZmo0Zw?oc=5",
+          "source": "台視全球資訊網",
+          "published_hkt": "12/08 18:35",
+          "related": [
+            "^N225"
+          ]
+        },
+        {
+          "title": "亞股收市 | 韓股上演大逆轉，日股重返6萬點，AI拋售潮告一段落？ 作者 Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wbWhRWnJnOUJDSE9QY3p2YnJyUXdIR0JSY0NlLUVFVm1IZFY1bkNBOHRxSFgzcmVrbE56a2dXYlZaTmZBUm4zdEdyc2xCRWZHVUtIckxXbmJfNWFoeDFrZ21GRWU5VFhrd1BHelJldnY?oc=5",
+          "source": "Investing.com 香港 - 股市報價& 財經新聞",
+          "published_hkt": "12/08 16:46",
           "related": []
         },
         {
-          "title": "市場對AI企業前景疑慮再現日股微幅收漲| 全球財經| 全球",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsRUFLMkd6TUdSRVd5X01VbnhLUnFRNi0yTHpTTzF3N3h3bC0tUG5tYlZ0ckNNeG8ybS1HX29GZk1tRzlwMmNwcE1zOC1tWnZa?oc=5",
-          "source": "udn",
-          "published_hkt": "12/08 15:43",
-          "related": []
-        },
-        {
-          "title": "《國際經濟》日韓台股反彈 那指期走高 專家看好AI「鈔」能力",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSzdxMDN0MjJNRHF6T0ZId196UjU3eExsSDdfTUVlNHhfZTRlNUJZc2dwN1V6VlhzZWMzc1J3LXEwZzRNYUl5bmxtSTFKeGVJVklDeS1TOVdwd1JwbW1vQlA1Z3RzZi16b21ld09xNlYzVFQtSjVCU3hkVHoweXdIMW1LTHhxNVZ5?oc=5",
-          "source": "富聯網",
-          "published_hkt": "12/08 15:38",
+          "title": "日股繼續下挫巴菲特光環仍在| EBC金融集團",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiMmgtQkdmM3BSQmxEUEp2aVVwQzVkQktHemhUR091WHU4V1N3Z0NnZ3lJWkVqamVtTC0wNzFqVVRzU0d2cTQxdzZKajN4dlgwRk9nNw?oc=5",
+          "source": "EBC Financial Group",
+          "published_hkt": "12/08 16:39",
           "related": []
         }
       ]
     }
   },
   "crypto": {
-    "updated_at": "2026-12-08 16:20 HKT",
+    "updated_at": "2026-12-08 19:09 HKT",
     "news": [
       {
-        "title": "主要加密貨幣行情，比特幣升2.62%",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkNDakIzUzNqdUU2b0E3bUlZOUZhdmNvZE9rM0JhTzNRQ3E4a205MzdSbW5MX1N0YWZlZ1JGMjk3azJ0VWdrb2MzeVd4WmdqdElOcC11Q1VHcm4xa0lJRDZYQlEtRUpzS2pia0w4SnJIaGJ5cERUOUFTSGJDSGRYOUNEcUFwS3VfazVqY0g0UjBhVVNrVXF1NF9KTk82Xzlf?oc=5",
-        "source": "etnet 經濟通",
-        "published_hkt": "12/08 15:01",
+        "title": "今日加密貨幣：比特幣、以太幣與 XRP 走穩，各區塊鏈網路加速後量子轉型",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYkVnbHFqdlVwcjA2bzBhYnV1TWp2T1h1R0VyYXByZEUtREh6VkNoQTRLM1NWaFNqOFVlOWNLczFQallUdlQwOVg0S1Vlb205S0JGajc5Mi1ZYmFxcjV5VTNZVW1RUUlpczlraUotV1Fsa0hlMVVxWmNpd215MWtVRXd3Z2J3am1rYU5mMWZlRFFBcGZ1aUQtTzUzb0Q4SWlXV21kRVNPYkZkSmh0X2lxUkNBWm94cjc3ZURvelliaVFJdlZ1c3piVExVZGRNbmllZUxfd0ZDSVhtbmxvaVAxZERtOGF1UmN5RHNzMFZ5dW4?oc=5",
+        "source": "www.tmgm.com",
+        "published_hkt": "12/08 18:19",
         "related": [
           "BTC"
         ]
       },
       {
-        "title": "《富爸爸窮爸爸》作者宣稱因AI風險清倉加密貨幣，打破六年看多立場| 區塊鏈",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoTXZlTDZHWEdMVU5BVktCc3FVNWlycWxRVkhHU0V5dEpFLWltNjQzZWJ1YlJ2R3VkNkMtOXF5WFFxTngwQUJXUw?oc=5",
-        "source": "鉅亨號",
-        "published_hkt": "12/08 14:40",
+        "title": "调查员Darcy：正配合警方调查Solv冻结用户50枚BTC，未发现资金直接与Solv黑客关联",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYejBFX0YtQjkzSWRVMjNGbldvVktCNFl0VmgzdzRpdE5qczVZOW1NSEJLRTBQR01mb3Y0ay04OENiQ0Fxbm1nT2tJRGl1bldMODZJSmRMY0N6Wk9UOERyRGpJaGRSUQ?oc=5",
+        "source": "TradingView",
+        "published_hkt": "12/08 17:35",
         "related": []
       },
       {
-        "title": "德银分析师：比特币下跌考验“小叮当效应”，安全假设已成市场变量",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBySFFqekdyd0pKMkVBb2tlUzRHOGRBUHFuX1MxSWVJYlJHQVVaV3ZpM28xMHJJX193VGtLTUhsNE9Cb0NLdjV6MTB4UmV0NEowclRHc2k5R2FTZVZEY0d6OGxvVW01QQ?oc=5",
-        "source": "TradingView",
-        "published_hkt": "12/08 14:28",
-        "related": []
+        "title": "比特幣和黃金接下來何去何從？在對美聯儲加息進行定價之前，了解所有宏觀因素",
+        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPM1BZM1RqcHJaMzhsWmZpek0xOUg0ODl0OWREYlpPX1ZJR0xCVUpJYUJ3V0lnN0pOeEUyZEV2ZktNRDJ4THcza1VoempzS1U0Q1pkcl9Jam12eWZSX1pDRnZ5b2U2eFk3eXBGbG5vbkhhZ0FOVmltTktKLTBGSlMtOHkxTzNRN0RuXzFmNjMxRFpqQkpUc3NMVXpoSnRBWkZIXzU0ZDJ2TGxmTlZFVm1OMXZlVzFwbkdHaWxEcmdCa053VTlZeE9TMHRHQVBpYXpzZTRIV2lfbHFEUG4tWEl0SE9IOWQxZ2JpM2M1aUpfSG10U2VLTkxPMXFrWHhYeFFnc2hXa3oxNFRDTDZvUGpv?oc=5",
+        "source": "FXStreet",
+        "published_hkt": "12/08 16:53",
+        "related": [
+          "BTC"
+        ]
       }
     ]
   }

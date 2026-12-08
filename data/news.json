@@ -32,28 +32,30 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-07 12:21 HKT",
+      "updated_at": "2026-12-08 10:50 HKT",
       "news": [
         {
-          "title": "美股開啟首個23小時交易日，市場接受度仍待觀察",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91VEkxLXVxcnNjR1VkRzRpZU5rRnpvR0Y5Xy1mOHFURkFKR2ctOTN4eWFZNmhyRlctaXdENDkyRHZxeWZLWjRZR1loT0E5X1F3bE1yV0dxRHMtRC1zdkpESHNMaVVsdHdKeFBsOUNIUlN5N2dKVDRj?oc=5",
-          "source": "TradingView",
-          "published_hkt": "12/07 12:13",
-          "related": []
-        },
-        {
-          "title": "台股零股同步開盤、美股23小時交易！新制上路帶來的影響一次看",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkVnFDM0l4T2dyem1la3dOQ3U5Y21yRGhLdUdBNWtvZmFrMEYyRTg3VmRUclRwLWR2U1BSZ2NfSkxqN3BZR1RaYURwOXBLSjg?oc=5",
-          "source": "鉅亨網",
-          "published_hkt": "12/07 11:39",
-          "related": []
-        },
-        {
-          "title": "聯準會2026年收官決議領銜「超級周」：升息幾無懸念，2027點陣圖、CPI與AI業績共同檢驗美股脆弱反彈",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5OMERPSTZQM3ZrVnp5SnBFb2xXUUJLTi1qWTdXRExYUHdRWHRvMVdIa0lZVllGMnJlRE1wcXFycXhXNzhXQmxHdg?oc=5",
+          "title": "大摩Wilson：聯準會一旦升息沒那麼鷹派，美股比4月以來任何時候都更具吸引力| 美股",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5NRVRGQXNjODh1VkxzT2twT3k2SkFzSmRtbXBQUWZDUC1fdmNJSEZmM2pVS1I4TTdjbl9OaUVzR0dUZWhsN1lsYQ?oc=5",
           "source": "鉅亨號",
-          "published_hkt": "12/07 10:23",
+          "published_hkt": "12/08 10:42",
           "related": []
+        },
+        {
+          "title": "美股啟動23/5模式 夜盤延長恐衝擊亞洲市場",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Fd3JLTk5TRWhsaVFNVnBVN2VkbDBEYm4zbHA3M2psUFRuUl9CUU55WXptbG5NazlmSGdlR2JiempBYy1pUi1xOUp1Z2tWd2dIMkVuZ3Y3TkVpampLVnhkctIBZkFVX3lxTE5Oa3NCX2g0R2FYb21iQlRST0l4MHYwMlRFUW1FZDhCWkcwc090MVA3cGlTbkNuRXJlaERZV2xEblJoSnJHZkFvNGR1ZGcyYVowV2JrRmtmMVNhT0VOWnZMY05Lb21vZw?oc=5",
+          "source": "新唐人電視台",
+          "published_hkt": "12/08 09:37",
+          "related": []
+        },
+        {
+          "title": "錢鏡你家1／輝達鬼故事還沒完！美股達人減碼持股　等1訊號再進場",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LeDRYeUtRLXRVN2gwVUp1Wl93NTdoZnFVcWF2VllYU3dKbG5xVFBna2ZTNDJ0YmFnUVVTYXNGa2d2NDh2d3ltVUh3OEM0LW5PNVIwR0tlYl9kMnZwa0JJZ1B30gFnQVVfeXFMUG01c0ZTRFlfQTU3andkTmxxM2llVjMtN0RZRW9rWFNxNkNvbU1pZkQ3bFA0UnFKQTVTVHNGMkZPcVdVR0xIN0ZBTjBTVWpNNFFZa1QzdTJra3dabE9EN2pqclN0ZWxqdw?oc=5",
+          "source": "鏡新聞",
+          "published_hkt": "12/08 09:20",
+          "related": [
+            "NVDA"
+          ]
         }
       ]
     }
@@ -251,30 +253,30 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-08 06:00 HKT",
+    "updated_at": "2026-12-08 10:50 HKT",
     "news": [
       {
-        "title": "交易時刻：量子恐慌暫緩但反彈阻力重重，比特幣5萬關口及5.2已實現價格仍是關鍵考驗",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOGYyVmpNbWRabDIyRlN6M1h2RXI4RGs3UlpNNDhsOHlEd2ZXMzJNczdndlNJbW9ObjcxS1dfb1FGbE5oRFZVaHZmN2ZTRVhOWU9aaC1qNDFqOHk2eDFlWFFpZHp3QUZIX0xwSFhLU21UdGhPNnlUa3NzQWVEWXo3VkFBWHMydw?oc=5",
-        "source": "PANews",
-        "published_hkt": "12/08 05:01",
+        "title": "纽约时报：Anthropic与OpenAI先后发现椭圆曲线加密漏洞，均未直接回应具体发现",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3Q3NtTDE4M29WM2pmZnAtcGxzNlFhSm8yeU9rSS1IU3JocEd2VXdMX2N3R0xBYjNQVDJPaUFKNU1UUEZNc1ZNLUtkT0EycWZ1S2tIaEstTTZPTTNvdU1lUW9lMHBHQQ?oc=5",
+        "source": "TradingView",
+        "published_hkt": "12/08 10:23",
+        "related": []
+      },
+      {
+        "title": "1 TTWOB兌TWD | 將Take-Two Interactive Software, Inc Tokenized bStocks兌換為Taiwan New Dollar",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQlNhakMxWTF5MThpY0N6S2lWWWE3SXRDWnpHU0FqczF2NlR1dTNoYjc4WUdCZWx1d2RFQTh3aXYwOGxKVU9WV2RZUDJSYi00RWhZU2lrcnhKNjZLVVJhUUdDS2xLbF9DbFVpZlJSbnBuLWFTX0JGdFNZbzF2cnlJQlFYanUyYWI4M0Q5NlVaWXQzTmVTU0VN?oc=5",
+        "source": "WEEX",
+        "published_hkt": "12/08 10:12",
+        "related": []
+      },
+      {
+        "title": "比特幣反彈近20%！本週能重返5萬？要先過CPI、聯準會關卡",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeXFPckY4S1dLcFc3R2dWWDhuVkFXeGwzc0lOZXlDVV9kemNQV0xkVXRUdnZLVjRTTVh4MTlDbTBWMFV5RnJjUDZsdEwxWEVSVV9zbnh6cmpfWXFtdDc4Y1pZdjY4TXRveXp0ajBwbHNMdGN1d3lBVzJFa3VKNFI1TmxB?oc=5",
+        "source": "加密城市CryptoCity",
+        "published_hkt": "12/08 09:33",
         "related": [
           "BTC"
         ]
-      },
-      {
-        "title": "以太幣價格預測：量子運算引發賣壓，BitMine 仍持續買進",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNkV0MlkzSW9CTF9vVjJaQWxhZG9JMzNpblNaTkNxM3BOZDRLNmd2ck96Y0hPZmFfVjI4bW9BaVFLYlRZQ0Q2QnRjTDhBek1oNXMweDBQYy1vaVJuU1pOMS1rTVctdl9vMUJELWZ0U0tsMjhkUDZvbDZ6TTJEUElQaGpQeFhJdURCdjBSaG8wcDJUc1BqUFA4bFhNc0pJSmF5N05yT0FRcjk4aEUzWXAzSFZDbVhVa0RBLXBrTFZGYkVORTI1MkZ6SnNqZTlsMmw2THdaN1B4VzdmdWV4Rnc?oc=5",
-        "source": "www.tmgm.com",
-        "published_hkt": "12/08 03:08",
-        "related": []
-      },
-      {
-        "title": "数据：15552枚BTC从未知钱包转至另一未知钱包，价值约7.37亿美元",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80UzZUNExzcW1SNjlkZVU0QnVsWEotY0N0Z09kclBuM1V5RVhDWFUyZWNCTnVFRUltczB1ZEhwVmxMdlFVSWF6T1JndDZ3RjlGbU44bFN4YlZIYzBfRTdYVDNZcE9wdw?oc=5",
-        "source": "TradingView",
-        "published_hkt": "12/08 01:57",
-        "related": []
       }
     ]
   }

@@ -249,32 +249,29 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-08 19:33 HKT",
+    "updated_at": "2026-12-09 01:57 HKT",
     "news": [
       {
-        "title": "XRP ETF單周淨流入283萬美元，為何與比特幣及以太坊走勢背離？",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb2xpVXNrSXp5U3ZocXpKOG5JYl93UkZnQjB3ZDVXQXh4WTdqa0VNWjNzNzZSa2c2djNxWmtNOC10akQzbmRORW9rWTJUekVXZ3A5Zm5KZVVGeHVtcHcxanIxQWFHZ1g1TEU2b01Qb2ltS3B3aXhVVWhNam9iN3VaSmtjQmhGRHd0bUdUYWs2dnU0dldhWGd1cldMTFhxSWM4RG4tQ2F6Y2JuYVRSMUxFWkZ6Q1RYMHJH?oc=5",
-        "source": "MEXC",
-        "published_hkt": "12/08 18:54",
-        "related": [
-          "BTC",
-          "ETH"
-        ]
+        "title": "NEAR Protocol 提前抗量子時程！2027 Q1 推混合共識 nearcore 2.16，2 月初主網上線",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVHVkQ3dhdzdnWE9Sd01ZNnVFLUhUeWJjYVdpMUxfYXp5cWVKdTk5dVd0dDVzRVprZEJyTEROVjB3TklfYmxrVk1nR3lTd1JDd184TV9jbXFRRkFiakdHSmQ3RUEzMndBbHQ0VHNlcWJ0WmctU2ZUNlo5UERWNXhNQ3dR?oc=5",
+        "source": "動區動趨",
+        "published_hkt": "12/09 01:38",
+        "related": []
       },
       {
-        "title": "今日加密貨幣：比特幣、以太幣與 XRP 走穩，各區塊鏈網路加速後量子轉型",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYkVnbHFqdlVwcjA2bzBhYnV1TWp2T1h1R0VyYXByZEUtREh6VkNoQTRLM1NWaFNqOFVlOWNLczFQallUdlQwOVg0S1Vlb205S0JGajc5Mi1ZYmFxcjV5VTNZVW1RUUlpczlraUotV1Fsa0hlMVVxWmNpd215MWtVRXd3Z2J3am1rYU5mMWZlRFFBcGZ1aUQtTzUzb0Q4SWlXV21kRVNPYkZkSmh0X2lxUkNBWm94cjc3ZURvelliaVFJdlZ1c3piVExVZGRNbmllZUxfd0ZDSVhtbmxvaVAxZERtOGF1UmN5RHNzMFZ5dW4?oc=5",
-        "source": "www.tmgm.com",
-        "published_hkt": "12/08 18:19",
+        "title": "CoinShares：比特幣處於深度超賣狀態，市場對量子計算威脅反應缺乏理性",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1obTAtWEpaVnRmV2t4N2pWZFJRanpSRC0xQk1BdVlXdGp6U19TaFFHeGZHN09iRXFOU3A1endMWk54amZjWGg2WGt2dUdFVFU?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/09 00:05",
         "related": [
           "BTC"
         ]
       },
       {
-        "title": "调查员Darcy：正配合警方调查Solv冻结用户50枚BTC，未发现资金直接与Solv黑客关联",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYejBFX0YtQjkzSWRVMjNGbldvVktCNFl0VmgzdzRpdE5qczVZOW1NSEJLRTBQR01mb3Y0ay04OENiQ0Fxbm1nT2tJRGl1bldMODZJSmRMY0N6Wk9UOERyRGpJaGRSUQ?oc=5",
-        "source": "TradingView",
-        "published_hkt": "12/08 17:35",
+        "title": "Bless(BLESS)截至目前缺乏可觀察的市場基礎設施",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWkFBRjFyYVpBNkl0VjRIcjFHcmhROEtyTHd1cjJfQ3A4Wlh4b3RtaDRWWGREYUZIVF8tZGxPVlJDN2VuaG0yR3FuX0R4bzdGLVkwTjhxQ3NlSW5kbTkwMVJfZU1PTERLcTBYRW1BZGtGd2dFQlVHZnR0TE5qbHZNT2FBcVVsZVh4eEY4eUJGWjNORnZFUWE3b2xWRkstOUh2cElxOXlWZ2JQNDNj?oc=5",
+        "source": "OneBullEx",
+        "published_hkt": "12/08 23:55",
         "related": []
       }
     ]

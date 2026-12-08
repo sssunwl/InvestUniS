@@ -249,30 +249,32 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-09 03:10 HKT",
+    "updated_at": "2026-12-09 04:39 HKT",
     "news": [
       {
-        "title": "NEAR Protocol 提前抗量子時程！2027 Q1 推混合共識 nearcore 2.16，2 月初主網上線",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVHVkQ3dhdzdnWE9Sd01ZNnVFLUhUeWJjYVdpMUxfYXp5cWVKdTk5dVd0dDVzRVprZEJyTEROVjB3TklfYmxrVk1nR3lTd1JDd184TV9jbXFRRkFiakdHSmQ3RUEzMndBbHQ0VHNlcWJ0WmctU2ZUNlo5UERWNXhNQ3dR?oc=5",
-        "source": "動區動趨",
-        "published_hkt": "12/09 01:38",
-        "related": []
-      },
-      {
-        "title": "CoinShares：比特幣處於深度超賣狀態，市場對量子計算威脅反應缺乏理性",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1obTAtWEpaVnRmV2t4N2pWZFJRanpSRC0xQk1BdVlXdGp6U19TaFFHeGZHN09iRXFOU3A1endMWk54amZjWGg2WGt2dUdFVFU?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/09 00:05",
+        "title": "【即時新聞】Coinbase(COIN)示警升級加速，比特幣回跌22%面臨技術大考驗！",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjhXS3paLTRWb0dfazJja1RUdUNIMl9JQjRnQ1FvdV9wUXRrbzNwY0hXX3czbE1EU21sQkVTalQzaHNZNzJtMHFCTTVxMGpCZjFfSzJEd1JQeWRXQUtXU3dHZXFMd1JkeVFLblBDYzZhMm5HWkhPUXJobTRuWUZReG9CVmVXdmtMLTQ0WUNBaVg?oc=5",
+        "source": "CMoney投資網誌",
+        "published_hkt": "12/09 03:45",
         "related": [
           "BTC"
         ]
       },
       {
-        "title": "Bless(BLESS)截至目前缺乏可觀察的市場基礎設施",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWkFBRjFyYVpBNkl0VjRIcjFHcmhROEtyTHd1cjJfQ3A4Wlh4b3RtaDRWWGREYUZIVF8tZGxPVlJDN2VuaG0yR3FuX0R4bzdGLVkwTjhxQ3NlSW5kbTkwMVJfZU1PTERLcTBYRW1BZGtGd2dFQlVHZnR0TE5qbHZNT2FBcVVsZVh4eEY4eUJGWjNORnZFUWE3b2xWRkstOUh2cElxOXlWZ2JQNDNj?oc=5",
-        "source": "OneBullEx",
-        "published_hkt": "12/08 23:55",
+        "title": "NTH 今日股價：Nth Cycle Holdings, Inc. 股票價格、行情與圖表 | MEXC",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95eGxLcEx2Q3JnX1MxekRSQXE2bklacHIxWFJoVXVJNjF2cTIyTmNNUGl6Ulhic0xoN2M3SGFYN2owckVuUXlUaUhkLW5WUQ?oc=5",
+        "source": "MEXC",
+        "published_hkt": "12/09 03:07",
         "related": []
+      },
+      {
+        "title": "加密貨幣價格預測：卡爾達諾、瑞波幣和比特幣——12月8日美國盤後綜述",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRlNkQUZYdDY1ZkVnMmdodXRnY2FySkRVMHRCZHlnZ3dHWVhmekZGOTZVMWJORElianJSdUNiSGFZd3lWeWJUeXZDRDVnOU9acURLQ1FZTDRzVnlsVVJpQ1ZJS08zV0FfVzhvX1YxM1JIcC1vY2R4cEVVc3JfTENTb245WC1reUw4Z25lSTJfZWs0REI1OXZVV2kzdm9vQjJua2JMaVZmTTR0QWFpVXBXLTNHdG5JN1BmSlhPZW9LVVZoWEREVWdMaVpRU1FlR2NSZlh0VlFFSDVJRm5uVzE4aw?oc=5",
+        "source": "FXStreet",
+        "published_hkt": "12/09 00:15",
+        "related": [
+          "BTC"
+        ]
       }
     ]
   }

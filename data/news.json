@@ -247,31 +247,34 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-09 20:14 HKT",
+    "updated_at": "2026-12-10 04:21 HKT",
     "news": [
       {
-        "title": "Robinhood在美推出加密貨幣永續合約 比特幣、以太幣最高10倍槓桿",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wcWdlcy1RUnVGeU12OERBMXo1UV91VUJLTldZVkQyVTM1RThwMU5lc3Zsa3A1djhBQ2thVHM5Q19tNFczWWVJdERhb1lpenc?oc=5",
-        "source": "品傳媒",
-        "published_hkt": "12/09 17:49",
+        "title": "Fed 點陣圖偏鷹》美股三大指數盤中下跌，比特幣跌回 5 萬美元下方、以太坊失守 1,500 美元",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTk82S0MzdVQwU3RZWWgyUUFPVThzeEN2ZlpKNUFWYjJHS3QwYWNJQUhQcmxRdDNMUmM0VUdLLWNNcFY5NUZtM1dsM0FkRl9tSnpsRHJDTmhrT2o3RGIwN0kxRFVubXpXZWtGaTZTUG5GYWppZVc3RWhpR1U3RGQzRVJydlNSeTA5YTY2VE4ySl9HbnJQ?oc=5",
+        "source": "動區動趨",
+        "published_hkt": "12/10 03:35",
+        "related": [
+          "BTC",
+          "ETH"
+        ]
+      },
+      {
+        "title": "比特幣回升突破5萬美元",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tTjNUV29UQ3AzbkpQQ0Vtd1hxdVRrZGtBZTFkWG9qOXdTekFlS0RHUXRPRVJtLU54bnNXU095Y2FHZVpqV29zTE9jV2xoTFE?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/10 00:32",
         "related": [
           "BTC"
         ]
       },
       {
-        "title": "ETH 以太幣價格、走勢、市值和最新消息",
-        "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQMGh6S1dpaTBzQmc5MzBGLVVRelVKWVQyU1lHX19zcDRuWWVaaURuTHhMSk9hV2NMNUtwY2l6WHVodXJIbXBKUU1jMTNHaFlYV1lhbTc0Z0xfc2pPUGpqTUFtTFl1ajI3THVic1RVTi1XX2JSaEQwSzY0LTNYeVN3eUU2QlZGTnZubEc5TVpkTUsxWUdUaDU4QnBvcURValV0OEwyZ3JoZFJrdmJZNzNPTG9pQTY5LW0wdVVLT21fSzU2RV93V1A4a2ZweE85eDlmSXVGTUVnakJlY3dlcFlNQmctNU5IdW9SSXZaelZwSzlqNmpicjA0dmxZX0JrUTFGTVN3V1VLMDgySEZCeVVpcF9DTnRfeXA5NzF4dlM1eklteFNoUV96X1E4U2VPX2NLRjgyT2h5aFpLY3dKZ0lGQzQ5WXI2T2NrX2xUd2hETjBoZGJMVHN5cXNfeTU0Q2xIUVVocVdhTWVwMlJnLUZjWktnTUNJOWdoTnc?oc=5",
-        "source": "Moomoo",
-        "published_hkt": "12/09 17:42",
-        "related": []
-      },
-      {
-        "title": "以太坊基金會協議團隊設定2029年12月期限，推動三層實現抗量子安全",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Qekdnb3l1VFdlQ3ZUOGJkOWpYUVpWcTZoWkw1d2tPa3RjN3Y1WXZmNUdjNWtfVTdsVXpoZndjTHhGSkprWGlibnFBRUxXTkE?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/09 17:30",
+        "title": "比特幣重返5萬美元上方，美聯準會「最後一加」懸念待解",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DQjFXNmZMbWIzVTBSMHZ2bVh0NWNuaTZERGNIUWdRSkE4cUZiTTdzWG81X3lWdGcwZkxTSVhQZF91a21haXRqUGZxVUxIazFaQzJxaDU2ZnpaWG5mUzYyYmVtUHc4OUxEeE1uekZ3MllQWWkzOTd1VjVR?oc=5",
+        "source": "BigGo 財經",
+        "published_hkt": "12/10 00:25",
         "related": [
-          "ETH"
+          "BTC"
         ]
       }
     ]

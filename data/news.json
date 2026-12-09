@@ -247,8 +247,15 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-10 04:21 HKT",
+    "updated_at": "2026-12-10 05:52 HKT",
     "news": [
+      {
+        "title": "交易時刻：量子陰霾暫散，ETF資金兩日回流，BTC在5萬美元關口下靜待美聯儲「宣判」",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcVhkdm9DVnlyVTBJOGd0eXp0SFlLMkNUb2JnaFBHcm9uQ0VLblYzblRjeG95dUU1amxFMzBJdTQ4Ym0xMUFrcnlPeVNqNzZJMjJfbVg4UC1qMWJXOEJMZUgwRkNrYmFMWG41MVNRNThIWTdEY19NMzd3RUlsS1dIclJYWWpHZw?oc=5",
+        "source": "PANews",
+        "published_hkt": "12/10 05:15",
+        "related": []
+      },
       {
         "title": "Fed 點陣圖偏鷹》美股三大指數盤中下跌，比特幣跌回 5 萬美元下方、以太坊失守 1,500 美元",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTk82S0MzdVQwU3RZWWgyUUFPVThzeEN2ZlpKNUFWYjJHS3QwYWNJQUhQcmxRdDNMUmM0VUdLLWNNcFY5NUZtM1dsM0FkRl9tSnpsRHJDTmhrT2o3RGIwN0kxRFVubXpXZWtGaTZTUG5GYWppZVc3RWhpR1U3RGQzRVJydlNSeTA5YTY2VE4ySl9HbnJQ?oc=5",
@@ -257,15 +264,6 @@
         "related": [
           "BTC",
           "ETH"
-        ]
-      },
-      {
-        "title": "比特幣回升突破5萬美元",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tTjNUV29UQ3AzbkpQQ0Vtd1hxdVRrZGtBZTFkWG9qOXdTekFlS0RHUXRPRVJtLU54bnNXU095Y2FHZVpqV29zTE9jV2xoTFE?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/10 00:32",
-        "related": [
-          "BTC"
         ]
       },
       {

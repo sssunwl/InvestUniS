@@ -247,29 +247,31 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-10 22:58 HKT",
+    "updated_at": "2026-12-11 06:14 HKT",
     "news": [
       {
-        "title": "AI 掀起密碼學「海嘯」 Crypto 行業如何應對後量子挑戰？",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GM1g2Z0ZfcHpjVXphb08yaWZMVlo5N2NBNzd2TklqWGZDNm10dTdkYkZuMTdRV3N4MmYtNTItR2xuOEVlc3ZUNjJFdEZFS3M?oc=5",
+        "title": "幣安修復私密交易數據泄露漏洞，確認用戶資金未受影響",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQVk9NZTRXWGdEeUN0ZkRCcTNOR3I2SXdqSzVwSFRoT0YzbFFmb3ExcVdUUFJHVF9RSnkwdHJhb3hNMmNSSnpIRFQ2Y00yYzg?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/10 22:00",
-        "related": []
-      },
-      {
-        "title": "以太坊基金會計劃於2027年第第二季首次審查Ethereum Kernel資助框架",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lU09VdWNycDJVdEdONVdKVktsekxSVE4ybjlqeVhEVWRFQ01URXNrWXdnMHU3c1Yxa19VeWtqOGZWX0ZYeGtkREtNN0NUQTA?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/10 21:30",
+        "published_hkt": "12/11 04:39",
         "related": [
-          "ETH"
+          "BNB"
         ]
       },
       {
-        "title": "公鏈如何應對量子計算攻擊和經典攻擊",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xWUk4S01Jd1pMS3Z1cHNGSVhxc08ybVBUMXhwYWtuaUx5MEVETTlzSWRsUWJMVm4yOTV1X3JDR3k3WFB5c1U0cW82dlVPZWM?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/10 21:00",
+        "title": "比特幣的量子 AI 危機：真實威脅還是過度焦慮？",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOczhickViRlNEbkpPd0hSekpyRkI3Q0VvU3dXamE3aVBISy1kRmdUa0JNZ1c5LUM3b19NYll5OWhyYVg0RGN1YnBBb3JFVjdtamwyd3JJdU5PeFV2dkctMlZXUGNab1dhdFFOVjVpOGFrdUV4alVHTDcwVHVKM1JBWWJ2QkhIZw?oc=5",
+        "source": "PANews",
+        "published_hkt": "12/11 03:41",
+        "related": [
+          "BTC"
+        ]
+      },
+      {
+        "title": "SOL Solana價格、走勢、市值和最新消息",
+        "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPcDgtUzN0VUlOblp5TkRVQjl3WlVhY1NFMFpWenZOVjczQmQzTzNRTEtmNWtaMWJRbW82TElrVHBCQ0x2VU9MSUpoSjR5bldZc1NJaGtRcF9nN2tUQW1pUVpNaExhUTNTRjZwdGprTXk2elpPYURaZ0QzUzRuN2taeEVIVWxuNHVNQkhCdDhOck12M0d1OFl5bUJJMjlaZXlLdXZkdmJRQVliVjg1cks3eHEzUHJwUHdPZHdKUVZJNndiWldkelp0M01lRENzOHVrUnJOOTJ5QW1wNTcxbGVjcWVSaGgyTTg5NmNmUExNdEE4S2VGMkxtdlp5TXdWOFhuZzB1eGVLUjBKNV9Mamxhc3Bqa1RCRUNiRldacVVyRGVtTnFTczJGQVpVaw?oc=5",
+        "source": "Moomoo",
+        "published_hkt": "12/11 02:56",
         "related": []
       }
     ]

@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-10 23:54 HKT",
+  "updated_at": "2026-12-11 04:36 HKT",
   "us": {
     "stocks": [
       {
         "symbol": "MU",
-        "price": "$749.1",
-        "pct": "+1.36%",
-        "dir": "up"
+        "price": "$724.3",
+        "pct": "-2.01%",
+        "dir": "dn"
       },
       {
         "symbol": "NVDA",
-        "price": "$128.1",
-        "pct": "-3.59%",
+        "price": "$126.7",
+        "pct": "-4.61%",
         "dir": "dn"
       },
       {
         "symbol": "AAPL",
-        "price": "$348.3",
-        "pct": "-1.14%",
+        "price": "$341.9",
+        "pct": "-2.96%",
         "dir": "dn"
       },
       {
         "symbol": "TSLA",
-        "price": "$353.4",
-        "pct": "+1.27%",
-        "dir": "up"
+        "price": "$347.5",
+        "pct": "-0.43%",
+        "dir": "dn"
       },
       {
         "symbol": "SPY",
-        "price": "$714.7",
-        "pct": "-1.39%",
+        "price": "$705.6",
+        "pct": "-2.64%",
         "dir": "dn"
       }
     ]
@@ -38,33 +38,33 @@
     "stocks": [
       {
         "symbol": "0700.HK",
-        "price": "HK$349.4",
-        "pct": "+0.52%",
-        "dir": "up"
+        "price": "HK$347.6",
+        "pct": "+0.00%",
+        "dir": "flat"
       },
       {
         "symbol": "1024.HK",
-        "price": "HK$20.98",
-        "pct": "+1.75%",
-        "dir": "up"
+        "price": "HK$20.62",
+        "pct": "+0.00%",
+        "dir": "flat"
       },
       {
         "symbol": "9988.HK",
-        "price": "HK$85.30",
-        "pct": "-0.58%",
-        "dir": "dn"
+        "price": "HK$85.80",
+        "pct": "+0.00%",
+        "dir": "flat"
       },
       {
         "symbol": "3690.HK",
-        "price": "HK$67.75",
-        "pct": "+0.82%",
-        "dir": "up"
+        "price": "HK$67.20",
+        "pct": "+0.00%",
+        "dir": "flat"
       },
       {
         "symbol": "1299.HK",
-        "price": "HK$74.35",
-        "pct": "-3.57%",
-        "dir": "dn"
+        "price": "HK$77.10",
+        "pct": "+0.00%",
+        "dir": "flat"
       }
     ]
   },
@@ -72,33 +72,33 @@
     "stocks": [
       {
         "symbol": "2330.TW",
-        "price": "NT$2,110.0",
-        "pct": "-0.14%",
-        "dir": "dn"
+        "price": "NT$2,113.0",
+        "pct": "+0.00%",
+        "dir": "flat"
       },
       {
         "symbol": "2317.TW",
-        "price": "NT$213.0",
-        "pct": "-1.16%",
-        "dir": "dn"
+        "price": "NT$215.5",
+        "pct": "+0.00%",
+        "dir": "flat"
       },
       {
         "symbol": "2454.TW",
-        "price": "NT$3,795.0",
-        "pct": "+5.27%",
-        "dir": "up"
+        "price": "NT$3,605.0",
+        "pct": "+0.00%",
+        "dir": "flat"
       },
       {
         "symbol": "2382.TW",
-        "price": "NT$268.0",
-        "pct": "-0.19%",
-        "dir": "dn"
+        "price": "NT$268.5",
+        "pct": "+0.00%",
+        "dir": "flat"
       },
       {
         "symbol": "2308.TW",
-        "price": "NT$1,045.0",
-        "pct": "+0.48%",
-        "dir": "up"
+        "price": "NT$1,040.0",
+        "pct": "+0.00%",
+        "dir": "flat"
       }
     ]
   },
@@ -140,32 +140,32 @@
     "stocks": [
       {
         "symbol": "BTC",
-        "price": "$47,468",
-        "pct": "-6.17%",
+        "price": "$47,454",
+        "pct": "-4.64%",
         "dir": "dn"
       },
       {
         "symbol": "ETH",
-        "price": "$1,461.3",
-        "pct": "-4.39%",
+        "price": "$1,470.5",
+        "pct": "-1.09%",
         "dir": "dn"
       },
       {
         "symbol": "BNB",
-        "price": "$443.6",
-        "pct": "-4.54%",
+        "price": "$443.9",
+        "pct": "-1.88%",
         "dir": "dn"
       },
       {
         "symbol": "SOL",
-        "price": "$59.24",
-        "pct": "-5.71%",
+        "price": "$59.07",
+        "pct": "-3.45%",
         "dir": "dn"
       },
       {
         "symbol": "XRP",
-        "price": "$0.7985",
-        "pct": "-3.40%",
+        "price": "$0.7932",
+        "pct": "-1.37%",
         "dir": "dn"
       }
     ]

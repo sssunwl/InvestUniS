@@ -94,15 +94,8 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-10 22:46 HKT",
+      "updated_at": "2026-12-10 22:58 HKT",
       "news": [
-        {
-          "title": "大市未穩資金偷步掃貨 6隻藍籌率先破頂|香港經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWJVWEVwRkNzREhHTTBfa0hhY21mNjBsalpQMjYwTUdOVkRhWFhkb2QxQm9MTTJpbmtqM3ZRVVlGSnNUUk54aVVhNXI5ZWlNeEVab3N5dnp4VFE5cDJSdEpMTms1dUNZYlZhZ3BDcUFGWDBWbDNaRDhSVHBvOWRBUFM2ZDZIdS1MeGpF?oc=5",
-          "source": "香港經濟日報HKET",
-          "published_hkt": "12/10 21:54",
-          "related": []
-        },
         {
           "title": "測風順勢｜港股有條件築底 6隻藍籌搶先向上突破|香港經濟日報",
           "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPYWFjYXVxUUtiYnI2M3RTSnZLU1lDUXdCWnlTbzBXOExzOTRSNDZiV2kyV3JDU2NwdnBVM01BdnVTNThWS1I2dmpyb2xsRWRackdKbUphVW91N0lxZV9YVC10OWVfbUZlNzJUS3Qyc2YzSGN1UUJJOHZheDE2QnZCMnRaT0tUY0tidFROc1pPTXJhRnI5aWdtenVNZ2tIT0dkcy1fUFRyNXpfendkZG1tcDhKVExNb0F6TklpaFlnS2kzeXc3Xzdpc3ROSDllb0Jya3BFOFVJQVZiTW1MOTRrQTdfU1R4WGlaSHgzYzZYM1B6ZDFXUGxDSHAwbUJUalB6dmo2dG9LS09sTi1SVGxMY18wWGt0eG1vT3JrSEN2VTlmWHpKekdJWEhUNDlXZDYtQVRQd0IzOE04SFZ2YXdpdWpSaW0yajJGMHBhTEoyRGtxcEk?oc=5",
@@ -112,9 +105,19 @@
         },
         {
           "title": "【恒指夜期+北水】北水全日走資76億掃騰訊中芯Minimax、大手沽指數ETF 恒指夜期升45點（不斷更新）",
-          "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxNbGVEVVdlOE9CT2NUQlV5blItU3VCTEFJM2NSVmYwZlZTaEdBNFJYaGhKeFZTU1Rkc1hvUlprMFF4RkZOT1ltZ0NvR2dMaDhVZ0c0S3hnMU55ZnFsT2Q4QW9oYlNVNXBPd2RsRUh5dFFGdmxGQ2w3UGdWZ0M4MV95UXdlUkhYeTBybDlTMkZMaUVkVE1RcnUzTU5EVTV2WUpvM1BMV2ZRQ2h2Vmp5ZXFXZ2NtUVlwaFlaeWMxQWhkdC02RWZyczFRVXpQVGctUnhoMTB3T1V6M0RwWjNBbHhPVEl0Z2p5LUpLRFI2X1kzN3FnQ3NLemlBdFFERTlISFg4VHBRN1Jkal83b1J6MTUyS1NEMDBHR2xDYURlUzRFMTJaWnU5Rzd6cXJuVjdMYnZ0TnItQTdHN1M5M1ZIc3pIcmZuT3A0OFNqazN3TVV3VklrOXN3Q1V6SjZQdlVUdGtNY0JvZEI4eHNHQ0NyMGJwSkFLSklLM053WE5MSjdsbnN4MXlzU1hVd0w2Q1VESHQ0TGFPankzTTNvNWt4UWZ3Z2FnM0dnTkd5THFha2hVT1duU0cyQU5nWE5PejloSzZWRlNPMlpUdmJhYnNVekFDSGpxVFZIdU5GbXRTanBiYkRIYmZZd3lmX2VTbmk5WmM0VzQ4YUJUZlJiYUNBQk1XUjlMQ1dpTW1FSVVjektEUUI3Zk1xRXBkS1hBOGFocHlsd25vYzI0NzExUUNqU3lCXy15bDdCN203VzViOWF3T0dSa2NDM1I0eVVCODlCczd4Z2c?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxQV1ZlajJOTjZvV2hUMHpra2N4V0MzcGlQSGY5SEhpeFd5WXByaURycEpyS2I1LUFoTWs5WGptRGtkd21pby1VSnVGRFFmNmNkNmpHdkJ0S043OHNqTVI0UkNsamZYbjVOTV9TQy1jZDFjN044Nk1tckFacjJ1cW53ZVplSHdJaWgyUzROMUg5VmdtVmdXSXpfY1FONTZVME1fbDhXVTNwaVNPZWREOFZvb0tvb3RFeXpHVGlpMHdlZ2diYm5DQVpVVFdaNWt6X1BRVzBsMlgxUmVsaEFWZVY0QXJEQzBheHRDNjA3M0dwUGxtOVZhbVQtMVZKTHlxNFhDUHRXem9XWmhUN1docDZvSmJsY2J3WmhiUlJXc21HNlhlTTU2VU51ZlROQjc1NnZNM19GbDd2NjFrTnFvMG8wdGRCTmpKT3lFQ1hXYlJkc3hqRGpSdkhMZUNqYzctTGYzZG5ROS0zNlYwUTdveG5QV3hKbHJLMElMakpSN0FNeTZDMDJyWlh3dUZmZmdPdTZPdlVWMmpOSWQzZ2VHRldkMWNmQnQ5bFJ5eFl0UVd4N2I3RnVjbXUxVUNJdW9QdnBTSThWSGZOS09PNFV4Znh4X3YyVGRpRVpxMVZTYTVoeTBSYVhNbmR0VkU5UGFybUM1MkU2SHE0ZUQ5eDRhVllhTVh6NWUxUWZ2ZjVxb19GNDNFdWU2V1hMWmtlVXJBMkpvaVhMV1F4eGx3U1JaVFB5T2xJRE82STVJNHgxYXh3Z3FsMGxBR3RDZGkxeGRGTThqVXc?oc=5",
           "source": "香港經濟日報HKET",
           "published_hkt": "12/10 18:38",
+          "related": [
+            "^HSI",
+            "0700.HK"
+          ]
+        },
+        {
+          "title": "北水操作｜北水買騰訊中芯 沽盈富恒生國企|香港經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNcFh6UC01aWlhaXJZQnp1NmR6d1hLbzQwaDdsUk82Q29oeDI1Qk81WkVnaWFHLVZSemoxdVdSdHJuNVZiejQxeXotcEtsdTZhcWlaenlZc0g1dWxPSUdMUDFyS3dYa0lvZENsckQ1em9UNEx3TDZVTWRZbU53YnpGdjJyNEdaaV9tSzFtVng3Q3VYR1loQU14WHhaRVJGeGVIdWg2YVEzcTBscjN3ckpFcmRLRExtcUVKTzVib1dmYWFYSUY3emdtcXpGeUZSMGM1dzRUVlUzYkdNRmxxeExSRGZxbUxUMGswOUJkSjhHaGc4NXgzVDNfWmNkV2kxZGNKSDhWenlPNW9ncDBBNlJTd3JKTnhCVnJUd2dIQzRPdXJJUGd6Q3pPVEpJOU95M0pWRGZueUV1cjZ3cjhmSXBvR29B?oc=5",
+          "source": "香港經濟日報HKET",
+          "published_hkt": "12/10 17:36",
           "related": [
             "^HSI",
             "0700.HK"
@@ -157,31 +160,29 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-10 22:46 HKT",
+      "updated_at": "2026-12-10 22:58 HKT",
       "news": [
+        {
+          "title": "郭哲榮激喊「現在就是用力進場時機」！首選10檔AI股 欣興、台達電、國巨全入列",
+          "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOLUNGTzZjb1RxNTRCQWtLNmdkeHgwcUktc0hCNUF0RG1nbXpRMU11a1NPOHBOcTgxcktFOWxQRzNVMTFRZEkwUExTZl91UTMzT21SQWx6TzlTM19FNnVJSUdualRVWVJDb3ZxYk80R25oOEljLVppNm81ODE1WDRLc3Z3VkF4Z2VoOEU0bkgyUTM0cjhsSHpXVjRCMG1TeVFrM0lIRWx1UVYzNklFOU1ac2FtYUV0eXY3akdUbkltR21JeVZKaDlUanNjdnZSQTNZY0M0RUY2RFRWVWNfR1pUMGt1Q3NUZGRpNDFnQmxpTmc5OE4yT3R4STVlZU9DWjlhZVEtU091bGlnOTVZUW1qLVd0SkZhQ1lGenp3LXQyX1NSTUZDbDlfYmdwYThXa2VyaUFRVFVZenNYbmdYLU5Cd2NDRC1QdzBoamQwTmh3Q1JIc0I3aDQ4RGxBSml3Qy14MnlNSERVRUQwZExYaExKaGNmVjkxNTQwMWhYMDREdXZUcnkwd0E?oc=5",
+          "source": "Yahoo股市",
+          "published_hkt": "12/10 22:00",
+          "related": []
+        },
+        {
+          "title": "TWA00 加權指數 - 美國民主黨大獲全勝 股市崩盤就是最大的勝利 - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBON2J3RnZiemZWYUNYeW12NnRZdzVULUw2M3ZFeTcwZVphLTlpOFpkcENGWEdxTENTUzZLUGhVRVpkWWZ0MmNheTlVbW1tRHVCbnBRUWVUOTk?oc=5",
+          "source": "CMoney",
+          "published_hkt": "12/10 21:58",
+          "related": [
+            "^TWII"
+          ]
+        },
         {
           "title": "TWA00 加權指數- 🔥盤中大漲968點！收盤僅+247點，5日線得而復失🔎 - 股市爆料同學會",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0Z0RkZm5pb2RDdmFHN25MVjdXdTdEZ21QX1Nhb0gwWUNrX2FSclJLTjdhcTNKLVpsVzQ2aWsxU0NCendxSlprOWMwd01VVVJJVUJkQU1CMC0?oc=5",
           "source": "CMoney",
           "published_hkt": "12/10 21:52",
-          "related": [
-            "^TWII"
-          ]
-        },
-        {
-          "title": "TWA00 加權指數- 這3個不追高不亂接的習慣，股市震盪盤裡保命必看！ - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wYWhUVUEzQVVNZ1JkWEFQcUhQVFlQbUk5UXd2ZUVUVU1fV3RPNHlVZGFyUWhONXJNT29TTDRneTlUMnNjazQwRTFrR1l4SlR3b2FNR0ViQVU?oc=5",
-          "source": "CMoney",
-          "published_hkt": "12/10 21:15",
-          "related": [
-            "^TWII"
-          ]
-        },
-        {
-          "title": "TWA00 加權指數- 鋼市走向區域化定價，科技基建帶動新需求- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSNzFXTlZfSVZHNG1rX3M2ODhHQUFwVTRwaE9JUU9aSHY0S2lPTi0yTVc2bzIwemNoUURKVkJRcG1MVEFFLUdZSkRlZ21neU94a19RcUVtQjI?oc=5",
-          "source": "CMoney",
-          "published_hkt": "12/10 20:32",
           "related": [
             "^TWII"
           ]
@@ -217,7 +218,7 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-10 22:46 HKT",
+      "updated_at": "2026-12-10 22:58 HKT",
       "news": [
         {
           "title": "美聯準會宣布升息一碼 盼通膨降回2%目標水準",
@@ -246,7 +247,7 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-10 22:46 HKT",
+    "updated_at": "2026-12-10 22:58 HKT",
     "news": [
       {
         "title": "AI 掀起密碼學「海嘯」 Crypto 行業如何應對後量子挑戰？",

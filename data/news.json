@@ -32,30 +32,34 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-11 09:44 HKT",
+      "updated_at": "2026-12-12 07:07 HKT",
       "news": [
         {
-          "title": "美國CPI年增3.7%，AI資料中心融資問題引爆美股賣壓、比特幣跌破4.7萬鎂",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rLWVCTmc1NmNDQmVaSV9HQzFpXzBTdl81QmttQ3N5WjJjMXdvWmxta215YTF2NzJRQTB3VXhZRGthdTFlSFJfbVlIamJJOWo3T3VKOWduUG9rM3lub2d1RUhWeFNVZ2gtZVZ3VGg2SDhJbUxL?oc=5",
-          "source": "加密城市CryptoCity",
-          "published_hkt": "12/11 09:17",
+          "title": "【即時新聞】AI題材發威那斯達克指數大漲1.1%，國際油價重挫6%帶動美股回穩",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbXNvUVNmUlZWMWVia0ZqaFNIVGg4MTl0SlRZM0gxMkQ4TEV2R2JxajB1RUV5MWpNZXI0azF6TjlFYTI2Tm50NmpTMmFfRWRBOUlGOHcxa0lPaTRlTFVMUEpiQkxuVzAtamxzZ3RRRFpPU2tnNFNxWEdQbVdRZ1p3STVseVpadWx0T3JUMlJ2dzA?oc=5",
+          "source": "CMoney投資網誌",
+          "published_hkt": "12/12 06:46",
           "related": [
-            "BTC"
+            "QQQ"
           ]
         },
         {
-          "title": "富國銀行投資研究所全面下修美股目標價 示警高利率與估值壓力",
-          "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNeUxfWlRfV0RMbkx4X0ZnVjQ4R3VyeWd2VnlvY1V3UndhU1BWeEZVcFVHN01wMndhY1BGTXk1dVFfWDNUbzZRN1J6Tm90ZVZPNEZGN1paZnVZakFfc0ViNk8tY0RSRXBmeDA2NGF0SDFqZmU0WHNTVGNvUVVPRlhMTkYwSm1rSHAyMmppLW5wOXhJMjc3Vm1LOWxwSTFfS3Y5YkdXQ0xLWWpaa2JDLTlGbGxTWW9STVpMMHNpUEZPUE45QlVORnpyUVV4Qy1UekhMb3I3UDZwVElJSWpUUTNoNXV1TllnV0pkN25FMlc1ck1fN2hNZFA2NmhfUXVjSHNzYzBTVVdPcldHSElyOHFMOWUtc3NDZGg4cjBlb0Z0S1JleHp1eGRtREptZHlDYUJpeTVJaDBlZTZDTDVwODl3eXVtc2tBNjVYLXFQS0VteV9mS0tSZFRZUXdBSFhZNm1RbUZ4X3NvcW4yWDdYQzJFN1RCYS1kNUdvT2VhZGs5alAyQjVrcng4X1l5UDMyN1hFa0MtbG4wUlhwYldRbmtCZ1dFOTJyZ2g1ejBhSzdSTnRsTms?oc=5",
-          "source": "商傳媒",
-          "published_hkt": "12/11 08:43",
-          "related": []
+          "title": "科技股反彈油價重挫 美股那指標普收高航空股飆漲",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BQjBheC1selNOZUNEcl9BblV0cVVKZFlLZVNucVNIQ0QzT01uclNicFNvSHZtcFE1Y1V1dDcwTTBiTWNzR2dxT1hlbFpfY0NoWElNSjJfUHN3cms2NDliR21qNV9Ydw?oc=5",
+          "source": "民視財經網",
+          "published_hkt": "12/12 05:47",
+          "related": [
+            "SPY"
+          ]
         },
         {
-          "title": "美股盤後｜通膨壓力未減，AI融資疑慮再起，美股四大指數收黑 1211｜豐雲學堂 2026 年 12 月",
-          "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQVXNZaS1reGRGTEJqeGhXdVk4RUVrbXRaRHdWdWs2NUZiODh3ZzZyN1lIVC03YjBRNGFweDFhakhQYXItUVhTMkR4TTlGWmpZTDZoSUJwR0FaTTdYU1RGcWxYVWprSjRnNUJ1LU9FYjBVdmVWYlJLRGlCb0xydk5ZemlCamJ6Z0s0WndFRUttTHQ4bTJOZ182LXd1SGgtZm5HYjhtVnI3dUJmWlNzNXJSQWRTLUNkWkYyRDR6NHBwakI4eDRoT0VqSG9vRS1CcnliRUZzMGJ5MnFzZWplX2hGV2ZXd2g2ZEZhb19WZXhtWjdlbXpTeXJpVXNyMUxWSGRrNGxUazRFMU5sbGZqVllIY2dSZ1Ftb1F4M0x0ZHd3YnRYZ2tuVFNsdjU0ZWpraHl0bURHT3V4Vk4wejJjdm02ZjZNWHViNWpfOFZqZzNHTUswemQ3X0d2TnlHRFRSd05YYldENktZOE90cVNMbk1iMWpFSmV3OUEzUjNyQ2k2ZUVzS25aY1lGZ2xmOEhLVHYtZGprQTdCMXNwdFYtRWphQUdnQ21LZGFUUS1ONXFhZU1IQQ?oc=5",
-          "source": "永豐金證券",
-          "published_hkt": "12/11 08:27",
-          "related": []
+          "title": "〈美股盤後〉晶片股反彈仍難翻身！道瓊、標普週跌逾3% 那指終止連二週漲",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xQ01IX1BvMmoxb3FMQUhfOUdXOG80VGNlaFFEOV9RMGFMc1A0N0FuTHd5ekRORzg2Vl9CT0I2SHM1b2lDN2xzUGlTbTUzQXM?oc=5",
+          "source": "鉅亨網",
+          "published_hkt": "12/12 05:45",
+          "related": [
+            "SPY"
+          ]
         }
       ]
     }
@@ -252,30 +256,32 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-11 23:59 HKT",
+    "updated_at": "2026-12-12 07:07 HKT",
     "news": [
       {
-        "title": "加密貨幣價格預測：ALGO、比特幣與加密貨幣——歐洲市場綜述12月11日",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTmh1WFVfc2RPQ3ZTSG1sbEtybU5PZ0ZiQkh1QmEtSWVPaTk4VEwyUmVXLVQzTHpoMlJOZjdoakJYeFlmYVhQd0RaM3ZlZ0lZcmpWa053LUNlZnpLRE15Q3pRSml6TUd1NnY3bWxJczA1MXZLOFhMdmtrTUQ5cEwwcFd2MlZ1cUtfTnA3c0tqb2VfUUl4bndqWm1QOE91a2JucVlkS1hxb0sxVzRzVW00YWRRNnRsUnZIQmlUV3E4VlJ0S0JWNmRFSi05cXh1ZzczSVFpRnFrNV80ck5mczUtVHF1UjVsT0tyRmc?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/11 19:16",
+        "title": "比特幣跌破長期上升趨勢線 下探4萬美元防線恐再跌12%",
+        "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNc1BpbUpITEl1T2daYjZISVhDTVpoV0R1S0ZWemc4SUd5bnlnR1dtTkJKclhLRkdDS0xUM251MUlwS09lRGp1T3RJY082ZGstRXNldmhRY1Q0TzNFY214cVlmZnAxQktBMkJRUXJGcGRPUVgzUGJtbHNXU3FwaDVlY0VOZ2lIRnEtSm5NMTN5ODNRNmRYMW5UX2VGTm1YMlk4SzU5ME1GTkxRSXFjV2dLbkVQY2VHSTMxei0tT3cwV0tiQ0tsQ0p5c2F1cVJSMEF3V0FsQ3ZwWDNyaktMRFZrSlVOSm5Qd2VRNHlqNDByaXlXa29QVVhKNm5sS1RxODJ4a3dndmM1Y0x1bktTWHVET0lYQjUtbmVoVVVyQ0ZwaW0zSWVzaEp4T0JQWXR5VDlUWHgxdm5lTXh4Y1NmLVZSdEtrZXU2WkpXTFpaNE00eVRteVZqMmtGN29JRW00Y2xZMm1LRWNaNmhUTVZpNFhpdXZ3TQ?oc=5",
+        "source": "商傳媒",
+        "published_hkt": "12/12 06:43",
         "related": [
           "BTC"
         ]
       },
       {
-        "title": "Sergey Nazarov：傳統支付失靈之處，穩定幣就能勝出（備援軌道）｜The Rollup",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LWk5MUVJYdFQ4UzJfOHpXeDJuLUFLMHppT1Q3UHdwNHNpM3dvVXZqYUNyRWRPbHhXRVoxU256LWswUjI2SWU3c2F3UlpqVGgwQjJndTJLM21MdkpvVVBVWUpLbw?oc=5",
-        "source": "BigGo 財經",
-        "published_hkt": "12/11 18:34",
+        "title": "交易時刻：BTC反彈熄火，失守4.7萬美元迎十週連陰大考，AI基建信用警報引爆全球去槓桿",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUGR1Mko1SlhMNXgxWHZMSGF4aXRaU3d3SWw2YnN5SHFSalZtaGtFUURTdlB4R212YjFuQl9jRFd4NTV3RGpqX0FCblB2cF9TQmJkT2ZzeUYtazF6VmFSTWpCSEhKSGwxcFB5ZlN0WVROTUJEV3hMY1I1UzJaLTQ3dWZMSWNJdw?oc=5",
+        "source": "PANews",
+        "published_hkt": "12/12 05:01",
         "related": []
       },
       {
-        "title": "為什麼Algorand價格上揚？",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQUl6ZWlaQXNLQ05YdDBnRzRZX2lMejFHWWhFY0k5SWs2ZEFNWVo2QXhENUZoQ2dndE9EaGVOcHBFMUZQWmNBZzJuTlB3UVBHejM5al9qUmtlWUd3andNMHExVEp4cXdhT1RaZERFaEhaUTNFdDZVbk5JNGE4ZTdNSkJtUC1lM1FSZ2VZYnJXUjM4dno2di1QamxseWljaXlKd0dzMU9RTF96eG5RNUhYaEVoX2ZyX1Q0cm1uTjVzVnp3TUgwRUEtYzVWYUlxakp3SVdyUDdrMkFwekZpbzFRNjk0U2dLUQ?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/11 17:59",
-        "related": []
+        "title": "比特幣面臨量子運算威脅疑慮，加密貨幣交易所加速推動後量子安全計畫",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeU9USURIY195LTdZcDBjMV9JY1ZhMjJuYzJuZElHWHh3TXlHSVlPV3FwNW04ZHEyd2pNZUZwUGhnVFg1SGVtR051cjlUeW1PQUo3ckxEMy1YUEFacUdaM2FNU3d1cy0yeWlkMTNxTm1maTl6S3l1UG5ocnBUc2hzcHp6S0JvcXlHMlF0SFJnalhXSEQ5VHhYYU5KRjlsUWZOYnZ5WDFTb1lUVUFrNVpTUm1IbG4yZ0I1dXdxYnl4QWV3MURQWGFoRkc0dF9IWnl2alJXR3pCTGo2dnEzM21sRkhDbjdiQWJm?oc=5",
+        "source": "www.tmgm.com",
+        "published_hkt": "12/12 04:17",
+        "related": [
+          "BTC"
+        ]
       }
     ]
   }

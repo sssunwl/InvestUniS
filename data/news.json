@@ -94,33 +94,31 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-10 22:58 HKT",
+      "updated_at": "2026-12-11 20:08 HKT",
       "news": [
         {
-          "title": "測風順勢｜港股有條件築底 6隻藍籌搶先向上突破|香港經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPYWFjYXVxUUtiYnI2M3RTSnZLU1lDUXdCWnlTbzBXOExzOTRSNDZiV2kyV3JDU2NwdnBVM01BdnVTNThWS1I2dmpyb2xsRWRackdKbUphVW91N0lxZV9YVC10OWVfbUZlNzJUS3Qyc2YzSGN1UUJJOHZheDE2QnZCMnRaT0tUY0tidFROc1pPTXJhRnI5aWdtenVNZ2tIT0dkcy1fUFRyNXpfendkZG1tcDhKVExNb0F6TklpaFlnS2kzeXc3Xzdpc3ROSDllb0Jya3BFOFVJQVZiTW1MOTRrQTdfU1R4WGlaSHgzYzZYM1B6ZDFXUGxDSHAwbUJUalB6dmo2dG9LS09sTi1SVGxMY18wWGt0eG1vT3JrSEN2VTlmWHpKekdJWEhUNDlXZDYtQVRQd0IzOE04SFZ2YXdpdWpSaW0yajJGMHBhTEoyRGtxcEk?oc=5",
-          "source": "香港經濟日報HKET",
-          "published_hkt": "12/10 21:37",
-          "related": []
-        },
-        {
-          "title": "【恒指夜期+北水】北水全日走資76億掃騰訊中芯Minimax、大手沽指數ETF 恒指夜期升45點（不斷更新）",
-          "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxQV1ZlajJOTjZvV2hUMHpra2N4V0MzcGlQSGY5SEhpeFd5WXByaURycEpyS2I1LUFoTWs5WGptRGtkd21pby1VSnVGRFFmNmNkNmpHdkJ0S043OHNqTVI0UkNsamZYbjVOTV9TQy1jZDFjN044Nk1tckFacjJ1cW53ZVplSHdJaWgyUzROMUg5VmdtVmdXSXpfY1FONTZVME1fbDhXVTNwaVNPZWREOFZvb0tvb3RFeXpHVGlpMHdlZ2diYm5DQVpVVFdaNWt6X1BRVzBsMlgxUmVsaEFWZVY0QXJEQzBheHRDNjA3M0dwUGxtOVZhbVQtMVZKTHlxNFhDUHRXem9XWmhUN1docDZvSmJsY2J3WmhiUlJXc21HNlhlTTU2VU51ZlROQjc1NnZNM19GbDd2NjFrTnFvMG8wdGRCTmpKT3lFQ1hXYlJkc3hqRGpSdkhMZUNqYzctTGYzZG5ROS0zNlYwUTdveG5QV3hKbHJLMElMakpSN0FNeTZDMDJyWlh3dUZmZmdPdTZPdlVWMmpOSWQzZ2VHRldkMWNmQnQ5bFJ5eFl0UVd4N2I3RnVjbXUxVUNJdW9QdnBTSThWSGZOS09PNFV4Znh4X3YyVGRpRVpxMVZTYTVoeTBSYVhNbmR0VkU5UGFybUM1MkU2SHE0ZUQ5eDRhVllhTVh6NWUxUWZ2ZjVxb19GNDNFdWU2V1hMWmtlVXJBMkpvaVhMV1F4eGx3U1JaVFB5T2xJRE82STVJNHgxYXh3Z3FsMGxBR3RDZGkxeGRGTThqVXc?oc=5",
-          "source": "香港經濟日報HKET",
-          "published_hkt": "12/10 18:38",
+          "title": "瑞銀看好港股明年表現恒指目標26000點李鎮國：中央經濟工作會議釋放正面信號- 財經快訊",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrS3ZKUHpmRFRRWXYxYWdweHU2eW54NGpUSVQ0Q1RkeXdVUUNrZDRid0JnU1R5UWJaRGxZOGh3WURtOG5EUGxzTXhwR1JYU2V3SlpQUGNnMGVFdjh6ajllNVl2NVZsZGFDRi11STExRllMdG0teHRkbmt3?oc=5",
+          "source": "dotdotnews",
+          "published_hkt": "12/11 19:48",
           "related": [
-            "^HSI",
-            "0700.HK"
+            "^HSI"
           ]
         },
         {
-          "title": "北水操作｜北水買騰訊中芯 沽盈富恒生國企|香港經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNcFh6UC01aWlhaXJZQnp1NmR6d1hLbzQwaDdsUk82Q29oeDI1Qk81WkVnaWFHLVZSemoxdVdSdHJuNVZiejQxeXotcEtsdTZhcWlaenlZc0g1dWxPSUdMUDFyS3dYa0lvZENsckQ1em9UNEx3TDZVTWRZbU53YnpGdjJyNEdaaV9tSzFtVng3Q3VYR1loQU14WHhaRVJGeGVIdWg2YVEzcTBscjN3ckpFcmRLRExtcUVKTzVib1dmYWFYSUY3emdtcXpGeUZSMGM1dzRUVlUzYkdNRmxxeExSRGZxbUxUMGswOUJkSjhHaGc4NXgzVDNfWmNkV2kxZGNKSDhWenlPNW9ncDBBNlJTd3JKTnhCVnJUd2dIQzRPdXJJUGd6Q3pPVEpJOU95M0pWRGZueUV1cjZ3cjhmSXBvR29B?oc=5",
-          "source": "香港經濟日報HKET",
-          "published_hkt": "12/10 17:36",
+          "title": "港股創一年半低位 連跌兩個星期",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNVnNTRjhzcDIzUTk3ZUpHRVYzaUx3eVFwekdkVDBIZE9IUDJwVzFzdlJJZXhQOU1US3FXXzVkdExuVjdDSEttbHVuZEZBUTRFczZnelNEMk5HRjJuVjNlWUNJalRTLTgybEJRc1hZN1lyQVRMdmlxOGNpZ1FnRVdSbUF5c2t3OG9fRVZqb18wczVnSFlCaWFXbEhXWUc0SUV2NE5UcGtaN3FZX0RVQXYybC1Xc2p6aUU0Nk9GdC1XbkVka0YwSnBlM3QxYW0tTExQT3diUEd3RjhQcUN0TFJNZTJ3UjJJR1Y1a3FJV2VaR3ZOcVluRG5fXzE4Rkpwa0w4UzlYanVEN0VOalFlMUkxSmkxYTBvTVZpNHN6M0hxY20?oc=5",
+          "source": "i-CABLE",
+          "published_hkt": "12/11 19:04",
+          "related": []
+        },
+        {
+          "title": "港股｜瑞銀料明年港新股集資最多3500億 恒指目標26000點",
+          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQaEpKNzhtb3dFQlhKVTlhaU1jQmd2Y3FhbXdnR3pXYlo3YzQ1eTNYMVlnSVIwdTZUX0F2cHFVVkwwa19UeTRMMU5RekFpVEhZWEZVZGpUQWxqQ1BZQUoyMFVFaENtZlotVndBR1RTVkdUamZSRUM3WGtvSFBCSVduY185N056Z1BraTg1cmo4QXBUc0JWNnU5RHUtQnZrN01ncUZrZ1N6bHE3SnU3OVVyVzdPUDBzT0V3c0RqdllBdzYwUm9BVmEydkMzS1k4VkV4S180QWRqQ1QxT211b29RRmFrTmt2SnQxZ3hzSURubXVSX1RVa2xYMFN0V3NPcHB1cThPbTZ3bm4wUWtQek5ZS3JlbldCc2xQSk1hb05ZUDluSy1YWnNwODJsMUN6bGtMMTdnb1RPMDdoR19BOTJ5ZW1GLUZPVWpYX0laZzRDYjlvak05Vm1UOWpaM0JlbjdWZ2xSVGg4bW1HMW05?oc=5",
+          "source": "Fortune Insight",
+          "published_hkt": "12/11 18:34",
           "related": [
-            "^HSI",
-            "0700.HK"
+            "^HSI"
           ]
         }
       ]
@@ -160,32 +158,34 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-11 14:27 HKT",
+      "updated_at": "2026-12-11 20:08 HKT",
       "news": [
         {
-          "title": "TWA00 加權指數- 12/11權證市場資金異動日報(篇二) - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96a1pTY2dOMXZTdGxhbEk3VTRQd1JVaUxQWXNzUXc5OGNGcXk5c3hUWC1YR1hTOTJOakJmU2dUaFlOZEpBeHdVWWtpYkd3WWxMLURVM0tqSFo?oc=5",
+          "title": "TWA00 加權指數- 台灣ETF持有率冠亞太，台股重挫引爆避險潮- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zMFNhcHU0Z0dRa3N4SUlYNF9FN1M0WjhlU0d2MjJ1ZXY1d2wxeTE5NjNNeHBTQnc4UGVBdU5KOXdCMGd4VmwzSG1uZFBKQWU0N2ZqanFnbHc?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/11 14:01",
+          "published_hkt": "12/11 19:34",
           "related": [
             "^TWII"
           ]
         },
         {
-          "title": "TWA00 加權指數- 12/11權證市場資金異動日報(篇一) - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKTTJnQ2U0d0gwbmc2OVVNUmxOSEZIeXNhd1NLczM4OVQ4RUtOMjN2U0dLdzdqOGFLMmdtVTVHbGkwcFNQUUpYNVhlQnJZb0xFSk51ODJoU2Q?oc=5",
-          "source": "CMoney",
-          "published_hkt": "12/11 14:00",
+          "title": "加權指數重挫 2,065.73 點，創歷史第 6 大跌點！股災潛在原因、盤面焦點與歷史紀錄一次看｜股市話題",
+          "url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxQc1V5WlF0N19BeXBZTjV1cUJ2ekhLcGNKMVFrTUFwTXQ0Njl3VmZES194RU43VGdJbXZJOXVuOXFiYTBqSUVlbWlXRzBWLXhNMmx6ZW1pbjF1bXVSWlIyOWFSTjhORWRKOEhBNUEwNjZlT0VXWnQ1QkFmaktvZGR1NXZmTURHc2hOd3FvVzVBYnk0VW9IdXZIUjVzazFWSk9sNmFTR29qVVRwdzNMY2RtSnJHUUw0dVRENXVDdWxjOEoyVnZRc1VLbTd2d3VnaHVQMUdXVzczcXZsTXJWbkVTYTZPVDRSZFE3bzZwUFA0b2ppd0RaUmJ1NDdKTFRVOHBJdS15Y2JiOWROZkEwQ2JLVXlVcHpDQWdOUGl1c2F0cVdnOEpWSE1ndXJiN3FWMzZIUURyUlhWVDVxZVZLSnNFb0lhNmYtNUJ2TlJiYUlqM2NRakVxT1hkVzRaY2Z5M05NOHBQeEowS1JvNzhKS01vcVVORWF2MGJWTk4tci00azc2M2NqWkUzdWd2OXMxWE9tZnlFTHBMZG9Qd3VKclI3cXlXNG5pdmFTNERhaVVDUmV4N1hoUS1NSU5Iel95V29HX24xVGg4TFJUVnJhcjdOTk43Nm91T0FvSlNEQnU2eGtFQzFiTGx0OUtMbmUzcVF4czFsdzBaTTJuUmZmSGF4STRNTWtYRks2VmpKODFTUFRSTGxBSXhjeGR4aDhUbGhzWEIxaTRfdUx5bC01YmpMSDcxODFKenpYSTBQSUkwby1SOU0?oc=5",
+          "source": "永豐金證券",
+          "published_hkt": "12/11 19:31",
           "related": [
             "^TWII"
           ]
         },
         {
-          "title": "台股收跌2065.73點 收36814.39點",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BWXVCUHJmRFhYVTNVd1hfUnY1bERucHk2OVNqTDc5OE80Zl9PSjVYTlBsdUxaaHlJakZpWGFjcDUyMm96Uk5rUVpaMkNaV1BWejNpQ1VhOEcxaEFtZk4xOGpzaUVlUQ?oc=5",
-          "source": "鏡週刊Mirror Media",
-          "published_hkt": "12/11 13:39",
-          "related": []
+          "title": "TWA00 加權指數- 改口走W低囉！ - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82V2gxMXhLNUhhVVlDTlBXeFRBaFc2bjBPTnlkMlRxajdtMUJ3aTk4d0lJVTl4TVpzMFBwbDI4RG1sYXVwX3ltXzdjbm52cVcxalc4TGcxWkg?oc=5",
+          "source": "CMoney",
+          "published_hkt": "12/11 19:12",
+          "related": [
+            "^TWII"
+          ]
         }
       ]
     }
@@ -220,61 +220,60 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-10 22:58 HKT",
+      "updated_at": "2026-12-11 20:08 HKT",
       "news": [
         {
-          "title": "美聯準會宣布升息一碼 盼通膨降回2%目標水準",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oWnE5Si1OQVZRUXhiTHcxQ19mc2pVU3hnVHk0ZVlzdWpTZDFWU3pDUmVHU0hpTWpGLTBDNzRhbENvZ1JrSlRReGUwdHhCVk0?oc=5",
-          "source": "公視新聞",
-          "published_hkt": "12/10 19:40",
-          "related": []
-        },
-        {
-          "title": "《日股》日經收漲0.77%，6萬點得而復失",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcXRPd0RHYUR0SXFMSzFQTjJhbXdFSkFmUFR5aWZCS2lNSTBuYmNFWnRDUWhQcTVvb2FuTWNBSG45bUo5UkFlRzIyN3N6Zlc3TVM5VENlaGhBWWtSSDgybGhXb1RiaVFFR1NkeFJWRmx1SnliLVBSRjNCMnNrcnNaMVpwd1k1NzM4UUpfeW1HajBWdw?oc=5",
+          "title": "《日股》AI賣壓拖累 日經重挫逾2000點",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzNLaGlpRm1ZZTlrQTloek5tYzd2TXFJRHRlWHBKSUowQzlQdE51XzJpU2YwTlJhQTJHMEtCZXo1S0szRXJLZlBWSTZ3bGRKeXJxa3E3UVZaN09YOEpMdDM4YURiX3VCclVEM3NYWi12RUdRVzg2NHhSaHprd2xsek14aGVnX3hTSkN2Tm1HQVdyZw?oc=5",
           "source": "台視全球資訊網",
-          "published_hkt": "12/10 18:05",
+          "published_hkt": "12/11 19:07",
           "related": [
             "^N225"
           ]
         },
         {
-          "title": "《台股盤後》收漲246點，39K、5日線得而復失| MoneyDJ理財網",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Kb0g0LURWcWV1WDUyWVJuaUx2bUpxYndRVkFDUlVCb294bm1aWjBWWExqaEFxbUhyanlZS0FBdWRYYXYzR3pKY2pwSFNKSXV4c3hSQXZ3?oc=5",
-          "source": "LINE TODAY",
-          "published_hkt": "12/10 16:46",
+          "title": "美股科技股重挫 台日股瀉逾2000點 韓股重挫5%以上",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1maHdCNE40UmtTeEdJTU1qVVNiUDQ4MGhNY3Q0VFJOYmlRT2FDWTRqS3pWc2R2a2Z5REFKWEM3bVJ5bl9PWm5oZG81V3pYSURUdXVudXNicFhxLUVfZS0ydtIBZkFVX3lxTE5vaEZqNVlfUmxGMXlSempSakswMWYxQ3kySGFTOTNxUDE2eklEQlVFcWNJRkMwcENXbmEwWGpzaEMyamlvZW40M21wbVEyQV9TMkxwa0JBXy10UU9OTGlCdmxIWlItZw?oc=5",
+          "source": "新唐人電視台",
+          "published_hkt": "12/11 17:41",
           "related": []
+        },
+        {
+          "title": "日股收盤／日經跌3.8% 鎧俠重挫8.2%",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oRl9saHBLMEZzVjh3UlFiNnhFc0xBeXRsRDRUa19Pd25wYk9nbmNGRWhrUWM3ME5QamVmcDBzVHJJNVhNcWhHbjJpdlo4ODdlSHd5LVNR?oc=5",
+          "source": "優分析 UAnalyze",
+          "published_hkt": "12/11 16:57",
+          "related": [
+            "^N225"
+          ]
         }
       ]
     }
   },
   "crypto": {
-    "updated_at": "2026-12-11 14:27 HKT",
+    "updated_at": "2026-12-11 20:08 HKT",
     "news": [
       {
-        "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC erases weekly gains, ETH and XRP decline as recovery attempts fade",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOT0ZnbllHdkRaa3NRZUJSMGF6eklQYmZGc1ZQRzhlaWRoM2VTbV9qd0VOLXMxdmQ0ZGlxcGg2Y2c3SGxLT1psN282a0RDQkp5UmhNQmk4V0RKNVZ3UWJ3cEdUdUlvWVlqMGc3TXBzWEVKOGhKeGg3VFhSYzFTWk91bGhBZ3dfZjJwT0hFWHdZM3FxU3Npc2JvUy1oMlVQVEdMRy1BUDdXaWVCWWFpaFFrWnJlZVZsZDhlZno2NkFlcVRua1Z5M0lFYVZwOWtNa1h1cjJucXJuR1hLTlBqYnU5c0k0MFItaGxwazVsUnQtU1dLcDVRUE5QYVNUUGdMeER3MjNud09JSmlGWHlpbTdtR2lmYnRRQQ?oc=5",
-        "source": "tmgm.com",
-        "published_hkt": "12/11 12:28",
-        "related": [
-          "BTC",
-          "ETH"
-        ]
-      },
-      {
-        "title": "三大加密貨幣價格預測：比特幣、以太幣、瑞波幣– BTC 吐回本週漲幅，ETH 與 XRP 反彈乏力走跌",
-        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZ2hOTk1tNW1lTnY5Y3J3WXBGdG52Q0RzZ0ZtcDdhWXJHd1BvR0Y0ZzBQMlV6ZTBUR0JXZ0VjNkp2WWVDY3RBRFRvOGtJMjQtUE1UMlhjT1VHeGlEbkJKOXlqT3p0SHA0eF9RVkdUWi1qdVdCSVlhd19DYUtJbS1qRGQ1U1dJcjFCVDF4V2c4ZWFQMS1ySkkzcktYYnJUUDBNR2VzNW9GM21YaDdaal9zR1hUVm00QjZJZm52TlZ4Qk9Jajc3bWhjTWVta29hZDlQMlZ0bGgxeHhxYlpRcGItTVRra2lkRXFBQnRaemlTWmZkeEN5aXg1Q0pNc0lUeXA2TUZ4cUR6Q2hDTFhoTldSbg?oc=5",
-        "source": "www.tmgm.com",
-        "published_hkt": "12/11 12:26",
+        "title": "比特幣週度預測：儘管ETF資金流入恢復，BTC拋售看起來遠未結束",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRkxBMkpLWG9hcDRWa1lJb05WOXdJODZWa05kTlRrV0VxcDdBekVhbVdJRnpKckhIa0gyRmpndmEwUWZiNi1vb3ZTemxhVGtLOEJSX3gtTnB3SEFUdGh3eGFQaTNfM3Y2anJEQ3kwRDFCQk1oMUwtbkkwNWhncWFtcnFJVV82LVUwZDJjZ3Fhd0V0TEZYLXE2SWhlLW5FR1ZESlFqNlR2M0hwMWoweHhxa083NlV2dzR6OEtaU2pRMnRHZkdxb3NYWmduNjMzcGFyU3hJb3A5azA5bXB6TjhCR1FiTjhDS1Y0bDZGX1ZyX2JUSkU?oc=5",
+        "source": "FXStreet",
+        "published_hkt": "12/11 17:34",
         "related": [
           "BTC"
         ]
       },
       {
-        "title": "Aave新提案擬提高三個穩定幣兌換模塊額度，銷毀Prime和Horizon市場中共5400萬枚GHO",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vR3FnNXpqZThFcklHb1Jpa3RzZWNWV1pQdFZJc2FieVE5MkFMaWVmUnJJdE5BOXlsRnFOWkZjWGQ3UHBtMi1paV9ucnNYdjA?oc=5",
+        "title": "加密市場全線下跌，資金費率顯示ETH看空情緒強於BTC，兩者均處看跌區間",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NN1dNVWl2dVhpS2p3cE5PVjB2YXlDZGdNWlRqelFmX1hxcU9fZWpzQkZ5RC02d1lLQ3ZRZWVpYWFJdE1oUkF2YnBiWQ?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/11 12:05",
+        "published_hkt": "12/11 16:05",
+        "related": []
+      },
+      {
+        "title": "“雷曼危機吹哨人”警告更嚴重的經濟大蕭條將至! 自稱已清倉加密貨幣高喊“現金爲王” 作者智通財經",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uOHBWQ0E0TFBHam5rUFJGRkQtOHdicklQeXI4R1Vjd0xidGRrUUhTaFNLRklBTDM3TERPRHloQmRpVUY2Wkd6TlR5ZFcxM1laV2g5VnJsbXRnWkFCZV9Pa2g4b0d4OUZtVTB1RVFfMkY?oc=5",
+        "source": "Investing.com 香港 - 股市報價& 財經新聞",
+        "published_hkt": "12/11 15:06",
         "related": []
       }
     ]

@@ -32,27 +32,29 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-11 07:38 HKT",
+      "updated_at": "2026-12-11 09:44 HKT",
       "news": [
         {
-          "title": "台指期跌逾1200點、美股全倒　專家都矇了：到底發生什麼",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiYklLcG52azk0X0dOaXRlSXpzdXctOXlibmhWd1laXzlPWXl3U2VqMXpDNUkyaGZNYTZkUXdXWnBGMDVtUzNRTGV5U3pDekNNRHfSAVBBVV95cUxQN0hwdG1MS05kVmJaSXlfQnJCbTJsRjQ5OXY2Sll5cVR3OEw4RDNFeWlHTUdQZWd1NUNHYkpIaUZrdklqRkMxeldacE5ic0ZLUg?oc=5",
-          "source": "ETtoday財經雲",
-          "published_hkt": "12/11 07:28",
-          "related": []
+          "title": "美國CPI年增3.7%，AI資料中心融資問題引爆美股賣壓、比特幣跌破4.7萬鎂",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rLWVCTmc1NmNDQmVaSV9HQzFpXzBTdl81QmttQ3N5WjJjMXdvWmxta215YTF2NzJRQTB3VXhZRGthdTFlSFJfbVlIamJJOWo3T3VKOWduUG9rM3lub2d1RUhWeFNVZ2gtZVZ3VGg2SDhJbUxL?oc=5",
+          "source": "加密城市CryptoCity",
+          "published_hkt": "12/11 09:17",
+          "related": [
+            "BTC"
+          ]
         },
         {
-          "title": "聯準會升息重擊市場 美股週四盤中狂瀉逾千點",
-          "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPUVB0elZHek1qdWtZNlZpcTVQNzlwTzZrVXhjVlRkMDJJaGlxT1A3b1lwaHJSdkRSNmEtZUZwYjBFNHVHZDFNc3pkWWVTVXdjTGFWUWIzeFczQWRPblhMVU9JQUI2SHI5aHJhaG1ocjRZSk14RHE3ckV0Z3ZVUm5nOHkxV1JnQTc1dkZaSG43QUR5emhMRmx6eGNlTW4yUjlzbVQ1M3ZOS0VxaG1tdjZ6a2c2c1E4YWU2d0Nvb2RsOHdZLWJjV29JZmdGYmlCRTVNZ0stYnRZZ2JBSGxQS0RndldUMmtUTGJfS19NZzNhcnl0TUo1RzJ0ZGdROTUxc0ZHU1dVV2pkWThPVlBNcW83bzQzMmhUQ1hqeGlpSUZnanVyVjNaRjdGWTRMV0oybzU3V3pDUUJIUzVvUXQtWnlRY0g2b3pkbDFleW9Kcw?oc=5",
-          "source": "Yahoo股市",
-          "published_hkt": "12/11 06:54",
-          "related": []
-        },
-        {
-          "title": "聯準會升息重擊市場 美股週四盤中狂瀉逾千點",
-          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPNGYwV0kxRGRLZENxMnRXb3M3Sk1qZDFJSko2NlVfRmZGOS1DODhaWGVpa1hJREJNcGpFN3E5aUtlRzJwaHJOS0xIVEcxUU1QbmpQMFpPNWpQSUVWX0hlLS1qWHZIZ3pBLWg4d19DR0ZSRWR2ZFhULXpLRjc4ak15LXVTZHp5NFpCWlladzgyZmZKclhDcWhoWDlaVGQxRnp3T2ljbDNSaWRDM3BOSm1helVLb3kwZGg3NG94MW5fOV9RNzI3VF9Yc3NjckRaaW5QdWpnRzBJV216Y0JJc2RlX2U3ejhiQ1JoTDJIQ0UwNm9DMklyNVRPMUFyNVRmMkNKNVpKZy1xQTNtalFpbWhNeG5IVmVTUFJNT1dyNk5maFo3bkloaktVRUxRazhLeXJLbHpoTHhuV3NxN3NDWnQ4cmR5OXpVTENEQk1ibXlyU2JxVTg?oc=5",
+          "title": "富國銀行投資研究所全面下修美股目標價 示警高利率與估值壓力",
+          "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNeUxfWlRfV0RMbkx4X0ZnVjQ4R3VyeWd2VnlvY1V3UndhU1BWeEZVcFVHN01wMndhY1BGTXk1dVFfWDNUbzZRN1J6Tm90ZVZPNEZGN1paZnVZakFfc0ViNk8tY0RSRXBmeDA2NGF0SDFqZmU0WHNTVGNvUVVPRlhMTkYwSm1rSHAyMmppLW5wOXhJMjc3Vm1LOWxwSTFfS3Y5YkdXQ0xLWWpaa2JDLTlGbGxTWW9STVpMMHNpUEZPUE45QlVORnpyUVV4Qy1UekhMb3I3UDZwVElJSWpUUTNoNXV1TllnV0pkN25FMlc1ck1fN2hNZFA2NmhfUXVjSHNzYzBTVVdPcldHSElyOHFMOWUtc3NDZGg4cjBlb0Z0S1JleHp1eGRtREptZHlDYUJpeTVJaDBlZTZDTDVwODl3eXVtc2tBNjVYLXFQS0VteV9mS0tSZFRZUXdBSFhZNm1RbUZ4X3NvcW4yWDdYQzJFN1RCYS1kNUdvT2VhZGs5alAyQjVrcng4X1l5UDMyN1hFa0MtbG4wUlhwYldRbmtCZ1dFOTJyZ2g1ejBhSzdSTnRsTms?oc=5",
           "source": "商傳媒",
-          "published_hkt": "12/11 06:54",
+          "published_hkt": "12/11 08:43",
+          "related": []
+        },
+        {
+          "title": "美股盤後｜通膨壓力未減，AI融資疑慮再起，美股四大指數收黑 1211｜豐雲學堂 2026 年 12 月",
+          "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQVXNZaS1reGRGTEJqeGhXdVk4RUVrbXRaRHdWdWs2NUZiODh3ZzZyN1lIVC03YjBRNGFweDFhakhQYXItUVhTMkR4TTlGWmpZTDZoSUJwR0FaTTdYU1RGcWxYVWprSjRnNUJ1LU9FYjBVdmVWYlJLRGlCb0xydk5ZemlCamJ6Z0s0WndFRUttTHQ4bTJOZ182LXd1SGgtZm5HYjhtVnI3dUJmWlNzNXJSQWRTLUNkWkYyRDR6NHBwakI4eDRoT0VqSG9vRS1CcnliRUZzMGJ5MnFzZWplX2hGV2ZXd2g2ZEZhb19WZXhtWjdlbXpTeXJpVXNyMUxWSGRrNGxUazRFMU5sbGZqVllIY2dSZ1Ftb1F4M0x0ZHd3YnRYZ2tuVFNsdjU0ZWpraHl0bURHT3V4Vk4wejJjdm02ZjZNWHViNWpfOFZqZzNHTUswemQ3X0d2TnlHRFRSd05YYldENktZOE90cVNMbk1iMWpFSmV3OUEzUjNyQ2k2ZUVzS25aY1lGZ2xmOEhLVHYtZGprQTdCMXNwdFYtRWphQUdnQ21LZGFUUS1ONXFhZU1IQQ?oc=5",
+          "source": "永豐金證券",
+          "published_hkt": "12/11 08:27",
           "related": []
         }
       ]
@@ -247,32 +249,30 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-11 07:38 HKT",
+    "updated_at": "2026-12-11 09:44 HKT",
     "news": [
       {
-        "title": "以太坊開發者概述後量子共識機制提案",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWkpsOHNVb1dRQm1NcDRQR3ZPcWR4Ym5iRC10YXE2OGdkb1BTbjd2bUlXRHQtaGE1VUN5YVpvbS1CTlNJZk5peXJWeE1fU1I1bnFCblhnZEM2RVczS3hRUUE0VGMwNHNBZzJIOVdHLWlIZVpuNmYwOVJWcXd3ODJJLUJrY0tNSzZta3lHd0NJWWY1djRRaHpIaDFLUm1rMkNiTG9WeU9zZ1M2RDZBTjhWSEVyZFNpbEphcF9aVnM0S1NlYWZqYm5iZjJn?oc=5",
-        "source": "www.tmgm.com",
-        "published_hkt": "12/11 06:42",
-        "related": [
-          "ETH"
-        ]
+        "title": "美国首只3倍杠杆比特币ETF上市首日下跌16.5%",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aUXVaQU5XLTI1QlgtWElfZmkxVUhORkVkQzFCV2FTZVlhZ2Q2VmdVWXp6Z1hNb3o1MXdnVm9pZW9jV2JmRnpOYXo3SmFnUVJXX3hZc0h6anBQTDk3TEllbWl1NUVkQQ?oc=5",
+        "source": "TradingView",
+        "published_hkt": "12/11 09:34",
+        "related": []
       },
       {
-        "title": "Bitwise CIO：比特幣三天暴跌 31%，反而是加密行業最好的劇本",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ3JZRFEwckNKZ0JmWUdCNG1xNDNnT0N2V1VJS3VUYi1POWo3dk5ncFZ5NTlSanBvaXBfdTdGMkpEdmxJRjBuTkRVV3E3LVQtQjRLSWFETDMtanJvb29Jd1F1SHhFdVpwZ0VjaDZfSDJJUFpuN1ljaXZlN18wOTZQdUhWczhQUQ?oc=5",
-        "source": "PANews",
-        "published_hkt": "12/11 05:34",
+        "title": "灰度2027年展望：未來將走向資產代幣化 哪些項目迎來爆發？",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IbjBEQ1pZelJmT0pxNEZsaW5fNFJwMVhQLXJMSnlzaHY3dXY3Y0xTRnItRzBtSzFTWUVRbVFWc1VSTExHWmVhbFhYajZtQ28?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/11 09:30",
+        "related": []
+      },
+      {
+        "title": "幣圈麗盈：12.11比特幣（BTC）最新行情分析及操作建議解析",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lSElQZUVldUxKRUFsYWlMenpWb0doTS1WVE1tWXlYNHo1a3ZrSk1vYlRvOS14SVVpeVhYaXFfQno2TUV1TmstTmM0S0ZXdVk?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/11 09:30",
         "related": [
           "BTC"
         ]
-      },
-      {
-        "title": "AMC 24小時上漲11.7%",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JeHhNZHRwMmk1X3ZtODhySWtJVXdKTHE5NUx3VjRGdVhRUG95ajVTd09uX3cwM05UU3JUS3lPY1FoYk91aE9jRnBJRDJxakU?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/11 05:06",
-        "related": []
       }
     ]
   }

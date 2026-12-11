@@ -32,8 +32,24 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-12 07:07 HKT",
+      "updated_at": "2026-12-12 07:58 HKT",
       "news": [
+        {
+          "title": "美股漲跌不一，主要股指全周走低",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWXN0S19QTEYxWVc4RW80VDVXa1pXUmh1TTVyUkVxYlhEU0FXWWktNnlneGc4VmI3MXotLUJKUUtWVlRhRHB6X0liQlFlVTlUWDFUVFU4OWtSdHFaaklnVGh0RFFpSlhnV19oUWFGaDFkU0M1N2VkWEdQdDlKNmM4V0Z0Zkwyd01KWmtyLTZtNXdJeHI2a1podDFYMV9iYmpLQTdOVWFvb0toaHprSE9sdk5hcXFPXy1SVWxGb3JKNkVWTEpnaU5ZbFZkUWl3WnN6dnZ5SG9FdTlrc0JuZXFmLVFfQ0hKVXgxT0NwZ3BMRVByUks3aHU0?oc=5",
+          "source": "华尔街日报中文网",
+          "published_hkt": "12/12 07:34",
+          "related": []
+        },
+        {
+          "title": "標普12月開局創八年最差！美股能否靠聖誕行情翻身？",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LbmlZT09fWUJKZ196Wm9CbjB6R2t4YmF2ZFFxZnBQTEhuTElKdks3b3NmTEhzREdnVV9sY2RSZ0xnU3BNQUprOWNjRHZtTEE?oc=5",
+          "source": "鉅亨網",
+          "published_hkt": "12/12 07:26",
+          "related": [
+            "SPY"
+          ]
+        },
         {
           "title": "【即時新聞】AI題材發威那斯達克指數大漲1.1%，國際油價重挫6%帶動美股回穩",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbXNvUVNmUlZWMWVia0ZqaFNIVGg4MTl0SlRZM0gxMkQ4TEV2R2JxajB1RUV5MWpNZXI0azF6TjlFYTI2Tm50NmpTMmFfRWRBOUlGOHcxa0lPaTRlTFVMUEpiQkxuVzAtamxzZ3RRRFpPU2tnNFNxWEdQbVdRZ1p3STVseVpadWx0T3JUMlJ2dzA?oc=5",
@@ -41,24 +57,6 @@
           "published_hkt": "12/12 06:46",
           "related": [
             "QQQ"
-          ]
-        },
-        {
-          "title": "科技股反彈油價重挫 美股那指標普收高航空股飆漲",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BQjBheC1selNOZUNEcl9BblV0cVVKZFlLZVNucVNIQ0QzT01uclNicFNvSHZtcFE1Y1V1dDcwTTBiTWNzR2dxT1hlbFpfY0NoWElNSjJfUHN3cms2NDliR21qNV9Ydw?oc=5",
-          "source": "民視財經網",
-          "published_hkt": "12/12 05:47",
-          "related": [
-            "SPY"
-          ]
-        },
-        {
-          "title": "〈美股盤後〉晶片股反彈仍難翻身！道瓊、標普週跌逾3% 那指終止連二週漲",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xQ01IX1BvMmoxb3FMQUhfOUdXOG80VGNlaFFEOV9RMGFMc1A0N0FuTHd5ekRORzg2Vl9CT0I2SHM1b2lDN2xzUGlTbTUzQXM?oc=5",
-          "source": "鉅亨網",
-          "published_hkt": "12/12 05:45",
-          "related": [
-            "SPY"
           ]
         }
       ]
@@ -197,29 +195,27 @@
   },
   "jp": {
     "pre_market": {
-      "updated_at": "2026-12-11 07:38 HKT",
+      "updated_at": "2026-12-12 07:58 HKT",
       "news": [
         {
-          "title": "黃金白銀突然暴跌！金價自高位狂瀉超110美元、白銀最大跌幅超6%，究竟發生了什麼？ 作者 FX168",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FdzlIQ0g0VVlxLUZCeTdzeUlPM2pJc3UxeTF3a2I3dG5tVWJXTDBjLW9GUW1ENmlybHdGVzFubW1pajl6elRTYms5dlR2UUtJZTczWXQ0Ymp4empUbmtuRmlCNkFTUHA2R0tUYWxKVQ?oc=5",
-          "source": "Investing.com 香港 - 股市報價& 財經新聞",
-          "published_hkt": "12/11 00:32",
+          "title": "台股重摔2065點「史上收盤第6大」！ 金管會說話了",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vS3l1d1ItU2tROURlVEowcGFNeDNRZXdvYUd0bEs4QXBMNmVHaU4tM0w0bjJEbmlOVE5XVHJmRmw4eTNZUkl0NVdFOA?oc=5",
+          "source": "FTNN 新聞網",
+          "published_hkt": "12/12 07:40",
           "related": []
         },
         {
-          "title": "Nikkei 225(.N225) Stock Price Today | Quotes & News",
-          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQVWUzRmIxZHMtRWdLVUoySUgzS20tU19Pam11ejVUYVRFSHV5d004NElGWUtNRjRQZjU2anZhQ0lrUWpZajA0MmNNOEZrSkl2YjRua0w4ZmhoLVdmMHFpYlZmMWNXTWt3OHloQUt2dlBJT3BPTjNKYmRzM0M5cWdpTmMzUXE3QnhWRTNqNHp1bnlaa3g0SXRqYUkwX0lxOFVKc3BSY3FKTHJJNmtGakdkeFhtTzVLZXQyeFItdGJPSkxPNFdISFdkSnRHWk5DRl9wNHBFVVNjUnBJV2k4a0hud1lLbjVEbUxZXzFfc245QWRFQ09zaGdtUDlTVTdwNXo5Z2JjdjdjRHFxZXJSVVNCbUFoWmk3cGNoNFJOYWFvVHVfcTRR?oc=5",
-          "source": "Moomoo",
-          "published_hkt": "12/10 23:33",
-          "related": [
-            "^N225"
-          ]
+          "title": "台股黑色星期五暴跌5.31%創第6大收盤跌點! 金管會：居亞洲主要股市之間| 財經",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tYktDQ1ItVlhTTlA2ckYxQjAwUzJkYi1vcU85S3hZZGwtRTNUaU5lT3ROWkpNTnJURldpVWwwSS1xR2dQbmVIME5UaTRJdUlYdVVOVm5wNEVRZUU?oc=5",
+          "source": "Newtalk新聞",
+          "published_hkt": "12/12 06:59",
+          "related": []
         },
         {
-          "title": "美聯準會宣布升息一碼 盼通膨降回2%目標水準",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oWnE5Si1OQVZRUXhiTHcxQ19mc2pVU3hnVHk0ZVlzdWpTZDFWU3pDUmVHU0hpTWpGLTBDNzRhbENvZ1JrSlRReGUwdHhCVk0?oc=5",
-          "source": "公視新聞",
-          "published_hkt": "12/10 19:40",
+          "title": "費半早盤漲逾1％ 分析師：晶片管制與融資缺口夾擊 AI股仍承壓",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FTUFvY0lkUG4tenpkNEdZM2ZBUGtrekdFbW9FN2pSV0dJNXFzU0R4VmVITk1veGZvZHMzNzFuMFd1UUtuXzl2dGYyQTBYSlJFYzhMMHdsUWg?oc=5",
+          "source": "自由時報",
+          "published_hkt": "12/11 23:15",
           "related": []
         }
       ]
@@ -256,8 +252,15 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-12 07:07 HKT",
+    "updated_at": "2026-12-12 07:58 HKT",
     "news": [
+      {
+        "title": "隔夜美股 | 美聯儲時隔四個月重啓儲備管理購債 三大指數本週收跌 美元創特朗普2024年勝選來最長連週上漲紀錄",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uZGdKYnFGNjFXMmphUklFd1J2NHdjOWZXVWxpWmM4QnVJNkM2NHNxdnJfUHBqMU9GOUxDbTB5eG9Za24zRVJSRTVsRm5QRXhXMEFwZVFiOUY2bklmbElNQm9teU9yYVNPOE1XZDFkYmQ?oc=5",
+        "source": "Investing.com 香港 - 股市報價& 財經新聞",
+        "published_hkt": "12/12 07:40",
+        "related": []
+      },
       {
         "title": "比特幣跌破長期上升趨勢線 下探4萬美元防線恐再跌12%",
         "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNc1BpbUpITEl1T2daYjZISVhDTVpoV0R1S0ZWemc4SUd5bnlnR1dtTkJKclhLRkdDS0xUM251MUlwS09lRGp1T3RJY082ZGstRXNldmhRY1Q0TzNFY214cVlmZnAxQktBMkJRUXJGcGRPUVgzUGJtbHNXU3FwaDVlY0VOZ2lIRnEtSm5NMTN5ODNRNmRYMW5UX2VGTm1YMlk4SzU5ME1GTkxRSXFjV2dLbkVQY2VHSTMxei0tT3cwV0tiQ0tsQ0p5c2F1cVJSMEF3V0FsQ3ZwWDNyaktMRFZrSlVOSm5Qd2VRNHlqNDByaXlXa29QVVhKNm5sS1RxODJ4a3dndmM1Y0x1bktTWHVET0lYQjUtbmVoVVVyQ0ZwaW0zSWVzaEp4T0JQWXR5VDlUWHgxdm5lTXh4Y1NmLVZSdEtrZXU2WkpXTFpaNE00eVRteVZqMmtGN29JRW00Y2xZMm1LRWNaNmhUTVZpNFhpdXZ3TQ?oc=5",
@@ -273,15 +276,6 @@
         "source": "PANews",
         "published_hkt": "12/12 05:01",
         "related": []
-      },
-      {
-        "title": "比特幣面臨量子運算威脅疑慮，加密貨幣交易所加速推動後量子安全計畫",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeU9USURIY195LTdZcDBjMV9JY1ZhMjJuYzJuZElHWHh3TXlHSVlPV3FwNW04ZHEyd2pNZUZwUGhnVFg1SGVtR051cjlUeW1PQUo3ckxEMy1YUEFacUdaM2FNU3d1cy0yeWlkMTNxTm1maTl6S3l1UG5ocnBUc2hzcHp6S0JvcXlHMlF0SFJnalhXSEQ5VHhYYU5KRjlsUWZOYnZ5WDFTb1lUVUFrNVpTUm1IbG4yZ0I1dXdxYnl4QWV3MURQWGFoRkc0dF9IWnl2alJXR3pCTGo2dnEzM21sRkhDbjdiQWJm?oc=5",
-        "source": "www.tmgm.com",
-        "published_hkt": "12/12 04:17",
-        "related": [
-          "BTC"
-        ]
       }
     ]
   }

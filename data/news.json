@@ -156,32 +156,27 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-11 23:59 HKT",
+      "updated_at": "2026-12-12 14:24 HKT",
       "news": [
         {
-          "title": "加權指數重挫 2,065.73 點，創歷史第 6 大跌點！股災潛在原因、盤面焦點與歷史紀錄一次看｜股市話題",
-          "url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxQc1V5WlF0N19BeXBZTjV1cUJ2ekhLcGNKMVFrTUFwTXQ0Njl3VmZES194RU43VGdJbXZJOXVuOXFiYTBqSUVlbWlXRzBWLXhNMmx6ZW1pbjF1bXVSWlIyOWFSTjhORWRKOEhBNUEwNjZlT0VXWnQ1QkFmaktvZGR1NXZmTURHc2hOd3FvVzVBYnk0VW9IdXZIUjVzazFWSk9sNmFTR29qVVRwdzNMY2RtSnJHUUw0dVRENXVDdWxjOEoyVnZRc1VLbTd2d3VnaHVQMUdXVzczcXZsTXJWbkVTYTZPVDRSZFE3bzZwUFA0b2ppd0RaUmJ1NDdKTFRVOHBJdS15Y2JiOWROZkEwQ2JLVXlVcHpDQWdOUGl1c2F0cVdnOEpWSE1ndXJiN3FWMzZIUURyUlhWVDVxZVZLSnNFb0lhNmYtNUJ2TlJiYUlqM2NRakVxT1hkVzRaY2Z5M05NOHBQeEowS1JvNzhKS01vcVVORWF2MGJWTk4tci00azc2M2NqWkUzdWd2OXMxWE9tZnlFTHBMZG9Qd3VKclI3cXlXNG5pdmFTNERhaVVDUmV4N1hoUS1NSU5Iel95V29HX24xVGg4TFJUVnJhcjdOTk43Nm91T0FvSlNEQnU2eGtFQzFiTGx0OUtMbmUzcVF4czFsdzBaTTJuUmZmSGF4STRNTWtYRks2VmpKODFTUFRSTGxBSXhjeGR4aDhUbGhzWEIxaTRfdUx5bC01YmpMSDcxODFKenpYSTBQSUkwby1SOU0?oc=5",
-          "source": "永豐金證券",
-          "published_hkt": "12/11 22:38",
-          "related": [
-            "^TWII"
-          ]
+          "title": "台股從快5萬點殺到剩3萬6！網問今年最後悔買哪檔 這些股全中槍",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52U18yc1dEOWZBb0xNUTNmdlNkNzk0WGtfLWQ5cm5DcXBMRkQ5VHBmckUzZm8xbU95ZFdXa1owX1VTZllGZ3ExZS1jcEFjMnZaMUJjN3YtOEU?oc=5",
+          "source": "自由時報",
+          "published_hkt": "12/12 14:23",
+          "related": []
         },
         {
-          "title": "TWA00 加權指數- NVIDIA晶片改革不再直接出售即日起全面實施- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yZ3FMckIyTnBuSUZjSmVMb1lmMkdvbnBFZ0lnWExBdHVFUXpQNmhiMGxHMWZaRGJQYnBkanoyTjV6Zmk4VTdtZFQxUjhwSVRYZ3ZsV0poOXE?oc=5",
-          "source": "CMoney",
-          "published_hkt": "12/11 22:23",
-          "related": [
-            "NVDA",
-            "^TWII"
-          ]
+          "title": "台股暴跌散戶狂掃0050的最新相關報導與市場分析：加權跌2065點",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUekJ2M0JJcWFkQ0pxQkNnUm9BT09pUHJaNVRnSmYtWkhCX1NHR1BRR0M3WlE5QXl6SGhSOURZcXp6XzdkTVBRdGNUUGFrb2M?oc=5",
+          "source": "品傳媒",
+          "published_hkt": "12/12 13:36",
+          "related": []
         },
         {
-          "title": "6150 撼訊- 加權指數收盤36814點周跌-4149點 -10.13% - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mOVRpN0lkRzlWMUN2OEZPaG43dkIwdkFydHktazFQeGFRVldpZW9DdmxZd2w3eW9ZOHA4SExzRlZWanlwaEt3dXpINkxGTXh5NGl4SXRuWWQ?oc=5",
+          "title": "TWA00 加權指數- 股市觀察- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DTzctdi1FSFhEemVwTlFpOUFBVndsb1JkMlRsc3ExMGNTTXNlRktjM2hXTzctSlRyVWVldTByeWpQTE5TbFZ1RWp5VFVya3Qyaktsb1dvRGI?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/11 21:59",
+          "published_hkt": "12/12 13:08",
           "related": [
             "^TWII"
           ]
@@ -248,30 +243,32 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-12 09:43 HKT",
+    "updated_at": "2026-12-12 14:24 HKT",
     "news": [
       {
+        "title": "以太幣現貨ETF連兩日淨流入 貝萊德ETHA單日吸金8,642萬美元、數據商統計分歧",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqSzJvZXNBNGhqWlFlcGsxQkZrRjVUS25zekRIenA0X1ZoMThpMmRmWmRSYjZHQ3oyTlk2OFRwWlBuSGhKaG54VjBsLWZ4QTA?oc=5",
+        "source": "品傳媒",
+        "published_hkt": "12/12 11:51",
+        "related": []
+      },
+      {
+        "title": "数据：富达比特币和以太坊现货ETF合计净流出1.644亿美元",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zdVF2dUlYV21RUXpNNDdtd1QxN3laZEtuNE1pd3lJMlBrdDM5c3ZzVDJaOFNVdEYzc3JVblduU2lGLVFYSDMxcWRTcVBBY3BOOUE3ZDVKMm1HUS0zMGRRRks3RUt4Zw?oc=5",
+        "source": "TradingView",
+        "published_hkt": "12/12 10:11",
+        "related": [
+          "ETH"
+        ]
+      },
+      {
         "title": "TD Cowen下修比特幣2027年目標價至10.4萬美元 量子疑慮拖累Strategy等持幣股",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tRE1jZGRlalZGaFZZZmc0QTRaMVctUndmWW1aX25PaFZqZ0VnLXpJU2Y5U2hKTVk0Y2dENWljVDI5czFDQm1nQmxEa2pVUThNeWc?oc=5",
-        "source": "蕃新聞",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3VXIxSlNnWmpRTTh5NTZmRkRRQml1MzlmNVZVRDc5SmY4RU9nWDJ6YUNBU09lekNJYkFqZDdSdkllaWplS2RlcHNJcUlXVWc?oc=5",
+        "source": "品傳媒",
         "published_hkt": "12/12 08:52",
         "related": [
           "BTC"
         ]
-      },
-      {
-        "title": "Quantum Pepe 價格、QEPE 價格、即時圖表和市值",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Md3lfQ3hPTER2eHJEWjhadWdtdDVZaVZWLUdsakJPd0hxRkRmVEswYXRWa19BLUlqR2NjbVE5MFpmWnl3VS1xZzl1bHROTHpxWlhZcV9LeC1LQndtNXpFQUx0bU9nZVdQcWpwLUFCRlBKLTA?oc=5",
-        "source": "Coinbase",
-        "published_hkt": "12/12 08:19",
-        "related": []
-      },
-      {
-        "title": "Quanthereum 價格、QTH 價格、即時圖表和市值",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTkyZkthWVdpMFdOUzNKbFdhN09JYVkzai1NbGpqaHdJbzR4TjllTjR6MWVaRlppUFRqc3czcldwa1dhNHhDbnFXOGZVdTU0VHJDdDNYR3RIb1FuQW94SS1WbnpDMzBoNHdmSVpzOUFFMm0zUEx3V1ljY3Y3VFhjY1M1N3RaQUtFeDIyY1VjSktLOUlUVDVwaHJtMGd4eVVlWHc?oc=5",
-        "source": "Coinbase",
-        "published_hkt": "12/12 08:19",
-        "related": []
       }
     ]
   }

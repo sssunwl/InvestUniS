@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-12-12 10:04 HKT",
+  "updated_at": "2026-12-12 14:55 HKT",
   "us": {
     "stocks": [
       {
         "symbol": "MU",
-        "price": "$709.8",
-        "pct": "+0.00%",
-        "dir": "flat"
+        "price": "$756.8",
+        "pct": "+6.62%",
+        "dir": "up"
       },
       {
         "symbol": "NVDA",
-        "price": "$125.6",
-        "pct": "+0.00%",
-        "dir": "flat"
+        "price": "$127.5",
+        "pct": "+1.56%",
+        "dir": "up"
       },
       {
         "symbol": "AAPL",
-        "price": "$341.4",
-        "pct": "+0.00%",
-        "dir": "flat"
+        "price": "$338.6",
+        "pct": "-0.81%",
+        "dir": "dn"
       },
       {
         "symbol": "TSLA",
-        "price": "$347.9",
-        "pct": "+0.00%",
-        "dir": "flat"
+        "price": "$349.2",
+        "pct": "+0.37%",
+        "dir": "up"
       },
       {
         "symbol": "SPY",
-        "price": "$703.5",
-        "pct": "+0.00%",
-        "dir": "flat"
+        "price": "$705.3",
+        "pct": "+0.25%",
+        "dir": "up"
       }
     ]
   },
@@ -140,32 +140,32 @@
     "stocks": [
       {
         "symbol": "BTC",
-        "price": "$47,502",
-        "pct": "+0.60%",
+        "price": "$47,590",
+        "pct": "+1.57%",
         "dir": "up"
       },
       {
         "symbol": "ETH",
-        "price": "$1,457.7",
-        "pct": "+0.03%",
+        "price": "$1,462.4",
+        "pct": "+0.87%",
         "dir": "up"
       },
       {
         "symbol": "BNB",
-        "price": "$447.8",
-        "pct": "+1.02%",
+        "price": "$449.1",
+        "pct": "+2.08%",
         "dir": "up"
       },
       {
         "symbol": "SOL",
-        "price": "$57.66",
-        "pct": "-1.13%",
-        "dir": "dn"
+        "price": "$57.93",
+        "pct": "+0.35%",
+        "dir": "up"
       },
       {
         "symbol": "XRP",
-        "price": "$0.7788",
-        "pct": "-0.31%",
+        "price": "$0.7798",
+        "pct": "-0.43%",
         "dir": "dn"
       }
     ]

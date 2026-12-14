@@ -156,30 +156,32 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-12 14:24 HKT",
+      "updated_at": "2026-12-14 18:52 HKT",
       "news": [
         {
-          "title": "台股從快5萬點殺到剩3萬6！網問今年最後悔買哪檔 這些股全中槍",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52U18yc1dEOWZBb0xNUTNmdlNkNzk0WGtfLWQ5cm5DcXBMRkQ5VHBmckUzZm8xbU95ZFdXa1owX1VTZllGZ3ExZS1jcEFjMnZaMUJjN3YtOEU?oc=5",
-          "source": "自由時報",
-          "published_hkt": "12/12 14:23",
-          "related": []
-        },
-        {
-          "title": "台股暴跌散戶狂掃0050的最新相關報導與市場分析：加權跌2065點",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUekJ2M0JJcWFkQ0pxQkNnUm9BT09pUHJaNVRnSmYtWkhCX1NHR1BRR0M3WlE5QXl6SGhSOURZcXp6XzdkTVBRdGNUUGFrb2M?oc=5",
-          "source": "品傳媒",
-          "published_hkt": "12/12 13:36",
-          "related": []
-        },
-        {
-          "title": "TWA00 加權指數- 股市觀察- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DTzctdi1FSFhEemVwTlFpOUFBVndsb1JkMlRsc3ExMGNTTXNlRktjM2hXTzctSlRyVWVldTByeWpQTE5TbFZ1RWp5VFVya3Qyaktsb1dvRGI?oc=5",
+          "title": "TWA00 加權指數- 友達華亞廠土地售予元太，三筆處分利益破三百億- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYWElRWERtOUlVbVVfSGRvdWpHU1BCN1dZV2x4R18wd3FZSW9lQzZXZFdVYmNjY2VMRGVFczZIbTJhc1FUUkxHeWZUczVyRXcwODc2cG9vOG8?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/12 13:08",
+          "published_hkt": "12/14 18:32",
           "related": [
             "^TWII"
           ]
+        },
+        {
+          "title": "TWA00 加權指數- 投信卡位11月營收！三關卡抓12檔年底作帳股！ - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yUHZuRHIyenFLVF81amx4aE82SEtWWUd5R0xRQTdXNGF5N0dfY29kYWtCT0U4aERrZG9ldjU2b05aVXprYU9rZ2VFemFlT180dy1OQkRDdjM?oc=5",
+          "source": "CMoney",
+          "published_hkt": "12/14 18:30",
+          "related": [
+            "^TWII"
+          ]
+        },
+        {
+          "title": "【1214台股盤前】台股崩跌兩千點摜破所有均線，外資提款逾五百億，營收創高模範生鎖定【2465 麗臺】、【6672 騰輝電子-KY】、【3081 聯亞】｜豐雲學堂2026 年 12 月",
+          "url": "https://news.google.com/rss/articles/CBMipwVBVV95cUxNWlhhb3JsNWdoTE5pdmJQWllSU2FzaXUtbkhER2l6UGhzSDJyY2ZGVEhwMkdFNGZkRmw0NGpMYnh3NFc4VWl2M0xPaGhqZVF3NW9qajlGUW9LTXg1aWdjQWdUa0thVVFSTXNnbnhBRVhhajZsZDE0SUdXMVVXRzRzckgyVHQ1ZElEeFR4TnR0djdVQ2tIZW1iZGcxd3FEWGd4YjFNWHV0dExoa0VVZEgycmx2ZmEtMXJibGpNV2d2clMyNVpDQ0F1Vm5qS3JSMlhKMFVRNFVQTWNGRElmZ05rUl9YalQ4blZ1OFFuSVQ4bHNuMkZfelZ0QVJTdXBld2dZdUZqTXNRSmtXSnk3SnNicXc5UzZYaHNXc0x5bTFmZ1BHTzdZWk9QS3Z6VUU5NnZteWpOWjNCWEhtdE04V2FJeVlIdWVyMHFtZU14cDkxbEQyYzJSUU5JV0dsZXIweFZDQXdmdGZrdEhWYnNZcHR4R3hIeF96SWQ3MDEyQk92Nk1TSWx5SEt5aUYwM1ZhQUZVeVJSNUQ1MnFuUElXZXJTTmhzNWU2SnlQRjk5TXkzN3FDaUZFYjNYNGVtUGtVVFpuTEY5YnlaM1RiRWkycnBWVGtuT2EyM2tnYmtRbkZKQ2hNTmxfR1ctNmc2SmR1SkphZHk4VXNoRHFxUDBjNF9TMWJRWERHS2VqakhMN1hfWEJUMjMyTXVRY3NzVnRrTGxnWmFBNmZpX2RpZkNSOHkteTExRHg4TDFtR2JmeEp5Z05oRzJaZnM4ZzBVenQwaTJiRkp3b2llQXkxNmFCOUNzMHdHbkMwSkczQ3lJam1Xck9wUkdUYzMxOFdEc3BTZEl5SExYbjIyQlA0UUlkaXZERHVZaU1vUHM2VGtiNi1LRGRfRGZkTWk0?oc=5",
+          "source": "永豐金證券",
+          "published_hkt": "12/14 17:53",
+          "related": []
         }
       ]
     }
@@ -212,63 +214,57 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-11 23:59 HKT",
+      "updated_at": "2026-12-14 18:52 HKT",
       "news": [
         {
-          "title": "《日股》AI賣壓拖累 日經重挫逾2000點",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzNLaGlpRm1ZZTlrQTloek5tYzd2TXFJRHRlWHBKSUowQzlQdE51XzJpU2YwTlJhQTJHMEtCZXo1S0szRXJLZlBWSTZ3bGRKeXJxa3E3UVZaN09YOEpMdDM4YURiX3VCclVEM3NYWi12RUdRVzg2NHhSaHprd2xsek14aGVnX3hTSkN2Tm1HQVdyZw?oc=5",
+          "title": "《日股》AI/半導體股買盤回流，日經收漲1.94%",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQjlHMnVOVjNJbS1IaFk0ckJlVTJhUU5lbXlINkp4WnF3MS1TMC1qY2lLVDNOMmF0MzE0ZVBUTjB1QkE5SkFJX2VuUE9yQTRUSnRkeE45cXA1bko3cWNwdGF5bXM3eUV1TjJmMjRTRFluenhUd1lRTERhYzRHWWl2UWh5SkM4MVJOZGpnNkV6dTdJQQ?oc=5",
           "source": "台視全球資訊網",
-          "published_hkt": "12/11 19:19",
+          "published_hkt": "12/14 18:35",
           "related": [
             "^N225"
           ]
         },
         {
-          "title": "美股科技股重挫 台日股瀉逾2000點 韓股重挫5%以上",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1maHdCNE40UmtTeEdJTU1qVVNiUDQ4MGhNY3Q0VFJOYmlRT2FDWTRqS3pWc2R2a2Z5REFKWEM3bVJ5bl9PWm5oZG81V3pYSURUdXVudXNicFhxLUVfZS0ydtIBZkFVX3lxTE5vaEZqNVlfUmxGMXlSempSakswMWYxQ3kySGFTOTNxUDE2eklEQlVFcWNJRkMwcENXbmEwWGpzaEMyamlvZW40M21wbVEyQV9TMkxwa0JBXy10UU9OTGlCdmxIWlItZw?oc=5",
-          "source": "新唐人電視台",
-          "published_hkt": "12/11 17:41",
+          "title": "瑤池金母信徒哭了！00981A配息大砍66%「只剩0.16元」",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XaWZnYmROd204SVVRSWxMT29FTU00cHhsYXFJbldBU2RXelY4UFU2YlRtRExadTNPd3FTQjAxZTk2WjlrUTYteDRZaDRYZkU?oc=5",
+          "source": "TVBS新聞",
+          "published_hkt": "12/14 17:42",
           "related": []
         },
         {
-          "title": "日股收盤／日經跌3.8% 鎧俠重挫8.2%",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oRl9saHBLMEZzVjh3UlFiNnhFc0xBeXRsRDRUa19Pd25wYk9nbmNGRWhrUWM3ME5QamVmcDBzVHJJNVhNcWhHbjJpdlo4ODdlSHd5LVNR?oc=5",
-          "source": "優分析 UAnalyze",
-          "published_hkt": "12/11 16:57",
-          "related": [
-            "^N225"
-          ]
+          "title": "《台股盤後》收漲213點、重返37K，惟日K連四黑- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmVwaFJaNXNIbmU3MmpObVV4RVhFQldOQl83SW82cmNsanNrSG9id1QtZVdTQnAyMUJ5R3JyMjZUT1lnRUJ1Y1JzbjlwWTVSOGU0Y0dxYXhKazBNOVJXWlJlemdQWnY2d1dERXVlaWdlN3FFMWd2bXBOWTIzc0JLRGxsdDN2bU1QSlpPdUpJSVBJZw?oc=5",
+          "source": "MoneyDJ",
+          "published_hkt": "12/14 15:46",
+          "related": []
         }
       ]
     }
   },
   "crypto": {
-    "updated_at": "2026-12-12 14:24 HKT",
+    "updated_at": "2026-12-14 18:52 HKT",
     "news": [
       {
-        "title": "以太幣現貨ETF連兩日淨流入 貝萊德ETHA單日吸金8,642萬美元、數據商統計分歧",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqSzJvZXNBNGhqWlFlcGsxQkZrRjVUS25zekRIenA0X1ZoMThpMmRmWmRSYjZHQ3oyTlk2OFRwWlBuSGhKaG54VjBsLWZ4QTA?oc=5",
-        "source": "品傳媒",
-        "published_hkt": "12/12 11:51",
+        "title": "Anthropic 執行長七大警告！示警：中國若主導 AI 恐打造「1984 式監控社會」",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQXZOamdNcjNrbVRKdW50WGtTSDB3YWUtVGVOR1FiT2cteHMzODAzRV9lckJ4VUtXUnlnQzV5UzVTNzNHdm81T0tYWWNwOGVrSnJCNktkZHJ6NW5hZENZV2hUd29iZEhQWWdOQUxSSTBobC1FeUIwc1lBWTVZdld2Q05ZYVA4cW9rTWc?oc=5",
+        "source": "區塊客",
+        "published_hkt": "12/14 18:46",
         "related": []
       },
       {
-        "title": "数据：富达比特币和以太坊现货ETF合计净流出1.644亿美元",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zdVF2dUlYV21RUXpNNDdtd1QxN3laZEtuNE1pd3lJMlBrdDM5c3ZzVDJaOFNVdEYzc3JVblduU2lGLVFYSDMxcWRTcVBBY3BOOUE3ZDVKMm1HUS0zMGRRRks3RUt4Zw?oc=5",
+        "title": "Bitwise拟在意大利证券交易所向散户推出10只加密ETP",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94WmdoVnh6N0VuMEJhR1ZIa1lMRmFUcTEwRXBxMDhkWlBZcmVwVElHZlpQZFIwcjNqc05RYmtfYm1Jc1ZTaGtMeHNIRVhMNy1hY1R5bE84Z1RYbE05SW5kUEY3MlZuQQ?oc=5",
         "source": "TradingView",
-        "published_hkt": "12/12 10:11",
-        "related": [
-          "ETH"
-        ]
+        "published_hkt": "12/14 18:04",
+        "related": []
       },
       {
-        "title": "TD Cowen下修比特幣2027年目標價至10.4萬美元 量子疑慮拖累Strategy等持幣股",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3VXIxSlNnWmpRTTh5NTZmRkRRQml1MzlmNVZVRDc5SmY4RU9nWDJ6YUNBU09lekNJYkFqZDdSdkllaWplS2RlcHNJcUlXVWc?oc=5",
-        "source": "品傳媒",
-        "published_hkt": "12/12 08:52",
-        "related": [
-          "BTC"
-        ]
+        "title": "別再硬等山寨季了：上一輪的五個條件，今天一個都不成立",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYQkk5X0tuNjRlUkVPVFpYQkVlSlZSV0RlXzdvWnZCMmE5SkJpV3ZNWEdJNDlYa21FZWxRZjc4WlNSdFZCTnl3WWJnTmpQUm8?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/14 17:30",
+        "related": []
       }
     ]
   }

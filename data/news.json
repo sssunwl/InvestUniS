@@ -92,7 +92,7 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-14 22:44 HKT",
+      "updated_at": "2026-12-14 23:10 HKT",
       "news": [
         {
           "title": "【年尾港股】恒指暫繼續炒上落 後市要睇科技股",
@@ -158,8 +158,17 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-14 22:44 HKT",
+      "updated_at": "2026-12-14 23:10 HKT",
       "news": [
+        {
+          "title": "TWA00 加權指數- 【軍報】 - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12bXhjOGlybnVGUHo5eTFUQWZTMDNZZkwyRERXV0RaY3Q5aG5jQXByNkxOdm0xcFE3RUloNnBuUTAxZ2x4T0xONkd3NGpUc2VyaU0tdUw3Zlk?oc=5",
+          "source": "CMoney",
+          "published_hkt": "12/14 22:22",
+          "related": [
+            "^TWII"
+          ]
+        },
         {
           "title": "TWA00 加權指數 - 台股的基本面還是非常穩健，年底衝刺42299 - 股市爆料同學會",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FbWc2MmlXT3RRclVrYnRSRy11YUl0enBZWXBVN1JrZkN0a3ZNNmFWMVNrMWVEakFtYWhPWldCQzdfVmlRNVN4WnIySk9qQjlhc1NQZFlWSF8?oc=5",
@@ -170,19 +179,10 @@
           ]
         },
         {
-          "title": "TWA00 加權指數- 1214股市全威盤後選股- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwMkY1akpDdXBjUjhGR0hJZ2EtMGJuWWZ5VlNfZE4zdG8xRl9LTUhoRVVfZFlIWThXVFRhY0Zwb2xSN010OHBmVW1Xc0duSzdPZjFSWF9DWHg?oc=5",
+          "title": "TWA00 加權指數- 🔥外資終結連六賣！台股漲213點，盤中飆近千點仍收黑K🔎 - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SYmVvUU4wYTdxeE9lUlo0MjUwNnpybTdCbEtaYkhCV2xQdm9ROVE2LTRZQm5CUkZxU2JXa1RsYnVWZFprSmxkdnhuRWo5S00xM0NsS2g2X1A?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/14 21:57",
-          "related": [
-            "^TWII"
-          ]
-        },
-        {
-          "title": "TWA00 加權指數- 感覺今年外資就是趁著大家覺得有第四季行情，結果收割一波超大波... - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1McW42c2MzS3I2TFdxWFdPTFBJaGtCWnRLOHlheGR1WXpGUHJDZ0JsdTZ6WFRkdWVJVWRiakxRakhmSmtZVHp3SU1uUDJ5bWVLWEo4MVdfVlA?oc=5",
-          "source": "CMoney",
-          "published_hkt": "12/14 20:52",
+          "published_hkt": "12/14 21:47",
           "related": [
             "^TWII"
           ]
@@ -218,7 +218,7 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-14 22:44 HKT",
+      "updated_at": "2026-12-14 23:10 HKT",
       "news": [
         {
           "title": "日本短觀調查提振股市與升息機率",
@@ -245,8 +245,17 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-14 22:44 HKT",
+    "updated_at": "2026-12-14 23:10 HKT",
     "news": [
+      {
+        "title": "AI 與量子安全話題刷屏：交易所比特幣餘額一個月反增 0.64%",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIZGFhc21KaHJOcEEyZ2thRk1XZVF2SnpUUGs1TXVMM0dZcHZ4V1pGcG5KZnF5MVRGMnRpMjVTM3RlT1FFTGxrbWxhUVl6dm8?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/14 23:00",
+        "related": [
+          "BTC"
+        ]
+      },
       {
         "title": "Bitget 發布後量子安全路線圖，計劃年底前完成比特幣冷錢包地址遷移",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHdWpFUTZucFU3Ni1zWFBGLTdRbFRLdElVQThZRk5kUGZxOXJtZnZBUHptbjdmZ1QxTGFNZnVGb1FkRExjYUh5MHhQWFQwYXM?oc=5",
@@ -261,13 +270,6 @@
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lWjRJSmNIcXNfelR5TzVoanVnRklhQWc1WUVuaEhreE5XcHJiMnU0ektMeGFHV01BTkdwcmpDbnFueUo2YzAyVmpMbHdsaFRvSi1sY2V1TmxEajlSWkxqWUZ4MXQ3QQ?oc=5",
         "source": "TradingView",
         "published_hkt": "12/14 22:25",
-        "related": []
-      },
-      {
-        "title": "Bitmine增持7578枚ETH，ETH持倉達610.9萬枚占總供應量4.99%",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fejlaUFEzWFFibExlb0NMQnFpdk9uMG4tdVNtQnNmbTJQZi1oWjI1bWpHRG1iRlcwRGxqSWVSMkcxVHZvUmJBVEduOGVTY3M?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/14 22:00",
         "related": []
       }
     ]

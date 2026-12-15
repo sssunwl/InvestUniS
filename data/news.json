@@ -243,29 +243,27 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-15 18:39 HKT",
+    "updated_at": "2026-12-16 00:52 HKT",
     "news": [
       {
-        "title": "市值縮水四成、底層曲線遭警告：隱私賽道的「生存大考」才剛剛開始",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMNXJrbzJTMHNwTFRYbUE5NkQ4WDcxSmRveFppNW1XRG56dkV3VlZFU2E5TG1hZm51ZkVpZ2c2OGtUMExYZmR1M0o4TXZFS1k?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/15 18:00",
+        "title": "Bitmine Immersion Technologies (BMNR) 宣佈乙太幣(ETH) 持倉量達610.9 萬枚，加密貨幣以及現金與有價證券總持倉價值達95 億美元",
+        "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxObEpnOVN2R0ttdXljY0NQT1prbzRoMUhMdnp4RFN0VVBNUE82SXhHOGFHRFRFSDNrUVBOVVR0dC1ZVExZSzJjUTFCb1ZKeU1XNkJMOTh6d1pzeEVhR0dPQkxBSHdHbWhDUHNYUEd1eFhnT0N3d2paWmUtQ01ydzczQlVuTkdLVmZqSmhFOWhBWU5NNDM0WnNWb3VGakpxaHZyYTFvMVR0NU9NNlpBNi1ycnZHNGRFQnRMWVhtQVRlNUozNmpMUk1KdVpvYTNpdzB2UWdtOGZiTnlsT053Uk9ib0Yza3NwbnR4UUhNNDJwUVJfUnNxRm4taWNPNV9MZEZ3enlFOU1TazBYOEJ3SkhNUlhPbjhvWlUzOG5wa1NkNnB2UGMyV0lPaFVEQ2IzVjVyMEhHOTZlX1YwM0VLY2V2TA?oc=5",
+        "source": "Macau Business",
+        "published_hkt": "12/16 00:05",
         "related": []
       },
       {
-        "title": "Ethlabs聯創：以太坊驗證者後量子遷移分三階段，擬將最大有效餘額提高4倍",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xOXA1NGNkTjBrcnMzVl9qWS1xU0Q4WFY2d0RRZjlLekVQZ3ZvVndsOGhhYXFqdk9KOGYzUm9Nbm1pd28wN1o4TUhHWk45WFk?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/15 18:00",
-        "related": [
-          "ETH"
-        ]
+        "title": "ETH 以太幣價格、走勢、市值和最新消息",
+        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQMlNoanJNMnNiWlpyeHBMSFZ3SmdSSHZQVWJLeEpZdlZVVl81WGwwM0RJSFk0NnRIejZoSXBxa2R6RDJKT3VSbHlKS1h1RVM0MGFDS3M0N3ZUOVcyeGVsdE4tYU5QT0VNeWRDOTFCUkE2bkxoT0RDUTdXYjZOWU1TTjhDRk55a1JtVmtnYXl4LXU4UmsyaDJkY2lIV3hlVzJtRHhkTWxia3JBN2NpRTAyak8xNmVobjNaTDRoVDNkR3kzb2VSSG1Ub3VkeEtLYVptY01HWkM1SGo4SXRsTTFzMnJVQkEyOXYzVFNZWS1WNThPLUpwNGlHTXdEXzZDcG9PVWRRY2loYjdISnVzQXF3SDNUUDVralBmTDhybVlwV3hPYkhiTE41UDA0SVVYZw?oc=5",
+        "source": "Moomoo",
+        "published_hkt": "12/15 23:27",
+        "related": []
       },
       {
-        "title": "遷移進度超50%，Lido累計遷移約420萬枚ETH",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0VjNlMHNIMUNjN0ZMbzZJZ0Ryek13UDR0ZkFNNnFLZWJNc3NxbmhDOUJWVktXUWJhSDRmZVdxMy0tYVNQTzRxMGY0c1FtRVE?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/15 17:00",
+        "title": "Chainlink (LINK) 價格、圖表、市值及其他指標",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MQ0tNWEJhYm1jaTJ5T29JSXdlT2FOdUxVb3VsWEdCc3pPakhmaGh5S2RzYWJfVURLbEJEVkhkVVpMOGl2b0E3MzJvOFNMcGFQZDN2c1lJTHlGei1YcUZ3dUpnbw?oc=5",
+        "source": "CoinMarketCap",
+        "published_hkt": "12/15 23:04",
         "related": []
       }
     ]

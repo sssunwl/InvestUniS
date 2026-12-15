@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 14:00 HKT",
+  "updated_at": "2026-12-15 19:09 HKT",
   "us": {
     "stocks": [
       {
@@ -16,9 +16,9 @@
       },
       {
         "symbol": "AAPL",
-        "price": "--",
-        "pct": "--",
-        "dir": "flat"
+        "price": "$332.7",
+        "pct": "-1.77%",
+        "dir": "dn"
       },
       {
         "symbol": "TSLA",
@@ -38,32 +38,32 @@
     "stocks": [
       {
         "symbol": "0700.HK",
-        "price": "HK$344.2",
-        "pct": "-1.99%",
+        "price": "HK$345.4",
+        "pct": "-1.65%",
         "dir": "dn"
       },
       {
         "symbol": "1024.HK",
-        "price": "HK$21.32",
-        "pct": "-1.48%",
+        "price": "HK$21.46",
+        "pct": "-0.83%",
         "dir": "dn"
       },
       {
         "symbol": "9988.HK",
-        "price": "HK$83.65",
-        "pct": "-1.82%",
+        "price": "HK$83.75",
+        "pct": "-1.70%",
         "dir": "dn"
       },
       {
         "symbol": "3690.HK",
-        "price": "HK$70.20",
-        "pct": "-2.09%",
+        "price": "HK$70.45",
+        "pct": "-1.74%",
         "dir": "dn"
       },
       {
         "symbol": "1299.HK",
-        "price": "HK$69.80",
-        "pct": "-1.62%",
+        "price": "HK$69.95",
+        "pct": "-1.41%",
         "dir": "dn"
       }
     ]
@@ -106,32 +106,32 @@
     "stocks": [
       {
         "symbol": "6758.T",
-        "price": "¥4,157.0",
-        "pct": "-0.50%",
+        "price": "¥4,151.0",
+        "pct": "-0.65%",
         "dir": "dn"
       },
       {
         "symbol": "7203.T",
-        "price": "¥3,422.0",
-        "pct": "-0.81%",
+        "price": "¥3,429.0",
+        "pct": "-0.61%",
         "dir": "dn"
       },
       {
         "symbol": "9984.T",
-        "price": "¥3,522.0",
-        "pct": "+0.28%",
-        "dir": "up"
+        "price": "¥3,512.0",
+        "pct": "+0.00%",
+        "dir": "flat"
       },
       {
         "symbol": "7974.T",
-        "price": "¥8,387.0",
-        "pct": "-1.88%",
+        "price": "¥8,370.0",
+        "pct": "-2.08%",
         "dir": "dn"
       },
       {
         "symbol": "6501.T",
-        "price": "¥5,440.0",
-        "pct": "+0.46%",
+        "price": "¥5,420.0",
+        "pct": "+0.09%",
         "dir": "up"
       }
     ]
@@ -140,32 +140,32 @@
     "stocks": [
       {
         "symbol": "BTC",
-        "price": "$44,396",
-        "pct": "-6.40%",
+        "price": "$45,384",
+        "pct": "-3.31%",
         "dir": "dn"
       },
       {
         "symbol": "ETH",
-        "price": "$1,374.1",
-        "pct": "-6.97%",
+        "price": "$1,386.5",
+        "pct": "-4.83%",
         "dir": "dn"
       },
       {
         "symbol": "BNB",
-        "price": "$426.3",
-        "pct": "-4.49%",
+        "price": "$429.8",
+        "pct": "-3.55%",
         "dir": "dn"
       },
       {
         "symbol": "SOL",
-        "price": "$55.03",
-        "pct": "-4.97%",
+        "price": "$55.83",
+        "pct": "-2.59%",
         "dir": "dn"
       },
       {
         "symbol": "XRP",
-        "price": "$0.7388",
-        "pct": "-5.96%",
+        "price": "$0.7491",
+        "pct": "-3.49%",
         "dir": "dn"
       }
     ]

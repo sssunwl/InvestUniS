@@ -241,28 +241,32 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-15 10:56 HKT",
+    "updated_at": "2026-12-15 13:24 HKT",
     "news": [
       {
-        "title": "艾達幣ADA跌破0.12美元單日挫逾6% 巨鯨逆勢增持2.8億枚",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nY085VFNudmM5TGxKUFVBYzQ4VFd4LXc1U21IRl9EbW5teVRiM1NCQkN1dnVDY1F6ajc1ZkdwRTdLMmN1WDROM184cDZsZjg?oc=5",
-        "source": "品傳媒",
-        "published_hkt": "12/15 10:37",
+        "title": "三大央行接力升息，比特幣 4.5 萬美元成短線分水嶺",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRFpUdWp1d0JZTFJTNGZma2VubVRsVjBLT3ZyRF9weWpLZk9KYk0zNTRpZmZFTEFoc1R0eXd6U2EwcktEcnlCeXcyaXVxRDlGXzBxUUFhbm5HMjdRcFhFbmNaZzA0cFRiX2trU1pyRmVhaDNodk44MjQ0OERmV09CUE04aE1nQlhJSmQxUWpTR1UxejQ?oc=5",
+        "source": "動區動趨",
+        "published_hkt": "12/15 12:34",
+        "related": [
+          "BTC"
+        ]
+      },
+      {
+        "title": "Four Pillars：消除量子安全隱憂，或成 2027 年加密市場復甦的最大催化劑",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXNvRWd2TzF5a0JQN2dsckluSktWRjlMQjNIZ2NLMTZnUzlaajlYQjVmV2NuSGVOWXd2TXo4a1RMYmlDOXR4MkJQYmRycGFlRDNJeWY4OVA2RTVUaGktcGZzLWJhc3FDSzg4V3pWSTRub3F1QmdkLXhnWEh0N2pKWTc3UkNsdFB5?oc=5",
+        "source": "深潮TechFlow",
+        "published_hkt": "12/15 11:59",
         "related": []
       },
       {
-        "title": "加密貨幣市場跌勢加劇，Solana 去中心化交易所成交量翻倍",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NcV80U2lQbFZHTmRsWlJKTHIzUDl0RXRrYlM1ZDl3c1BTaTdYMnNES0hEbEstZlhPSDBvcnVhUFZqa1YxRFJFT05jUlhQTDRtckJ0aDJHSGx1ZE16TTd6ZVdWNngzQXpna3B5cXVxM0V0V3VBN2Z2VldB?oc=5",
-        "source": "BigGo 財經",
-        "published_hkt": "12/15 09:56",
-        "related": []
-      },
-      {
-        "title": "以太幣價格預測：Glamsterdam 即將登上 Hoodi 測試網，BitMine 買進 7,500 枚 ETH",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZk5Nb05ISE85X3dRaER2RTBrY2dMWHF3aFRjTGZ0d2EyOWJnejh1dnNNY2NtbGtwRDY4eGVndlp4ejlKeEJYaVRhbVdEdzM1eUR5NnZhQnAxb0RvTlpfNVZHbjlvdkgyeXV4U2NDdHhkNGphLUV6bnZGNHNnU0IxUUdJYld6SjFFMS1yYkJrdTJYelNNbmtuWndqM0hVaUVKOWFjdzFpVW9KLU82UGQ4RjBDOGk2NW5jMDBuWTJHYkg1aU5QRE5vQk82UVQxSkx1SHlIQWlTTHdXaWVqeFA4?oc=5",
-        "source": "www.tmgm.com",
-        "published_hkt": "12/15 09:30",
-        "related": []
+        "title": "ETF異動 | 加密貨幣ETF下挫 比特幣今早跌破4.6萬美元 年內價格接近腰斬 作者 智通財經",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91eTVnZlh2SGJfM2ZOejFqOVM1ZllCQklGc0JmWFBDcXlleGZKUkpEb1hGS1ZOR3dYMkF6Q1RkNkJLVVI5ZWN0YzhSeFZtZnJZTFJJWnZ2WXVFRmlnSjVGVXltbFRfc3JhVEtoc3ZtYzY?oc=5",
+        "source": "Investing.com 香港 - 股市報價& 財經新聞",
+        "published_hkt": "12/15 11:26",
+        "related": [
+          "BTC"
+        ]
       }
     ]
   }

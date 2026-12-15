@@ -243,27 +243,29 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-16 00:52 HKT",
+    "updated_at": "2026-12-16 03:46 HKT",
     "news": [
       {
-        "title": "Bitmine Immersion Technologies (BMNR) 宣佈乙太幣(ETH) 持倉量達610.9 萬枚，加密貨幣以及現金與有價證券總持倉價值達95 億美元",
-        "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxObEpnOVN2R0ttdXljY0NQT1prbzRoMUhMdnp4RFN0VVBNUE82SXhHOGFHRFRFSDNrUVBOVVR0dC1ZVExZSzJjUTFCb1ZKeU1XNkJMOTh6d1pzeEVhR0dPQkxBSHdHbWhDUHNYUEd1eFhnT0N3d2paWmUtQ01ydzczQlVuTkdLVmZqSmhFOWhBWU5NNDM0WnNWb3VGakpxaHZyYTFvMVR0NU9NNlpBNi1ycnZHNGRFQnRMWVhtQVRlNUozNmpMUk1KdVpvYTNpdzB2UWdtOGZiTnlsT053Uk9ib0Yza3NwbnR4UUhNNDJwUVJfUnNxRm4taWNPNV9MZEZ3enlFOU1TazBYOEJ3SkhNUlhPbjhvWlUzOG5wa1NkNnB2UGMyV0lPaFVEQ2IzVjVyMEhHOTZlX1YwM0VLY2V2TA?oc=5",
-        "source": "Macau Business",
-        "published_hkt": "12/16 00:05",
+        "title": "中本聰110萬枚比特幣被點名！專家說單把金鑰要破數百年！",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IbjRlNlJlNEJtWWk2Y3VkZ1JzV29GdUNaN2NRQ2Zqc3l6clA5WGI0VmduaER4QUxidHlrV0lid2YtQnRPYVdlUV92dXc?oc=5",
+        "source": "JUKSY 街星",
+        "published_hkt": "12/16 03:30",
+        "related": [
+          "BTC"
+        ]
+      },
+      {
+        "title": "加密貨幣價格預測：Solana、XRP及加密貨幣——12月15日美盤綜述",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPME9xbXlxNDZ6QUFpMER0V0xTZkJDWkJab1B2QktoNXhWdEp3UktNel9WUnBhbHgzZWFkQk5hRkJFMU5QcE11VExfUkNjQ2Y4RWZUWEZTbzJuejloclFpakNsNkhJZ3JXYnJiRWhSMDkycFc1bzBKQ2w0ZUhYV1ZyeElWR3FJMmlWZkFkQmNQcy15V1U4dHNock5ZZDdJMTdZNlhMYlljZTdaOFVuMWNfTFJpVl9hT2xSZzhGUGlMRVhicGw5Vk1Xc2hNSDd6aHVERThjMUZoOHREb3ZD?oc=5",
+        "source": "FXStreet",
+        "published_hkt": "12/16 01:20",
         "related": []
       },
       {
-        "title": "ETH 以太幣價格、走勢、市值和最新消息",
-        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQMlNoanJNMnNiWlpyeHBMSFZ3SmdSSHZQVWJLeEpZdlZVVl81WGwwM0RJSFk0NnRIejZoSXBxa2R6RDJKT3VSbHlKS1h1RVM0MGFDS3M0N3ZUOVcyeGVsdE4tYU5QT0VNeWRDOTFCUkE2bkxoT0RDUTdXYjZOWU1TTjhDRk55a1JtVmtnYXl4LXU4UmsyaDJkY2lIV3hlVzJtRHhkTWxia3JBN2NpRTAyak8xNmVobjNaTDRoVDNkR3kzb2VSSG1Ub3VkeEtLYVptY01HWkM1SGo4SXRsTTFzMnJVQkEyOXYzVFNZWS1WNThPLUpwNGlHTXdEXzZDcG9PVWRRY2loYjdISnVzQXF3SDNUUDVralBmTDhybVlwV3hPYkhiTE41UDA0SVVYZw?oc=5",
-        "source": "Moomoo",
-        "published_hkt": "12/15 23:27",
-        "related": []
-      },
-      {
-        "title": "Chainlink (LINK) 價格、圖表、市值及其他指標",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MQ0tNWEJhYm1jaTJ5T29JSXdlT2FOdUxVb3VsWEdCc3pPakhmaGh5S2RzYWJfVURLbEJEVkhkVVpMOGl2b0E3MzJvOFNMcGFQZDN2c1lJTHlGei1YcUZ3dUpnbw?oc=5",
-        "source": "CoinMarketCap",
-        "published_hkt": "12/15 23:04",
+        "title": "Solana為何仍在下跌？",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWmo2WFpoMkxaYlJnU29LcFdWX0FVdFN4cjVmU3dWY3JvNnllSUNoMjlrTEdDNjBrSEJqajNKQkNwX2N6dFhXai1rTTZqWGNpcDVMVmFuT3FqYmViZjMtLWt3Vk5SZTVyR3BmcnZULTJUUWxfaFRVRW9lNzdpOGh3V0ZsVDFpbTctWjM0WUNsSGFadnhtMzlOTm1SZTNLelZWVEEyZll4YmZaQlhsQ3FXUzRUQXN1S2dJNUtldHItVVpVRmExRFZLeVE2M0hidDJZd1g1ZWhhWQ?oc=5",
+        "source": "FXStreet",
+        "published_hkt": "12/16 01:14",
         "related": []
       }
     ]

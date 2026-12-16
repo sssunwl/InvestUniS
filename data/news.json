@@ -156,31 +156,27 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-15 18:39 HKT",
+      "updated_at": "2026-12-16 14:23 HKT",
       "news": [
         {
-          "title": "TWA00 加權指數- 🌈12月15日（二）🍀盤後規劃🌋 外資空單：93429 - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlbzFvMDZ2THpTYmt0OXdBU1hqbWNSU05jS2l6QkdpdDZHZkdzNHl3dm41RnVpSGRsZ1QtNHYybDVwMFZLVmtXTENuTFh6V0dLOTBWbkQ2SUQ?oc=5",
-          "source": "CMoney",
-          "published_hkt": "12/15 18:06",
-          "related": [
-            "^TWII"
-          ]
+          "title": "台股收盤／台股狂震2100點！大逆轉收漲764點 ASIC、網通帶動攻勢",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPWHhtNUhxRExDSTQ3OGhpV29MU21jMXQ4bDN0OXpJOTM4bkdDNktsMDR4allqVUlhMlJkb0VkUmg3ak82QWV2LVMxQQ?oc=5",
+          "source": "三立新聞",
+          "published_hkt": "12/16 13:53",
+          "related": []
         },
         {
-          "title": "TWA00 加權指數 - 今天繼續加碼. 遠東新(1402)----均價24.875元... - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jbmhtdlM2dUdJdnZNTHo3NjlkSjVSWGxNLVN0amZiSDFGdmhQNHJaT3RseTRkX09OamItZ04xb19CMTVqQVhGck1XT1VnakROZnJSRkdrVDY?oc=5",
-          "source": "CMoney",
-          "published_hkt": "12/15 18:05",
-          "related": [
-            "^TWII"
-          ]
+          "title": "反指標女神發威！一早「賣1檔股」台股竟V轉翻紅　愣：要認錯買回",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yQ1NTVGwyaGE4a004clFrbTVaRzVvOU9lUmoyTlV5NWx0MThyU29kdFZmcTBwTFp3NldkUVJoN2d5aWNpWjNEc1gwcnJOZkdlOEHSAVBBVV95cUxNZUM2c1YxT2hRY2dnQ3VYRmZfdm95NEV0bHZIMkZHR1BaNl84eUxiLWF2MHNuRC1OR1Y1d2ZsNDlVSUlzZGgxTWpWa08wbUhiMQ?oc=5",
+          "source": "ETtoday財經雲",
+          "published_hkt": "12/16 13:49",
+          "related": []
         },
         {
-          "title": "TWA00 加權指數- 台股重挫後，13檔股票出現低檔槌子！哪些股票開始出現止跌跡象- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTMFNLdVJKQWtlb3UwNXlEclUxSjdid1NPcVM1OHp2alV4eUdTaFZDRHBtOF9FVzV0RVRCSTNpdkR1UmJ5ODBQX1Q0b3hNSC11aGE1RXBGX2U?oc=5",
+          "title": "TWA00 加權指數- 假獲利的三種長相：業外、應收帳款、存貨 - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9URmZ1Q1BjRVp2QUM0aHEyUG1QekgzdUZ6M2pYMGhtU0JfMVVkVXBNNE43Vlo2eXkzakVJbzItcDRnNGdhR0lnR1k5UmR1REpSd1JYX3NrMXE?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/15 17:57",
+          "published_hkt": "12/16 13:17",
           "related": [
             "^TWII"
           ]
@@ -245,34 +241,33 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-16 11:49 HKT",
+    "updated_at": "2026-12-16 14:23 HKT",
     "news": [
       {
-        "title": "剛剛，直線跳水！13.89萬人爆倉，資金大出逃！比特幣怎麽了？",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FV281RjNkbzdSdTJ1MEd4elA0QnVzaWM0YVRZcVdRYXI5OEFoR2hRNUVOcUI0dEFhdGpMMlBucHd6RmVIRUpVbHJOaVhGbENPQS05cXcxVFJqWUFJenZxSHhmUmttd1NKM3NiRzlZZ0t2bENm?oc=5",
-        "source": "風火輪傳媒有限公司",
-        "published_hkt": "12/16 11:05",
+        "title": "主要加密貨幣行情，比特幣跌0.67%",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNEoxU0RGWWZ4OGFjbXJBUVlnVk8xMFdfM1lfMlpIZE1vMElZU0t4QzBubGpXUVAwaGIwS3poN1JOR21PQWlKRzFYQXJDSExOLWJObzJqNUJZdDdIc0J6ZnkycnlnSjFWQWdJb3l3bHBVelJ5Z3RJNlFvZS1vOTdvTG9zb280R0stUktkMEJXZDQ3RHZLUGlLeXhCMml1WTVL?oc=5",
+        "source": "etnet 經濟通",
+        "published_hkt": "12/16 14:01",
         "related": [
           "BTC"
         ]
       },
       {
-        "title": "以太坊價格預測：隨著Glamsterdam在Hoodi測試網上啟動，ETH維持在1,400美元附近",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNY0dkMHNvMTczSTU1YWtReGpNRlhMMGxHUWxzdHQ5eHhzMnB1b0ZTZVRRZUNFekFUODI3SVBSSzBweElRS3Z4UmFuemRxMVBOOXZBdUx4eks4MUhMbnJTVTlaby05dWJ4dG1KeV8zVDg4OU1QWXJyN3gzbWk5VFhZU3hvX3pjQ3JvNXA2UWEwVmZxa3NoSU53SmhVdE1GOGZjRXplQ3lyMHAyRzBiUGtpbXJjT3NrU1dTQWZ1WC12aURwcHhmVGtaRlZZQkdldmR5bmtfMEptYUpUUngtUUM2M1ZCNElyRGprbUJxeVZvNTk2UkxqVUpzRkdjUlY0bkE?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/16 10:32",
+        "title": "Hyperliquid 11月營收近以太坊加Solana兩倍 HYPE幣逆勢漲逾4%",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41V2NNRXNJRVEwMEZsa2tkaDZ6Rk94Y3FtYkxaSWlPY2FXSGR5c0d2Zm9pOVd4SmlOeTFNSE1yS1d2dDZpeHZJOUttaHlCZHM?oc=5",
+        "source": "品傳媒",
+        "published_hkt": "12/16 11:50",
         "related": [
           "ETH"
         ]
       },
       {
-        "title": "比特幣跌穿44172、以太坊回歸1370鎂，恐懼指數回升「6」續走低| 動區動趨-最具影響力的區塊鏈新聞媒體",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRUpLdzBrR0I3d051QWhmc0xNY3NVdnYwXzhrQ2RqcDNJeXZCYk1pMk9oSDdSOXJtOXYtaEJweFBVYTVQWDNOVlN2N0hIZFZYMWpRZXdycGctTklfVEh0T2ZaQklkSmRTYmFJY21paGlpS1pLOXhSTWszWHJFMTg5Ty1mZzNuTV92UTln?oc=5",
-        "source": "動區動趨",
-        "published_hkt": "12/16 09:15",
+        "title": "美國交易所Gemini股價跌破1美元 揭露恐賣比特幣償付收益票據投資人",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sTjNIbC05dEZmNktNQnVKSWpocFQ2b1VhWDhQTFlfUmNWT3BGTmh4aUhISEZvS1BEeFlpT0d1b0ZFRG9ZeFhOeUgxRTdKa0U?oc=5",
+        "source": "品傳媒",
+        "published_hkt": "12/16 11:50",
         "related": [
-          "BTC",
-          "ETH"
+          "BTC"
         ]
       }
     ]

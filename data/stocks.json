@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-12-16 23:49 HKT",
+  "updated_at": "2026-12-17 03:14 HKT",
   "us": {
     "stocks": [
       {
         "symbol": "MU",
-        "price": "$787.9",
-        "pct": "+6.01%",
+        "price": "$802.3",
+        "pct": "+7.95%",
         "dir": "up"
       },
       {
         "symbol": "NVDA",
-        "price": "$119.9",
-        "pct": "+0.60%",
+        "price": "$122.2",
+        "pct": "+2.46%",
         "dir": "up"
       },
       {
         "symbol": "AAPL",
-        "price": "$324.5",
-        "pct": "-0.97%",
+        "price": "$327.1",
+        "pct": "-0.19%",
         "dir": "dn"
       },
       {
         "symbol": "TSLA",
-        "price": "$363.2",
-        "pct": "-0.82%",
-        "dir": "dn"
+        "price": "$368.7",
+        "pct": "+0.69%",
+        "dir": "up"
       },
       {
         "symbol": "SPY",
-        "price": "$690.0",
-        "pct": "+0.20%",
+        "price": "$697.5",
+        "pct": "+1.29%",
         "dir": "up"
       }
     ]
@@ -38,33 +38,33 @@
     "stocks": [
       {
         "symbol": "0700.HK",
-        "price": "HK$342.4",
-        "pct": "-0.87%",
-        "dir": "dn"
+        "price": "HK$345.4",
+        "pct": "+0.00%",
+        "dir": "flat"
       },
       {
         "symbol": "1024.HK",
-        "price": "HK$21.20",
-        "pct": "-1.21%",
-        "dir": "dn"
+        "price": "HK$21.46",
+        "pct": "+0.00%",
+        "dir": "flat"
       },
       {
         "symbol": "9988.HK",
-        "price": "HK$82.10",
-        "pct": "-1.97%",
-        "dir": "dn"
+        "price": "HK$83.75",
+        "pct": "+0.00%",
+        "dir": "flat"
       },
       {
         "symbol": "3690.HK",
-        "price": "HK$68.95",
-        "pct": "-2.13%",
-        "dir": "dn"
+        "price": "HK$70.45",
+        "pct": "+0.00%",
+        "dir": "flat"
       },
       {
         "symbol": "1299.HK",
-        "price": "HK$68.75",
-        "pct": "-1.72%",
-        "dir": "dn"
+        "price": "HK$69.95",
+        "pct": "+0.00%",
+        "dir": "flat"
       }
     ]
   },
@@ -72,33 +72,33 @@
     "stocks": [
       {
         "symbol": "2330.TW",
-        "price": "NT$2,020.0",
-        "pct": "+1.00%",
-        "dir": "up"
+        "price": "NT$2,000.0",
+        "pct": "+0.00%",
+        "dir": "flat"
       },
       {
         "symbol": "2317.TW",
-        "price": "NT$212.0",
-        "pct": "+2.91%",
-        "dir": "up"
+        "price": "NT$206.0",
+        "pct": "+0.00%",
+        "dir": "flat"
       },
       {
         "symbol": "2454.TW",
-        "price": "NT$3,510.0",
-        "pct": "+4.62%",
-        "dir": "up"
+        "price": "NT$3,355.0",
+        "pct": "+0.00%",
+        "dir": "flat"
       },
       {
         "symbol": "2382.TW",
-        "price": "NT$264.0",
-        "pct": "+2.13%",
-        "dir": "up"
+        "price": "NT$258.5",
+        "pct": "+0.00%",
+        "dir": "flat"
       },
       {
         "symbol": "2308.TW",
-        "price": "NT$971.0",
-        "pct": "+5.66%",
-        "dir": "up"
+        "price": "NT$919.0",
+        "pct": "+0.00%",
+        "dir": "flat"
       }
     ]
   },
@@ -140,32 +140,32 @@
     "stocks": [
       {
         "symbol": "BTC",
-        "price": "$42,840",
-        "pct": "-4.91%",
+        "price": "$43,509",
+        "pct": "-4.31%",
         "dir": "dn"
       },
       {
         "symbol": "ETH",
-        "price": "$1,318.8",
-        "pct": "-4.78%",
+        "price": "$1,344.4",
+        "pct": "-4.44%",
         "dir": "dn"
       },
       {
         "symbol": "BNB",
-        "price": "$418.9",
-        "pct": "-2.91%",
+        "price": "$424.5",
+        "pct": "-2.78%",
         "dir": "dn"
       },
       {
         "symbol": "SOL",
-        "price": "$53.80",
-        "pct": "-2.94%",
+        "price": "$53.95",
+        "pct": "-3.53%",
         "dir": "dn"
       },
       {
         "symbol": "XRP",
-        "price": "$0.7235",
-        "pct": "-2.90%",
+        "price": "$0.7302",
+        "pct": "-2.95%",
         "dir": "dn"
       }
     ]

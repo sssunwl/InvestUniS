@@ -32,8 +32,15 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-16 10:41 HKT",
+      "updated_at": "2026-12-16 11:49 HKT",
       "news": [
+        {
+          "title": "【即時新聞】Robinhood(HOOD)股價回檔浮現佈局良機！這3檔美股獲華爾街點名看好",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0xaTWFwcXNyUTlUUzBfam5vcU1LM0pIZGVlR3ZkanpoQWE1Yllpbm1TUDN6TkExR0ZCUTNzVFRhN0FMelpkSldPR3FPb3NDdGFOWGpRSVJKcW9TZGlsd3dHbW1NTEN1aDlxc1NTcVFjVWg2S09OY2dNV19GSS03ZURVTUZKUHVwUGZsZHpua3c?oc=5",
+          "source": "CMoney投資網誌",
+          "published_hkt": "12/16 10:57",
+          "related": []
+        },
         {
           "title": "Fed升息與信用市場擔憂，壓抑美股多數板塊回落",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16b3FwMlZNdU9Bd3QzSWI2aEt3THpKMUo3ZzNBbS1nS3pSQ2I4LW9ya0lBdkNTamZnLTA5VGo1SHYwTXVHLS1aS1ZVM2YzTlRjRVE5bkJuaEhDVXd5YUNpRFBGVk04b25KcUtMOXhSelVNaEIxQTdWQy1nRQ?oc=5",
@@ -42,18 +49,13 @@
           "related": []
         },
         {
-          "title": "美股年底行情恐落空！賣壓逼近關鍵轉折點、分析師：看不到短期反彈跡象",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91akYwVDJaNlBLVFFqV1JBZ1JzM2hWUl95ZV81bkw5ZWluT0FUbDBYbXBSMWY3S1llOWZhMm5tSlIta2FlbGJKOS1wTVVIb1E?oc=5",
-          "source": "鉅亨網",
-          "published_hkt": "12/16 08:10",
-          "related": []
-        },
-        {
-          "title": "美股週二早盤反彈 甲骨文飆漲近9%領軍科技股",
-          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNWFVKVnFQa0lTVUNHVTNZNTZ1d1c1TzJIejBfdFExclhRWWNsekJFRWVTdzNyX0MtMWI1bGxhWlh4UEFZYUxPOFNSejdQS01tZmxWZmNSbHhZejdjTHEyY04xWVJQdlBWQmRmcjQ5N3RsOGN4ZTd6NlpVb3dBV3Z0bnVCUjlYczdHbE9lMFJSc3ZCUkVtQmdiYk1zNk1Hbmo1bHpfdmROQXpLRkVjREplN2dkOE1pRnpINGI0OElHRHk5VHpvY1Z5QVgyQ2s2aE5KMWxpXzQ5eDNZOW1uSlhRWDl3c1lTZXc5cTlKeUNhNEphUTE1S2pCdHhUVElTRmE0NDlyRHN4SVFoamZRZi1UUTRSd0RFdlRQUWF5YllhZEZyXzJDZUJYNFlwV3QtNldvMURkZElpd09CSGVTclhMcE9CRQ?oc=5",
-          "source": "Yahoo股市",
-          "published_hkt": "12/16 07:14",
-          "related": []
+          "title": "《美股》輝達破底+升息疑慮 道瓊/那指今年翻黑",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcEJrTUJ5X19rMnhBdHNmb0VzcFpFS3RJQV9tQXBod2NjblZnNC1rV3NDaG1WLVRQc3VWTnBScVVnQmhuTUtpcEZ0TExqZTNOcVZQUnhCRGJfNUJDSzlNNjBPRHRBVjNJR09SOVFyWVRpc25MSWg1Z0NhSUdJS213S2dBNE1adTVHR0FlYnRWWjg?oc=5",
+          "source": "MoneyDJ",
+          "published_hkt": "12/16 07:20",
+          "related": [
+            "NVDA"
+          ]
         }
       ]
     }
@@ -243,10 +245,28 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-16 10:41 HKT",
+    "updated_at": "2026-12-16 11:49 HKT",
     "news": [
       {
-        "title": "比特幣跌穿44172、以太坊回歸1370鎂，恐懼指數回升「6」續走低",
+        "title": "剛剛，直線跳水！13.89萬人爆倉，資金大出逃！比特幣怎麽了？",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FV281RjNkbzdSdTJ1MEd4elA0QnVzaWM0YVRZcVdRYXI5OEFoR2hRNUVOcUI0dEFhdGpMMlBucHd6RmVIRUpVbHJOaVhGbENPQS05cXcxVFJqWUFJenZxSHhmUmttd1NKM3NiRzlZZ0t2bENm?oc=5",
+        "source": "風火輪傳媒有限公司",
+        "published_hkt": "12/16 11:05",
+        "related": [
+          "BTC"
+        ]
+      },
+      {
+        "title": "以太坊價格預測：隨著Glamsterdam在Hoodi測試網上啟動，ETH維持在1,400美元附近",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNY0dkMHNvMTczSTU1YWtReGpNRlhMMGxHUWxzdHQ5eHhzMnB1b0ZTZVRRZUNFekFUODI3SVBSSzBweElRS3Z4UmFuemRxMVBOOXZBdUx4eks4MUhMbnJTVTlaby05dWJ4dG1KeV8zVDg4OU1QWXJyN3gzbWk5VFhZU3hvX3pjQ3JvNXA2UWEwVmZxa3NoSU53SmhVdE1GOGZjRXplQ3lyMHAyRzBiUGtpbXJjT3NrU1dTQWZ1WC12aURwcHhmVGtaRlZZQkdldmR5bmtfMEptYUpUUngtUUM2M1ZCNElyRGprbUJxeVZvNTk2UkxqVUpzRkdjUlY0bkE?oc=5",
+        "source": "FXStreet",
+        "published_hkt": "12/16 10:32",
+        "related": [
+          "ETH"
+        ]
+      },
+      {
+        "title": "比特幣跌穿44172、以太坊回歸1370鎂，恐懼指數回升「6」續走低| 動區動趨-最具影響力的區塊鏈新聞媒體",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRUpLdzBrR0I3d051QWhmc0xNY3NVdnYwXzhrQ2RqcDNJeXZCYk1pMk9oSDdSOXJtOXYtaEJweFBVYTVQWDNOVlN2N0hIZFZYMWpRZXdycGctTklfVEh0T2ZaQklkSmRTYmFJY21paGlpS1pLOXhSTWszWHJFMTg5Ty1mZzNuTV92UTln?oc=5",
         "source": "動區動趨",
         "published_hkt": "12/16 09:15",
@@ -254,20 +274,6 @@
           "BTC",
           "ETH"
         ]
-      },
-      {
-        "title": "量子電腦對虛擬貨幣市場的影響",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBwSTRkMDhVdGktZFgyM3NQdUFUTXdtNkxhVTlaY3ZmZXZLYlJwSUQ3ZS1IQ29XMXEwcnl6S1FBdmxwSFI0?oc=5",
-        "source": "CIO Taiwan",
-        "published_hkt": "12/16 09:02",
-        "related": []
-      },
-      {
-        "title": "以太幣Glamsterdam升級登最後測試網Hoodi 主網暫定2027年1月26日",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yTGFBSkU3LWtYVHFNeVdvZEdpejBVRzBCTndBWWVNT0tfU0FFNlZnTkUwR0JBRDA5VEZwTV9NdUt2aTJDUUxKaEtSX0VEc0U?oc=5",
-        "source": "品傳媒",
-        "published_hkt": "12/16 08:52",
-        "related": []
       }
     ]
   }

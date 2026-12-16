@@ -248,32 +248,30 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-16 20:01 HKT",
+    "updated_at": "2026-12-17 00:55 HKT",
     "news": [
       {
-        "title": "比特幣反彈乏力、 ETF 連 4 日失血近 7.8 億美元！以太幣 ETF 逆勢吸金",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQjVpY1BneWJYNEQ0M1RHZlQwdVV1MnVGaGQtX0JfNkRiUXdCYVRDbDRjZllpT0pEOEJTVE1na1JXWWZ4RFM1UnR3ZUZfWlgzMU9OU3NzN2hZbnMyRHRiakU4TTg4RjBoN0FKb3hjOHVKanpIa252bE83cFlHMGpRN21oNUxnX3RuQjlKNFdRVQ?oc=5",
-        "source": "區塊客",
-        "published_hkt": "12/16 17:10",
-        "related": [
-          "BTC"
-        ]
-      },
-      {
-        "title": "Matt Hougan & Ryan Rasmussen：數位資產將贏得下一個貨幣時代（資產配置浪潮）｜The Rollup",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00TndYYzBGZDNmLUdCUmRfSHdxMUFLN29DbHY1bm5HMlRBZlFMa24yMWQ2U1RRNUhDQS16Skxhd0VhRXFvbmZ1ZWpOc1Q4ZGEwdFlLbEUyVHdSZHlqYXlkQXA0aw?oc=5",
-        "source": "BigGo 財經",
-        "published_hkt": "12/16 16:51",
+        "title": "加密財庫概念美股下跌",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16VUowVTctVkRJd0tBQmlYaUlTdDYxQVNMMDZiM0pDb3Y0ZjFhWndBb2l5cHFHTmdqVG9uWmc0RU9KN1NxUG1wOEotUTNCX3M?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/17 00:30",
         "related": []
       },
       {
-        "title": "比特幣價格預測：BTC能否找到暫時底部？",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNWxHd3g1OUYyVXFxUjhRRnJVVUhwNGQyZTRYNnpsTGRMNnZzbnRuX1REa0RRdWZfcmdiOWZLZE1oM2hxTEp6M0M4TDhPTklUVFFWQXRsWkNNMlVXUXlDWi1TMk9ZaXhMWXoyc3oyUFpDZWpUVU1UMmNoWU1lM3FaWm02U3k3YWxKWlBOX3Z5Qzg5QzVyTWRJbjdfcnRLenBRNzdWcnNWdkc4b2NreDEtNHZ1UjE0NUp5eW9IOEtHQkJkcnVDc3VHajVB?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/16 16:50",
+        "title": "超額儲備或抹去76%，標普維持USDT最低穩定性評分且風險資產敞口升至28%",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BY3ktcFhCaTNtbjY4ckNOc1lOZU5NWV9MdGlZNHpVSVdIb0t0c1NtVktSdzkzd01TdGdWN2xVU0ZwQThBQWJ4R0hid0hBcFk?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/17 00:29",
         "related": [
-          "BTC"
+          "SPY"
         ]
+      },
+      {
+        "title": "美國貨幣監理署署長Gould拒絕承諾獨立核實World Liberty信託銀行投資者被動性協議",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5na1dWQllKdkdjbm5zNWlfYUVNTkVSVGNIYnBDM0RlWWh3R1pvUmR5bmI5LWpqSkJ0RDV1U3BUWFNUNm1UdFJrQkRLcktZS0U?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/17 00:29",
+        "related": []
       }
     ]
   }

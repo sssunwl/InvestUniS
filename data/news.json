@@ -248,34 +248,30 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-17 03:01 HKT",
+    "updated_at": "2026-12-17 05:34 HKT",
     "news": [
       {
-        "title": "以太坊基金會首次抗量子會議透露了哪些關鍵資訊？",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHJ2WDlvZ2wxZ0d1T0dUcVI4TDFuQWNrbzhhMEJ6V2FVTFVKWU45VEstbjJUZmZYa2VsWVF0VlNsX0xQdGRtYWVlNy1abjhKWnlXZVJPMTl5SkRta2lxQnFacVBBNHUzTWZ1SGIzaldaTll0V2NEdDBsTmhmdUNxU0tManNzdw?oc=5",
-        "source": "PANews",
-        "published_hkt": "12/17 02:51",
-        "related": [
-          "ETH"
-        ]
+        "title": "以太幣價格預測：驗證者退出佇列中的 ETH 數量突破 150 萬枚，ETH 逼近 1,300 美元",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ0EyLTNRLXN3YlBHZzY1eEg4LXFlUTRDbWZCOFBNMXY4YWlFclh1QkZxdVM4T0NwWDM5aGYwN3RpOW1sV29wUWw5N092NXZrWFo3ekp3NG5rc0FiSGhZT25TRms1NHp4dXUyaUNRUnZUX01YSGtkS3JISjVQVnI2QkdpQ1J0eHBrMWw2akdIWTU1aWVjdlhfenIwSzhIU0FpZzJyVk5uSWI1ak9kbjczSzVURzNLclNaaDZYaDBOcUdkYm82M0hSTmx3Y1hJVGhHeWxodThn?oc=5",
+        "source": "www.tmgm.com",
+        "published_hkt": "12/17 05:28",
+        "related": []
       },
       {
-        "title": "代幣成熟時間線：從 2024 比特幣 ETF 到 GENIUS 法案",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vUjktM09vVW82ajBqOEdxcHNhWi1YMzV0dHlGYmVZVGc4eDZxaGFUbWwwVzRGaWljeVhDbnBWdjF5Ri1ycEtYU0FIWWFPRnlFOFhLaG5jcEhveWo5c2VaUU9PUGRFMmtURllkTkFiTTNNNzA?oc=5",
-        "source": "FinanceFeeds",
-        "published_hkt": "12/17 02:50",
+        "title": "BTC 比特幣價格、走勢、市值和最新消息",
+        "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQSkQzZWNfMHViVHppb2E0NlZ4V1FleTBtTEwzVWVKeE9hS2JhMWxoaS1lTDZUNDFRT0hiZC16dHhPUXR5b3BxNU16Z2RnYXlYc0F4REtlTGhjdW9NMUMyZzFwLWZwOEVrVnpScVEwaF9kLVhIc0p0ZjF4R2pLRGN3dWczYjM5MFdQWWpwMFhpSU9XVl8xcmQ2S0ltUFZ2enZaN2EzTFp3Q1hleTBpS0lrTGVsQzg1S3NiUlVVNHRlb2VCdTV3WXlENUROZVF1V0NNQUEyclVYU3lfN3hnVUgyRURxS0xJTndTUERCdDVoeEVtVnV2R0lwSC1mT0p6bHg3QjM2a29sRXhsbDFDQVc3ZFlQcmNWWklPOGdldkh1Ynh5YmVNaHJZWlU0bmdVZXJLNEgxNGUtQmlrMUttdkNjQlQyXy01VS1wVTR3UkhzN21lN2M0WFdIbS12bkNTZmwyVXBhQ1E2SDJobWw5NmFMTTZVSUllaGVuZUE?oc=5",
+        "source": "Moomoo",
+        "published_hkt": "12/17 03:39",
         "related": [
           "BTC"
         ]
       },
       {
-        "title": "比特幣跌至 42,700 美元創 2024 年 2 月以來新低！現貨 ETF 四日淨流出 7.778 億美元",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOekZjZU00cVB5M1hjR2ljWDAwWEJZS2VVRi1MQTFZNXhTcWw3eGxjYjB5NDc5Z185MENhWHJLT3NPUnE4WDI2dGZGNW1VeEd0enVtalp5OWNWZnlZV0lXRm5SVHZpeFktV1p4OGFDYzI1NVdsMWNwWTFDMGZOOHh0Tm82RkJqVGVlbllYXw?oc=5",
-        "source": "動區動趨",
-        "published_hkt": "12/17 01:37",
-        "related": [
-          "BTC"
-        ]
+        "title": "Curve Finance將Chainlink接入Block Oracle，首項治理提案已上線",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrY21icDBaNW5UNFlMd1ZsQm1qdW9IdEV0UlllXzBPRXdkbzBwemh4Q29xQ2FkSTg5WEZRcU1fZE9oRVJnLXZvR2JmN0U4RGs?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/17 03:00",
+        "related": []
       }
     ]
   }

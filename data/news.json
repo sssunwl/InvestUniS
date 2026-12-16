@@ -90,31 +90,31 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-14 23:10 HKT",
+      "updated_at": "2026-12-16 18:13 HKT",
       "news": [
         {
-          "title": "【年尾港股】恒指暫繼續炒上落 後市要睇科技股",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CWTFsZjVzN21GcFptMGpGTUtvZlZsN1FSbzFOeW1EQ2R4ZWRMTFhKbkJULUtCQ3hTazQ2MGtvd1EzUjdMVFZNQ0o1M0w0cUdxRVNidWdKb29JZ0lxV1o1RUg2ak9UX2huZk1xdU1n?oc=5",
+          "title": "中港股收盤／中國光通訊股逆勢走高 恒指跌0.8%",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93a0JyUmN2cWNpZ0VuNWlMWTJYcU5Lako3bFl1azJ5NnZUbFlfU3FSTXYzWktqQ1lHRFJaelRnQVNhaWlWSGNJTzJMYTlqWDZfakpKeW93?oc=5",
+          "source": "優分析 UAnalyze",
+          "published_hkt": "12/16 17:02",
+          "related": [
+            "^HSI"
+          ]
+        },
+        {
+          "title": "滬深股市個別發展 恒指跌0.8%",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZm1mWG9udW94RERxbjRab2lnS2FuX1REX1pHT3FHYzc1N2tlQW9NbzZsU3hmQXJLM1NGOTVmVEtTQ0czNzFWZGFzZ20zSjNZbjU5V19JZ1ZBUXZLMGN4ZkNOZ0hBRzczWmpwaVJrYWpuamlIUlhVa25QVFYxOE5FWU84UThOazBuMFlZdnlCdHZJaHVlTS11Nmp5X2FSenhsLXRrUnJZOTZ1ME5pVk13bE8xTUF2UXBPNmctYzV4TlNONFJBV3g4czNlcFdVU1VySjA2V2swMkVscmxaZHlZTUtPMjFENUE?oc=5",
+          "source": "metrohk.com.hk",
+          "published_hkt": "12/16 17:00",
+          "related": [
+            "^HSI"
+          ]
+        },
+        {
+          "title": "【港股收市】恒指跌169點 22000關守唔住 大行「唱散」車股",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RNm9NTmxFdmFsanlaM3ZDQzhkOXJLczNtX1FlNi1hN3NfemtUN2xRXzRmbTFKUHRPZDdNdGdmOWJmU2xNNWtmWC14cHNwcXNIUUdWSzFkSXFfYTd2LWZwUF9EaXF4YjA?oc=5",
           "source": "Now 新聞",
-          "published_hkt": "12/14 19:21",
-          "related": [
-            "^HSI"
-          ]
-        },
-        {
-          "title": "港股縮量反彈，恒生科技指數漲2%；長城汽車獲41.74億人民幣補貼領漲車股",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12YWdnOVUtX3ZnNjBGUjFFd1NXaWZqVVA0RzJBandCN0hXSktzZXdFZ0ZrRVMtdTBrbVMxRXo0bTRnQ05qT3ZhdVppYThpWWZ6UHAxUDFqajV6dllUWmJ1ejZmZU04cFYwVENzd3lGWXZicE8xTjVkb1Z3?oc=5",
-          "source": "BigGo 財經",
-          "published_hkt": "12/14 18:35",
-          "related": [
-            "^HSI"
-          ]
-        },
-        {
-          "title": "恒生指數受制十天線！市場追高意願有限：短期恐維持在22000至22500區間震盪",
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPVmNHdkUtN1UteGJodTd0eXY1d1h2RTNRUUdmN1dWVXgyNDBULW5VWTBLcUdMU2IweE9pSjhoY25RZlhEM0tsRm9adFZtRUg3TWlaZXpvenBjNjFiQ0hYaTE1TjNzX3Bud0NhbWloWEl5V2Z4ZUszMWRoLXc3ZWdZdlR3elA2dXlza29ybloxVkdWSEpZQVQ3U1RBRHlGWm9scFhvZ0dieGQtU21OeTFnd3dHT0ZtT09GdFRTVnBMaWtFODhqWl9QSEZfbU55RTFtUXp2Xy1lbDZvTTYzWG9jSDJBb3lWR1A4NUxRWER3N3NfMENPSDZ5S3lMcWczLWI2N2hOS0tDVHNUaHpodGFmU3dmQ2N0T1k?oc=5",
-          "source": "香港財經時報HKBT",
-          "published_hkt": "12/14 17:59",
+          "published_hkt": "12/16 16:58",
           "related": [
             "^HSI"
           ]
@@ -156,29 +156,33 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-16 14:23 HKT",
+      "updated_at": "2026-12-16 18:13 HKT",
       "news": [
         {
-          "title": "台股收盤／台股狂震2100點！大逆轉收漲764點 ASIC、網通帶動攻勢",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPWHhtNUhxRExDSTQ3OGhpV29MU21jMXQ4bDN0OXpJOTM4bkdDNktsMDR4allqVUlhMlJkb0VkUmg3ak82QWV2LVMxQQ?oc=5",
-          "source": "三立新聞",
-          "published_hkt": "12/16 13:53",
-          "related": []
-        },
-        {
-          "title": "反指標女神發威！一早「賣1檔股」台股竟V轉翻紅　愣：要認錯買回",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yQ1NTVGwyaGE4a004clFrbTVaRzVvOU9lUmoyTlV5NWx0MThyU29kdFZmcTBwTFp3NldkUVJoN2d5aWNpWjNEc1gwcnJOZkdlOEHSAVBBVV95cUxNZUM2c1YxT2hRY2dnQ3VYRmZfdm95NEV0bHZIMkZHR1BaNl84eUxiLWF2MHNuRC1OR1Y1d2ZsNDlVSUlzZGgxTWpWa08wbUhiMQ?oc=5",
-          "source": "ETtoday財經雲",
-          "published_hkt": "12/16 13:49",
-          "related": []
-        },
-        {
-          "title": "TWA00 加權指數- 假獲利的三種長相：業外、應收帳款、存貨 - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9URmZ1Q1BjRVp2QUM0aHEyUG1QekgzdUZ6M2pYMGhtU0JfMVVkVXBNNE43Vlo2eXkzakVJbzItcDRnNGdhR0lnR1k5UmR1REpSd1JYX3NrMXE?oc=5",
+          "title": "TWA00 加權指數- 基本面是濾網，不是買進訊號- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBTS1qdVI2ZWJ2RnpMZ2c3Q1M4MlVObFJ2azRldi1fblFGV21JOVZscmdaNW4zcHFpMk8teEpJR2hXeGNWSmk3SVJIS3RManduZ3JvQ0RnMWg?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/16 13:17",
+          "published_hkt": "12/16 18:05",
           "related": [
             "^TWII"
+          ]
+        },
+        {
+          "title": "TWA00 加權指數- 台廠搶攻機器人商機：跨域整合視覺與液壓技術- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpMEV3cmZRZXhPV1dGdVBQU2VHNnF5clNkcXBmMllVQWxLRzBWcElNLUZLcEU2OFNJd2o5WFQxTjIyWkk2N1gxamo1bFFqemNGQ2RVQnp0OVc?oc=5",
+          "source": "CMoney",
+          "published_hkt": "12/16 17:32",
+          "related": [
+            "^TWII"
+          ]
+        },
+        {
+          "title": "買盤點火權值股台股16日逆漲764點作收 台積電終場收漲1%",
+          "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQWk1PZHZGcjNWcTY0dHgwSFU5Qk9lbTVYSUgyc2tKMURpRVZ5WlZPTEtmYURldTNrV0hIZHJuWTlpWUtIN3lNSE14V1h5YU1Gclo5S0lKd1hRakRmV3lRdGdxWTdnUV9QcEE4Tk1QNWpQUWxnOXlHWWIweUxuXzRmOTZTTWM5MmNhXzYwX0VfLXIwLWFBYUhULS1wYi1GWTNEdGxvQ0hQQ2tfdExkQTZqVkZFcmlvOENaZGplamxIeTVhTE9yNW9oV3htUHJvUi10TVU4MDRWZ3pCU1RwYXJabkJZempPVk5MTVc3LTVSeEtkN3VHT0dSUFNmeEtycWVucUU3ZzNVazItY3BkdTEtQnVoQ29GXzlPa1U0bWlscUcwc3pnUkt1dmE0LVFCemhpbXZsYkhmTnFFTERXSnE3VTVMUUJ6TnJWazlCZ2UxR3doWUNDM0FVOG9VZ2tFRy1ZbU9tdA?oc=5",
+          "source": "Yahoo新聞",
+          "published_hkt": "12/16 16:44",
+          "related": [
+            "TSM"
           ]
         }
       ]
@@ -212,60 +216,59 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-15 18:39 HKT",
+      "updated_at": "2026-12-16 18:13 HKT",
       "news": [
         {
-          "title": "《日股》AI/半導體族群承壓，日經收跌0.83%",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbjh1Rmt6MDBxN3BIemlvTV9YN0loSEV0UnpxN0dRQ2JpdnhWV2ozZVVOblJVN2VRb280cHR1RGg2TWZ4T3JvNkFZVDZzb3dsZ1JBcmo2WTVna29qbl9sV2sySHduNmNuUVZiOXVWOF9lSnVXREtTYzU1VkljdjRNR2NDcW5ySHNxMl9WY1lubm1LZw?oc=5",
-          "source": "台視全球資訊網",
-          "published_hkt": "12/15 18:22",
+          "title": "亞股收盤／台韓股市翻紅 日經、恒指仍收黑",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OYjFlWWsyN2MzblpleWdwczN1YzZlS3lOaWQtZ19VdWc2NXpJZ1pVVnBmU0o4MmhPSGVDY2RTU2pPSEhxRkhtR3VjT2o1bzIyWTFxalpB?oc=5",
+          "source": "優分析 UAnalyze",
+          "published_hkt": "12/16 17:14",
           "related": [
+            "^HSI",
             "^N225"
           ]
         },
         {
-          "title": "國泰證券12月投資觀點：巴菲特效應發酵 日股五大商社受矚目",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50TW1QaXY1UFFBcVBVaThtMTRsM05HNXFwQjhwZ3FwX0lQcXU3d2IzNkctc1VYWElzT3h3OHVWMlBtTTBqd2RzanlzRl9SYThJ0gFWQVVfeXFMTnpzdXZpR2lJQ294VDh0WjFaVTNoSWFBcEJkbGtXbkhBb2JVVmxKYndlUFRaYmpNUnVEM0dUNUQtU2JHMy1ZOU1NTjMyWDEzMmR1N1k2RHc?oc=5",
+          "title": "美科技股走弱、AI投資疑慮升高日股收低| 全球財經| 全球",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZTVdPUVVldm9nOGxhZjNpSkFuSm5FUTRQc1V0SzV6YUNETnNUVWtheTVYYmpqYm9HcGRMUUFZM003UWt2Sl83VjVNeUphdUNH?oc=5",
           "source": "UDN",
-          "published_hkt": "12/15 16:30",
+          "published_hkt": "12/16 15:25",
           "related": []
         },
         {
-          "title": "AI與半導體類股賣壓籠罩日韓股雙雙收低| 全球財經| 全球",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MdmNmV0hXczZyMi0tS0t1X3oxWGZxdGV3ZU4wQUduSy1DZTROWFlocmh0VUhieFRmUWZvZDVHekFTcXFGeWtIV1llSDRuTExv?oc=5",
+          "title": "美科技股走弱、AI投資疑慮升高日股收低| 全球財經| 全球",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NbUpVeDNJQTJHZnYyWE5rWnJURHZvNXlNRVVZTFR4WVJ5U0k4RVRDMnlteDMyWEp0UTVMMmJaTE8xeFJmcUQ3VC10SXhUX29CeGtrSURKVFlmR2RIbVBtcEZQZGNRMDhTNHNZdjF0dVhBUGtNeWVqWUVEbw?oc=5",
           "source": "UDN",
-          "published_hkt": "12/15 15:35",
+          "published_hkt": "12/16 15:25",
           "related": []
         }
       ]
     }
   },
   "crypto": {
-    "updated_at": "2026-12-16 14:23 HKT",
+    "updated_at": "2026-12-16 18:13 HKT",
     "news": [
       {
-        "title": "主要加密貨幣行情，比特幣跌0.67%",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNEoxU0RGWWZ4OGFjbXJBUVlnVk8xMFdfM1lfMlpIZE1vMElZU0t4QzBubGpXUVAwaGIwS3poN1JOR21PQWlKRzFYQXJDSExOLWJObzJqNUJZdDdIc0J6ZnkycnlnSjFWQWdJb3l3bHBVelJ5Z3RJNlFvZS1vOTdvTG9zb280R0stUktkMEJXZDQ3RHZLUGlLeXhCMml1WTVL?oc=5",
-        "source": "etnet 經濟通",
-        "published_hkt": "12/16 14:01",
+        "title": "比特幣反彈乏力、 ETF 連 4 日失血近 7.8 億美元！以太幣 ETF 逆勢吸金",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQjVpY1BneWJYNEQ0M1RHZlQwdVV1MnVGaGQtX0JfNkRiUXdCYVRDbDRjZllpT0pEOEJTVE1na1JXWWZ4RFM1UnR3ZUZfWlgzMU9OU3NzN2hZbnMyRHRiakU4TTg4RjBoN0FKb3hjOHVKanpIa252bE83cFlHMGpRN21oNUxnX3RuQjlKNFdRVQ?oc=5",
+        "source": "區塊客",
+        "published_hkt": "12/16 17:10",
         "related": [
           "BTC"
         ]
       },
       {
-        "title": "Hyperliquid 11月營收近以太坊加Solana兩倍 HYPE幣逆勢漲逾4%",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41V2NNRXNJRVEwMEZsa2tkaDZ6Rk94Y3FtYkxaSWlPY2FXSGR5c0d2Zm9pOVd4SmlOeTFNSE1yS1d2dDZpeHZJOUttaHlCZHM?oc=5",
-        "source": "品傳媒",
-        "published_hkt": "12/16 11:50",
-        "related": [
-          "ETH"
-        ]
+        "title": "Matt Hougan & Ryan Rasmussen：數位資產將贏得下一個貨幣時代（資產配置浪潮）｜The Rollup",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00TndYYzBGZDNmLUdCUmRfSHdxMUFLN29DbHY1bm5HMlRBZlFMa24yMWQ2U1RRNUhDQS16Skxhd0VhRXFvbmZ1ZWpOc1Q4ZGEwdFlLbEUyVHdSZHlqYXlkQXA0aw?oc=5",
+        "source": "BigGo 財經",
+        "published_hkt": "12/16 16:51",
+        "related": []
       },
       {
-        "title": "美國交易所Gemini股價跌破1美元 揭露恐賣比特幣償付收益票據投資人",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sTjNIbC05dEZmNktNQnVKSWpocFQ2b1VhWDhQTFlfUmNWT3BGTmh4aUhISEZvS1BEeFlpT0d1b0ZFRG9ZeFhOeUgxRTdKa0U?oc=5",
-        "source": "品傳媒",
-        "published_hkt": "12/16 11:50",
+        "title": "比特幣價格預測：BTC能否找到暫時底部？",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNWxHd3g1OUYyVXFxUjhRRnJVVUhwNGQyZTRYNnpsTGRMNnZzbnRuX1REa0RRdWZfcmdiOWZLZE1oM2hxTEp6M0M4TDhPTklUVFFWQXRsWkNNMlVXUXlDWi1TMk9ZaXhMWXoyc3oyUFpDZWpUVU1UMmNoWU1lM3FaWm02U3k3YWxKWlBOX3Z5Qzg5QzVyTWRJbjdfcnRLenBRNzdWcnNWdkc4b2NreDEtNHZ1UjE0NUp5eW9IOEtHQkJkcnVDc3VHajVB?oc=5",
+        "source": "FXStreet",
+        "published_hkt": "12/16 16:50",
         "related": [
           "BTC"
         ]

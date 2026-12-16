@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 14:53 HKT",
+  "updated_at": "2026-12-16 20:49 HKT",
   "us": {
     "stocks": [
       {
@@ -28,8 +28,8 @@
       },
       {
         "symbol": "SPY",
-        "price": "$697.4",
-        "pct": "+0.00%",
+        "price": "--",
+        "pct": "--",
         "dir": "flat"
       }
     ]
@@ -38,32 +38,32 @@
     "stocks": [
       {
         "symbol": "0700.HK",
-        "price": "HK$342.8",
-        "pct": "-0.75%",
+        "price": "HK$342.4",
+        "pct": "-0.87%",
         "dir": "dn"
       },
       {
         "symbol": "1024.HK",
-        "price": "HK$21.18",
-        "pct": "-1.30%",
+        "price": "HK$21.20",
+        "pct": "-1.21%",
         "dir": "dn"
       },
       {
         "symbol": "9988.HK",
-        "price": "HK$81.95",
-        "pct": "-2.15%",
+        "price": "HK$82.10",
+        "pct": "-1.97%",
         "dir": "dn"
       },
       {
         "symbol": "3690.HK",
-        "price": "HK$68.80",
-        "pct": "-2.34%",
+        "price": "HK$68.95",
+        "pct": "-2.13%",
         "dir": "dn"
       },
       {
         "symbol": "1299.HK",
-        "price": "HK$68.90",
-        "pct": "-1.50%",
+        "price": "HK$68.75",
+        "pct": "-1.72%",
         "dir": "dn"
       }
     ]
@@ -140,33 +140,33 @@
     "stocks": [
       {
         "symbol": "BTC",
-        "price": "$44,331",
-        "pct": "+1.42%",
-        "dir": "up"
+        "price": "$44,204",
+        "pct": "-3.53%",
+        "dir": "dn"
       },
       {
         "symbol": "ETH",
-        "price": "$1,390.2",
-        "pct": "+2.41%",
-        "dir": "up"
+        "price": "$1,375.4",
+        "pct": "-1.90%",
+        "dir": "dn"
       },
       {
         "symbol": "BNB",
-        "price": "$430.8",
-        "pct": "+2.61%",
-        "dir": "up"
+        "price": "$427.9",
+        "pct": "-1.47%",
+        "dir": "dn"
       },
       {
         "symbol": "SOL",
-        "price": "$55.30",
-        "pct": "+0.90%",
-        "dir": "up"
+        "price": "$55.34",
+        "pct": "-1.86%",
+        "dir": "dn"
       },
       {
         "symbol": "XRP",
-        "price": "$0.7377",
-        "pct": "+0.50%",
-        "dir": "up"
+        "price": "$0.7351",
+        "pct": "-2.97%",
+        "dir": "dn"
       }
     ]
   }

@@ -32,27 +32,27 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-15 10:56 HKT",
+      "updated_at": "2026-12-16 10:06 HKT",
       "news": [
         {
-          "title": "美股科技股重挫拖累韓股！KOSPI 失守 5,000 點，AI 投資疑慮推升美債避險需求",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRHJTTzF4MURIaTJ5YmVRLW1ISFR0YTh2Q0EzRERnalJCMUhUbW04OGRvaXYtVk9xQzB2QUxqRW80V3Q2el9uMHBuWDhyRU5VWUFvV2g2WV96Vll5SFdTSFZReFJUUXVqUlE4NzZFOEJXcDZDQ1NqMXZONWNzeXFkRV8xcGxNNDlqRjVrVDVkWUxtTFFNaWx1Um42VkZEV3RXdExqZGdmZE9JY2taM0E?oc=5",
-          "source": "桑幣區識 Zombit",
-          "published_hkt": "12/15 10:33",
+          "title": "Fed升息與信用市場擔憂，壓抑美股多數板塊回落",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16b3FwMlZNdU9Bd3QzSWI2aEt3THpKMUo3ZzNBbS1nS3pSQ2I4LW9ya0lBdkNTamZnLTA5VGo1SHYwTXVHLS1aS1ZVM2YzTlRjRVE5bkJuaEhDVXd5YUNpRFBGVk04b25KcUtMOXhSelVNaEIxQTdWQy1nRQ?oc=5",
+          "source": "玉山銀行",
+          "published_hkt": "12/16 09:25",
           "related": []
         },
         {
-          "title": "國泰證券拓展美股交易時段　台美股可同步操作",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Wd0pvdGxDa3RMUXI1M1FZY05mdTI5OG5zWFVzWk5nempxUE5nV2hqLTBwcF9Pa01ISGlQYmlpR3RPelBnMTh6bEVLSU9WX0dqNjVaa2Z1U0dmUdIBX0FVX3lxTE1aeHh6QUNMUVlCbWtlelhVWnNPR0F5WndWX3o5dWczb3hUeEVOOHlEc0VlNGE1ZWFpbE5ia1FRXzZBaGRnNU9Rcm5mMVFqWEFneFJsekxmZW9BdUNyVkxB?oc=5",
-          "source": "經濟日報",
-          "published_hkt": "12/15 10:21",
+          "title": "美股年底行情恐落空！賣壓逼近關鍵轉折點、分析師：看不到短期反彈跡象",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91akYwVDJaNlBLVFFqV1JBZ1JzM2hWUl95ZV81bkw5ZWluT0FUbDBYbXBSMWY3S1llOWZhMm5tSlIta2FlbGJKOS1wTVVIb1E?oc=5",
+          "source": "鉅亨網",
+          "published_hkt": "12/16 08:10",
           "related": []
         },
         {
-          "title": "美股還沒觸底？專家揭逆向投資人還在等一訊號| 全球財經| 全球",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wYllqNmVEc29zRmFIZW55MWlyZ0F4TlBXVTA5d0tJS3E2SjkwT0xXcmpsMGpBVmdxeDlkRjJrRGlldjFHM3JfZUIxSm5Bc29k?oc=5",
-          "source": "UDN",
-          "published_hkt": "12/15 10:15",
+          "title": "美股週二早盤反彈 甲骨文飆漲近9%領軍科技股",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNWFVKVnFQa0lTVUNHVTNZNTZ1d1c1TzJIejBfdFExclhRWWNsekJFRWVTdzNyX0MtMWI1bGxhWlh4UEFZYUxPOFNSejdQS01tZmxWZmNSbHhZejdjTHEyY04xWVJQdlBWQmRmcjQ5N3RsOGN4ZTd6NlpVb3dBV3Z0bnVCUjlYczdHbE9lMFJSc3ZCUkVtQmdiYk1zNk1Hbmo1bHpfdmROQXpLRkVjREplN2dkOE1pRnpINGI0OElHRHk5VHpvY1Z5QVgyQ2s2aE5KMWxpXzQ5eDNZOW1uSlhRWDl3c1lTZXc5cTlKeUNhNEphUTE1S2pCdHhUVElTRmE0NDlyRHN4SVFoamZRZi1UUTRSd0RFdlRQUWF5YllhZEZyXzJDZUJYNFlwV3QtNldvMURkZElpd09CSGVTclhMcE9CRQ?oc=5",
+          "source": "Yahoo股市",
+          "published_hkt": "12/16 07:14",
           "related": []
         }
       ]
@@ -243,29 +243,30 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-16 03:57 HKT",
+    "updated_at": "2026-12-16 10:06 HKT",
     "news": [
       {
-        "title": "中本聰110萬枚比特幣被點名！專家說單把金鑰要破數百年！",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IbjRlNlJlNEJtWWk2Y3VkZ1JzV29GdUNaN2NRQ2Zqc3l6clA5WGI0VmduaER4QUxidHlrV0lid2YtQnRPYVdlUV92dXc?oc=5",
-        "source": "JUKSY 街星",
-        "published_hkt": "12/16 03:30",
+        "title": "比特幣跌穿44172、以太坊回歸1370鎂，恐懼指數回升「6」續走低",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRUpLdzBrR0I3d051QWhmc0xNY3NVdnYwXzhrQ2RqcDNJeXZCYk1pMk9oSDdSOXJtOXYtaEJweFBVYTVQWDNOVlN2N0hIZFZYMWpRZXdycGctTklfVEh0T2ZaQklkSmRTYmFJY21paGlpS1pLOXhSTWszWHJFMTg5Ty1mZzNuTV92UTln?oc=5",
+        "source": "動區動趨",
+        "published_hkt": "12/16 09:15",
         "related": [
-          "BTC"
+          "BTC",
+          "ETH"
         ]
       },
       {
-        "title": "加密貨幣價格預測：Solana、XRP及加密貨幣——12月15日美盤綜述",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPME9xbXlxNDZ6QUFpMER0V0xTZkJDWkJab1B2QktoNXhWdEp3UktNel9WUnBhbHgzZWFkQk5hRkJFMU5QcE11VExfUkNjQ2Y4RWZUWEZTbzJuejloclFpakNsNkhJZ3JXYnJiRWhSMDkycFc1bzBKQ2w0ZUhYV1ZyeElWR3FJMmlWZkFkQmNQcy15V1U4dHNock5ZZDdJMTdZNlhMYlljZTdaOFVuMWNfTFJpVl9hT2xSZzhGUGlMRVhicGw5Vk1Xc2hNSDd6aHVERThjMUZoOHREb3ZD?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/16 01:20",
+        "title": "量子電腦對虛擬貨幣市場的影響",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBwSTRkMDhVdGktZFgyM3NQdUFUTXdtNkxhVTlaY3ZmZXZLYlJwSUQ3ZS1IQ29XMXEwcnl6S1FBdmxwSFI0?oc=5",
+        "source": "CIO Taiwan",
+        "published_hkt": "12/16 09:02",
         "related": []
       },
       {
-        "title": "Solana為何仍在下跌？",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWmo2WFpoMkxaYlJnU29LcFdWX0FVdFN4cjVmU3dWY3JvNnllSUNoMjlrTEdDNjBrSEJqajNKQkNwX2N6dFhXai1rTTZqWGNpcDVMVmFuT3FqYmViZjMtLWt3Vk5SZTVyR3BmcnZULTJUUWxfaFRVRW9lNzdpOGh3V0ZsVDFpbTctWjM0WUNsSGFadnhtMzlOTm1SZTNLelZWVEEyZll4YmZaQlhsQ3FXUzRUQXN1S2dJNUtldHItVVpVRmExRFZLeVE2M0hidDJZd1g1ZWhhWQ?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/16 01:14",
+        "title": "以太幣Glamsterdam升級登最後測試網Hoodi 主網暫定2027年1月26日",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yTGFBSkU3LWtYVHFNeVdvZEdpejBVRzBCTndBWWVNT0tfU0FFNlZnTkUwR0JBRDA5VEZwTV9NdUt2aTJDUUxKaEtSX0VEc0U?oc=5",
+        "source": "品傳媒",
+        "published_hkt": "12/16 08:52",
         "related": []
       }
     ]

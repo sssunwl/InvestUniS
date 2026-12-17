@@ -249,35 +249,34 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-17 21:52 HKT",
+    "updated_at": "2026-12-18 02:14 HKT",
     "news": [
       {
-        "title": "標普全球評級將以太坊區塊鏈風險評估為最低等級，12項指標均獲低風險評價",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aV0ozREdaZUZhSEF0dGk2T1FUUlRtT25jbzdDOFF2UnhzMno2aGJXbDg0X3JUdFhDUHd5aWVxMmtXcE4yaXZ6QlhQODZrYXM?oc=5",
+        "title": "以太坊突破1500美元，24小時漲超14%",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHSlRMSlNHRVJ5QmZaczF5S21Ed0lfU3pfV0htRzlOUVRMcDI1b2NNdkJfNVRYcjM1Yml5Qzh3OVVQZnk1c25TdkNqdWxKUjQ?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/17 21:00",
+        "published_hkt": "12/18 02:10",
         "related": [
-          "SPY",
           "ETH"
         ]
       },
       {
-        "title": "量子威脅下以太坊罕見跑贏比特幣，市場正為區塊鏈應對密碼學風險的能力定價",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnemQwUG1TcEoxdFpLWV9CbEt4alMxa3J2dTlVVFBKdjh5eEcyWklMZFRIR2hQbEh1NUR5MGo4VThiS1dPaDZoeE9GMVdnQUU?oc=5",
+        "title": "分析師：比特幣若突破5.1萬美元將確認日線雙底形態，或加速上漲至6萬美元上方",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TOWZueC1nbG9ZMXpQNjd5bmJGUy0zSndnOHAwYlpzTFdfVERKY3gxeU9YS25SUGFjOWMzU2psLUtRSkNXNHF1blhWNWlGcnM?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/17 20:05",
+        "published_hkt": "12/18 02:10",
+        "related": [
+          "BTC"
+        ]
+      },
+      {
+        "title": "以太坊基金會研究員揭露「破壞力大得多」的加密攻擊，比特幣與以太幣同受威脅",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCaWtleWFvMXYzMjQ1cWJWY1N6aF9NRnktYXpwVUF0XzFmQ2NHR2p1eWZNX2E5WHhGWmpUb19pSUFtQ2ozNmRzVjRyMWNyV2QzVFUwQnRWenlfcWV6Y05GbG5Ka3B1LS1tOHdQMzJlQ2Z6LW5xaU9uZkVR?oc=5",
+        "source": "BigGo 財經",
+        "published_hkt": "12/18 01:25",
         "related": [
           "BTC",
           "ETH"
-        ]
-      },
-      {
-        "title": "加密貨幣價格預測：比特幣、PI及加密貨幣——歐洲市場綜述 12月17日",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMFV2a0ZyZXlHZWN5NGpEOXZoYXFuazRyOEoxSUljYTFMUFBSSTI1cGg1UGU2Sk5MU0x4S3Z6ZFAxcFhuU3FRX1FxWk1GSmdkTGpRcXhoQlZHcEhwbHRVVnRxVUJQcWoxMEVBRjBJSDRvWmFMSUlXWmp0bzhXLTFFTTBxMWNHWWNPNTdJRHJpcHRvYkMzaFFYVGUtY2VzU0JxenpadVVKUm82R0ZqbnEwQldySkhGY2s2LV9HZ1hiMy1DZ09XMTE0d3ZJelJCeGswMmE2RGowM1hrcllJcUY2N2ppaUgwdw?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/17 19:33",
-        "related": [
-          "BTC"
         ]
       }
     ]

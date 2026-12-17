@@ -1,33 +1,30 @@
 {
   "us": {
     "pre_market": {
-      "updated_at": "2026-11-13 22:21 HKT",
+      "updated_at": "2026-12-17 21:52 HKT",
       "news": [
         {
-          "title": "【即時新聞】輝達(NVDA)高層風暴引發AI類股震盪！微軟當機與升息陰霾重擊美股市場",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObWNyMTJXVVZtWDdGNlI0bm1fVXF3Y2F3RGhBNjdjeW5NV3h6U3dUcWRxb2c1ZFo3YXZJb0N5dldNNVNpV3FxazZ4QVBkWGFyZk1NVGhScWR2c0Y5TlAweUVsem9vcTNSd2lGZTkxT2Z1T1Rlc2taeFFjMEVuY3l0LWJrMG5sdnh0Q0M0ZVRjcHk?oc=5",
-          "source": "CMoney投資網誌",
-          "published_hkt": "11/13 19:55",
-          "related": [
-            "NVDA",
-            "MSFT"
-          ]
+          "title": "美股回吐全年漲幅 濱特爾與亞培等三檔逆勢調升股息",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXQWs3OVpXaTdmSEZUeklOV3J2Q2pqaGhoSFVISDMzWGFzbTkzazgyNmdMU2pOZG1QTkdwQnRoZFRuWHU3V3A0aTY3N0w1NDNPWWc?oc=5",
+          "source": "蕃新聞",
+          "published_hkt": "12/17 20:33",
+          "related": []
         },
         {
-          "title": "【美股盤前1113】輝達重挫？靜待今晚PPI數據！｜豐雲學堂 2026 年 11 月",
-          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOcnFNZG1uTERyOFdHekt1SzNNejhTQXM3MzMwTGw0akYyWnFIWW9ZU19aWUc1cGpVV2psRDZQVktzbjRubnM5dWdUajNSY3RMUkhNZ0tVWU12SVBXUl9GVzBMYVpyTllmQmxkaE9CYWcxMU9lejhGNWd0aUtfa0pSOVNVSWo2SWlLdUZ6MW5XU081TV84T1B6Qk8wZl9FbG15cmxPQUNOT1JwcjJyMzh3M19HdnNCWFlJV1EtNDlSYmtpaUVpZjloMmk5Y1JmdnU3T0tjVUdhZ0pOQXVjTXpFYkF6RWhyZFJEU0FIejY5cjNhQkFGV3IzWUxTX1FIODdtRWo2Mi1ab0ZFUUlGSktQSDZTbzBDVGZrLWRCWWc0eFNuUUlYSTJiNVhHTWZMamhzWWVmNWY5anNOMWc?oc=5",
-          "source": "永豐金證券",
-          "published_hkt": "11/13 17:28",
+          "title": "美股跌過頭？小摩：市場憂經濟衰退機率逾四成比專家預測高一倍| 全球財經| 全球",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3cnhzLWthR2FHVEI2OFNrbXR0VXdVeWVNLWo0UV8yTGVyS1R4RW1fMFVYYXotUFNxUDhtMFdHTm9GMWJ1UUhrUmhoRExOWUw0?oc=5",
+          "source": "UDN",
+          "published_hkt": "12/17 20:08",
+          "related": []
+        },
+        {
+          "title": "【即時新聞】輝達(NVDA)從高點重挫50%本益比降至8倍，艾克曼直呼美股已觸底",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVVEzcVJVTnV1X3B5LXZtb0lkTHVDajBBc09raFlCcWhPeU5uZHhPZXhOQ1BOMmJ2d1lydW5aMHpYNW02czVlVE1LNHNrU0VmZllOXzdhRFJ4ZG1rN2dzTDdFMDc4TmVVa201SDN5ZzJacHMycTI5UHZVUExDeE92TlZzMmNNY0dTVXcxWW14cXU?oc=5",
+          "source": "CMoney投資網誌",
+          "published_hkt": "12/17 20:01",
           "related": [
             "NVDA"
           ]
-        },
-        {
-          "title": "黃仁勳風波衝擊市場亞股追隨美股跌勢多收黑| 全球財經| 全球",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qcmh4UEJfUmtxZnBjM2N2ajM5RF9xbHY4WTUzVVMyWm1CV29zcHhibGxORDNnWXdEOFIyUUR3OVpTUGRZSEF1VGlicU5xOFFZTllvNWhEbzFrUk9DVUZ0ZHRvQUMwSGh3UG9WMFpBamtIb3RUc0pRdkFfQ284Rmc?oc=5",
-          "source": "UDN",
-          "published_hkt": "11/13 17:07",
-          "related": []
         }
       ]
     },
@@ -94,7 +91,7 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-17 20:42 HKT",
+      "updated_at": "2026-12-17 21:52 HKT",
       "news": [
         {
           "title": "港股收評：恒指跌0.38% 科指跌0.08% 科網股普跌 智譜漲超7%",
@@ -106,10 +103,10 @@
           ]
         },
         {
-          "title": "恒指跌84點 滙豐跌逾1% AI雙雄做好",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHNseHFNQWtIQVlYMVhhQ1lQWFFVd1BvT2VYSG55TkVDSjVnSWRwSFplc05JWk1fTHZHM3lyU3hFVUFqQ2JqSFFDeGpKOXkySFRwSXpIYU5wY2YxVlhVOG1ZZExzVjlIT3pVaUV0UFU0RE5VRGRBMjVETDdnd3JhdGNlX3hCWC1GQTRPdzcycw?oc=5",
-          "source": "on.cc東網",
-          "published_hkt": "12/17 19:48",
+          "title": "北水操作｜HSI持續下跌 北水僅流入22億|香港經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMmxoLUN3Zm5oaWprajFHTU55eW1GbkhhWXh0T3NEVlBOZUZfajdYYzV3YkVWOThoejhpbUlNdFJqTnR3SlF1MGtjbGFlS2VxNU43STQyNkRqMzRqTU14UGN1ZTUySjdrV1BkWXhMbUR3aGFnWjVtU2RmdzBNWkIxb3N2TkVlQXdhdFFzdUVGbU5zSmJ0S25rOUtyd1hwb1phQU9OTUxORndfT216UjR4NHFLcjdEdmtaZkdCcnB2WS1RVElYRzZSREdtQm01NWFySXhqTEdPXzl1WFNkUmN2a3VnNno1ZjBHN3lxMmVkZE9CS3dGcFJoZWt5bkk2Ulc5ZjR2U3JQb1pocW5YcXNQUzdxZ3Y0ZGdG?oc=5",
+          "source": "香港經濟日報HKET",
+          "published_hkt": "12/17 17:15",
           "related": [
             "^HSI"
           ]
@@ -160,34 +157,32 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-17 20:42 HKT",
+      "updated_at": "2026-12-17 21:52 HKT",
       "news": [
         {
-          "title": "TWA00 加權指數- 鴻佰驚傳輝達晶片竊案，鴻海零容忍全解僱- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HYmlTOXJOVEpiNWpyc2lMdlhWODY3bWR1ekpIbjd4UF9PRi1zeHNtQUg0Z1J0N2kwXzNVbEtGczNBNG9IXzhLNHhPV2VwUkVqbmRBM3Btay0?oc=5",
+          "title": "TWA00 加權指數- 六角營收估增逾兩成，明年門市調薪最高18% - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xRFpEWnJZQU1MSWgxcVRvVHllN0w5RTkwTVpWNThYd21WMzJkdU9lYXJyeElOcDlyZ2lEYUowOThsVXN4OHRpQjlDNGVPQWM3c3k2VUFhNTg?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/17 20:04",
-          "related": [
-            "NVDA",
-            "^TWII"
-          ]
-        },
-        {
-          "title": "TWA00 加權指數- 【錢線快報】結束連10凍! 央行升息半碼！ 楊金龍：防範通膨- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kQkpUNm5NNkxaM08wTXRLbnlBNDNRVFNtUVEtWFkzR1JadXIwRHJjWkt5dmlGZnRYRHNSUkhvUlVVNGNkRW9CY2ZiTmJ4dmVlY1dib05VWVk?oc=5",
-          "source": "CMoney",
-          "published_hkt": "12/17 19:55",
+          "published_hkt": "12/17 21:33",
           "related": [
             "^TWII"
           ]
         },
         {
-          "title": "TWA00 加權指數 - 輝達盤前已經漲到5趴了 - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55TUZtX2xoR18tRzI2TEY0RWs4NGxndHpQbXUyR0hLWlFCWG5rVzBhT09CMFhfamVOc1ZMWVh3WF9HbUY5eVpobEtLVjJkSjEycDEtelJ1a2o?oc=5",
+          "title": "TWA00 加權指數- 這籌碼，彈個2天，還是要再殺，融資除不盡，焚風吹又生😅😅 - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOaTRSN0N3LUdoaWViV2RFRGM3MkwxX1pJY09Pb256M0tqYWFGay1xM2dlejdvMmZUU1FXdXpQVmhZWUdkNG1hbFRudnl0WHpaR1hvb1dsWG4?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/17 19:50",
+          "published_hkt": "12/17 21:10",
           "related": [
-            "NVDA",
+            "^TWII"
+          ]
+        },
+        {
+          "title": "TWA00 加權指數- 晚間市場消息- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MZDQwVnNKbWctZnRWaDNkbUtSTjM1TExzeGRLOHkwSHgtbENfcm85eWJPRlNZQjRyLTlHNFNUbHFrZGtkdXVVWHJHR010X29qc1FKZ0pkOEw?oc=5",
+          "source": "CMoney",
+          "published_hkt": "12/17 20:58",
+          "related": [
             "^TWII"
           ]
         }
@@ -222,13 +217,13 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-17 20:42 HKT",
+      "updated_at": "2026-12-17 21:52 HKT",
       "news": [
         {
           "title": "《日股》AI/半導體領漲收高，日經強漲2.99%",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMFNlQXYtbjl0ajVmMjJ3Rm5kc2cwSmRGVExDYVhsNjBBZ0lwNVdvMVhYbzZENE1JNFByMlJxeXdnZ2VoamZ2NzZfSXNsNUV4VTYtVDh5elpIMUI4ejVpdzBhODlYX1JoTUp3b2FXNzQ3alBnci15TTZYUE5aY0dJcHFkVGRGVnRKaEtNdWZGWFU2djQyZWNURHVIWlc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeDdCVkwyc2tOdFhyLVc1eXVXTHliNXdSMXZVNGxacHp6aEFyUWxZZC0wTThNQzJ5MGpzWWtrUXJ2akx3QTdsS0djQ1R0TmpFclZEX0d6QnNlNGI4WW9TTFl1eEV3dHVjZmF3OWNVRWRWWnN6ZEQ3TVJYQ1JCaFI4V1U0WHpFNWE3SkRSbHlicURUZw?oc=5",
           "source": "台視全球資訊網",
-          "published_hkt": "12/17 18:21",
+          "published_hkt": "12/17 18:25",
           "related": [
             "^N225"
           ]
@@ -254,8 +249,18 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-17 20:42 HKT",
+    "updated_at": "2026-12-17 21:52 HKT",
     "news": [
+      {
+        "title": "標普全球評級將以太坊區塊鏈風險評估為最低等級，12項指標均獲低風險評價",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aV0ozREdaZUZhSEF0dGk2T1FUUlRtT25jbzdDOFF2UnhzMno2aGJXbDg0X3JUdFhDUHd5aWVxMmtXcE4yaXZ6QlhQODZrYXM?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/17 21:00",
+        "related": [
+          "SPY",
+          "ETH"
+        ]
+      },
       {
         "title": "量子威脅下以太坊罕見跑贏比特幣，市場正為區塊鏈應對密碼學風險的能力定價",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnemQwUG1TcEoxdFpLWV9CbEt4alMxa3J2dTlVVFBKdjh5eEcyWklMZFRIR2hQbEh1NUR5MGo4VThiS1dPaDZoeE9GMVdnQUU?oc=5",
@@ -274,13 +279,6 @@
         "related": [
           "BTC"
         ]
-      },
-      {
-        "title": "是什麼推動了加密貨幣復甦？",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNjdJbHl6VjdRdXdjOU5aa2pXZTlkQ2ZMcTRvQ0RiMDhQSzNpZUo4X2REU042Q05laHQwX1kzWXF2NkRLdURsSUxWdjZzZGxMWklXTERnd2hvZDJJRnZZZ0RjRVpDaGVNTUpTQ09MRHUyMmZzaWdna2xvQ2lHSlJtYnZrZi0wbTJ3cDZjLTZHOHNTYW5IRU9DemkxSWhGOU9uZ1dBZ25MNS1UNUFaLTlBYXd5bG96czNXYmNtdmJXV3Y4Nms2NlJkck41dTZ0T29RNF9DQw?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/17 18:24",
-        "related": []
       }
     ]
   }

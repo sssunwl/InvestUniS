@@ -160,31 +160,31 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-16 19:53 HKT",
+      "updated_at": "2026-12-17 14:25 HKT",
       "news": [
         {
-          "title": "TWA00 加權指數- 中信金傳320億併購安泰銀今晚重訊說明- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43cm1KcktzUlcta0R4Zm1hMHlzS3BCcVVEVEx0ZDhKUDBhQWd1ejd1N2ZadXJRRkEwekd3ZlExM3hmOWJrZ0ZTU3VfNk9wQ25kakRwUElZd3M?oc=5",
+          "title": "TWA00 加權指數- 美光與蘋果簽85億美元合約開發5G記憶體- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvcnh6cUZTb1BvaFlPZEZyZmJLUTljYkJEdEtNalk2VU9fTTU1ZzE3VWtOX1hkcDdtdnVhU2Vyajc3UGx4dHhSdmNjNm9JOWF5NVJKeG9zRHU?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/16 19:03",
+          "published_hkt": "12/17 14:03",
           "related": [
+            "AAPL",
+            "MU",
             "^TWII"
           ]
         },
         {
-          "title": "TWA00 加權指數- 大家別老別生病你小孩穩死的- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TOTFrYV9HNGtxU1N1dFhwbnZwS0UxcTdXQk5hSXpTUS1TTjFVWl9NZWwwYWEtc2VPNUItcG05b1lzTjZiRnNFNktZSV9PcHFEeWcta01SQ3M?oc=5",
-          "source": "CMoney",
-          "published_hkt": "12/16 18:59",
-          "related": [
-            "^TWII"
-          ]
+          "title": "台股強勢反彈站回38K！終場暴漲1400點",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWW9uMU1aQU1pVTl1ZW1YSG9ZNXNMUkdzS3VWV0xTZUxucjltcG1kYmxiaHU4d01FNklCNEc2VzVzQURyWjhxbUJwUFFfZ0dXZC1TVHpKZDdtcmJURG55QzNRN2YwRWMxZmJKVEo4ZlZNVjFyejlJbExRcTRwNmV6TVFqRTViUVpiS2I0?oc=5",
+          "source": "PChome Online 新聞",
+          "published_hkt": "12/17 13:39",
+          "related": []
         },
         {
-          "title": "TWA00 加權指數- 電子股洗兩千點它最穩！資安股這波不是避險，而是剛性換機潮- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53bUhTQi1GNmJSMW1YcXlzTldYX3lpa29yRHQ3SGdRTFcyaFZyenhaTzEtOGM3NEV2SmpMUkN6bU1odlFtZVg2SURHZkhQc2FseWZ4WU1xQ2U?oc=5",
+          "title": "TWA00 加權指數- 機器人概念股亮燈齊漲，台廠展現軟硬整合實力- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMNml2clRLcUJBUXNvX1ZHWTdIdFlENF9EU1VoV0ZoVkJhSDBfSjlMYzk0SVAxLXNqczE3SkRmLThxTjlnZ2tBUFR6bHZKSmZ2Ymp0S2hWeTQ?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/16 18:45",
+          "published_hkt": "12/17 13:33",
           "related": [
             "^TWII"
           ]
@@ -252,30 +252,32 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-17 05:34 HKT",
+    "updated_at": "2026-12-17 14:25 HKT",
     "news": [
       {
-        "title": "以太幣價格預測：驗證者退出佇列中的 ETH 數量突破 150 萬枚，ETH 逼近 1,300 美元",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ0EyLTNRLXN3YlBHZzY1eEg4LXFlUTRDbWZCOFBNMXY4YWlFclh1QkZxdVM4T0NwWDM5aGYwN3RpOW1sV29wUWw5N092NXZrWFo3ekp3NG5rc0FiSGhZT25TRms1NHp4dXUyaUNRUnZUX01YSGtkS3JISjVQVnI2QkdpQ1J0eHBrMWw2akdIWTU1aWVjdlhfenIwSzhIU0FpZzJyVk5uSWI1ak9kbjczSzVURzNLclNaaDZYaDBOcUdkYm82M0hSTmx3Y1hJVGhHeWxodThn?oc=5",
-        "source": "www.tmgm.com",
-        "published_hkt": "12/17 05:28",
+        "title": "回撤65% 測試 4.5 萬美元關口後的籌碼重構：現貨 ETF 時代的熊市調整，與 2022 年有何本質不同？",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWEV5cS1PeU51bXlJam9KTWlmWVhJNGRzN2t5ZnVTZk1udlNqeXFWd3dsdnFuVXI5R0FkQV9QQWs5NDBEMm1Mb1NuZTFrcUZzekJtZEc4OGdDaS1KWlVYZDAwSmNrbXVmRXk4VmlsSk5RM2RIS2lGNTVoeVRlMzIwdWtZX01RY3lydUxqVFBPU2tNdFJOb0dz?oc=5",
+        "source": "區塊客",
+        "published_hkt": "12/17 14:20",
         "related": []
       },
       {
-        "title": "BTC 比特幣價格、走勢、市值和最新消息",
-        "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQSkQzZWNfMHViVHppb2E0NlZ4V1FleTBtTEwzVWVKeE9hS2JhMWxoaS1lTDZUNDFRT0hiZC16dHhPUXR5b3BxNU16Z2RnYXlYc0F4REtlTGhjdW9NMUMyZzFwLWZwOEVrVnpScVEwaF9kLVhIc0p0ZjF4R2pLRGN3dWczYjM5MFdQWWpwMFhpSU9XVl8xcmQ2S0ltUFZ2enZaN2EzTFp3Q1hleTBpS0lrTGVsQzg1S3NiUlVVNHRlb2VCdTV3WXlENUROZVF1V0NNQUEyclVYU3lfN3hnVUgyRURxS0xJTndTUERCdDVoeEVtVnV2R0lwSC1mT0p6bHg3QjM2a29sRXhsbDFDQVc3ZFlQcmNWWklPOGdldkh1Ynh5YmVNaHJZWlU0bmdVZXJLNEgxNGUtQmlrMUttdkNjQlQyXy01VS1wVTR3UkhzN21lN2M0WFdIbS12bkNTZmwyVXBhQ1E2SDJobWw5NmFMTTZVSUllaGVuZUE?oc=5",
-        "source": "Moomoo",
-        "published_hkt": "12/17 03:39",
+        "title": "Vitalik：中本聰持有的比特幣或無法透過助記詞恢復",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Fck9mV1NVZkdLQ0hOMkFTd1RhSkxmU0ZvRTZDa3FmOXktR3JKNDhKTlRfWW1zV2V6aUEySDA0aWZ3SDQ0cm81c2dIWjNiM1U?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/17 14:05",
         "related": [
           "BTC"
         ]
       },
       {
-        "title": "Curve Finance將Chainlink接入Block Oracle，首項治理提案已上線",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrY21icDBaNW5UNFlMd1ZsQm1qdW9IdEV0UlllXzBPRXdkbzBwemh4Q29xQ2FkSTg5WEZRcU1fZE9oRVJnLXZvR2JmN0U4RGs?oc=5",
+        "title": "以太坊現貨ETF昨日總凈流出1196.10萬美元，灰度ETHE凈流出1080.02萬美元居首",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rcTg0bkpuVmxOSTc1cEp0UUlOMVpPemFISjBzX085U3VDM1hteXFGQlBpUUZqbmhnNGVLSURnR2VZNmItbDhtU3JjdkU2UVk?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/17 03:00",
-        "related": []
+        "published_hkt": "12/17 13:30",
+        "related": [
+          "ETH"
+        ]
       }
     ]
   }

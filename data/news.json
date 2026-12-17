@@ -32,29 +32,33 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-16 11:49 HKT",
+      "updated_at": "2026-12-17 11:21 HKT",
       "news": [
         {
-          "title": "【即時新聞】Robinhood(HOOD)股價回檔浮現佈局良機！這3檔美股獲華爾街點名看好",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0xaTWFwcXNyUTlUUzBfam5vcU1LM0pIZGVlR3ZkanpoQWE1Yllpbm1TUDN6TkExR0ZCUTNzVFRhN0FMelpkSldPR3FPb3NDdGFOWGpRSVJKcW9TZGlsd3dHbW1NTEN1aDlxc1NTcVFjVWg2S09OY2dNV19GSS03ZURVTUZKUHVwUGZsZHpua3c?oc=5",
-          "source": "CMoney投資網誌",
-          "published_hkt": "12/16 10:57",
+          "title": "科技巨頭擴大AI投資 亞股與美股齊揚台北股市勁揚近4%",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zMkdDc0FLWmNiUkJEQzBuVkFnOEk1Zkh0RWpUTkd2bVpLS3hBNjY3X2RYelozakhnWHlGMFhXOHdaV2VPa0I2UE42WGc1aFVnTTF0WkJSMDZlT3A5Vk85RmpmcGFwQQ?oc=5",
+          "source": "民視財經網",
+          "published_hkt": "12/17 10:52",
           "related": []
         },
         {
-          "title": "Fed升息與信用市場擔憂，壓抑美股多數板塊回落",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16b3FwMlZNdU9Bd3QzSWI2aEt3THpKMUo3ZzNBbS1nS3pSQ2I4LW9ya0lBdkNTamZnLTA5VGo1SHYwTXVHLS1aS1ZVM2YzTlRjRVE5bkJuaEhDVXd5YUNpRFBGVk04b25KcUtMOXhSelVNaEIxQTdWQy1nRQ?oc=5",
-          "source": "玉山銀行",
-          "published_hkt": "12/16 09:25",
-          "related": []
-        },
-        {
-          "title": "《美股》輝達破底+升息疑慮 道瓊/那指今年翻黑",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcEJrTUJ5X19rMnhBdHNmb0VzcFpFS3RJQV9tQXBod2NjblZnNC1rV3NDaG1WLVRQc3VWTnBScVVnQmhuTUtpcEZ0TExqZTNOcVZQUnhCRGJfNUJDSzlNNjBPRHRBVjNJR09SOVFyWVRpc25MSWg1Z0NhSUdJS213S2dBNE1adTVHR0FlYnRWWjg?oc=5",
-          "source": "MoneyDJ",
-          "published_hkt": "12/16 07:20",
+          "title": "美股連跌後回升 英偉達風波未平市場仍謹慎",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMaW1Qd3NfTGFYbUdXNkk3XzZrTGNzTjQxZjdYUW1ITHhsSDZZb0FEdHV6RWZyUUthUl9WWmplMDl4bElvVlNOeXY2NjJSdFVJelhTMm9RX2xiYWpxU3hDadIBZkFVX3lxTE1HM2lYRWRYTWFfLVFGN29NSTJLSlJoQ19Mc3dSbGNFd0RNR0tZZTJpZ2ZhMk1UdXg5VEFtaUxDRnQ1ZTZHRkNHQmpmRGVEV2lsMmtnaGNGZzJQVXlYNnZqVENjYnROQQ?oc=5",
+          "source": "新唐人電視台",
+          "published_hkt": "12/17 10:47",
           "related": [
             "NVDA"
+          ]
+        },
+        {
+          "title": "【即時新聞】最新晶片股強彈，蘋果與美光達成85億美元合作案如何帶動美股晶片股與台積電adr大漲?請提供最新市場分析。",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMjZxbE5WX3N1WmtLYkZMYjBhNEROa05ZdTNkY1lRb055R2pFQmdJS0NGcEZCLWVXY0JnWTQzNDdMcW54OTUxSTd5a196MVIxbTk1Smx0OTA2YlFnVXUtQ2ZGX3dTQ3A3SmV0STJ4M2xUMHRTdkNiaHNnS2pNcW0yZHpfb01ZS1dHTFByRjFIMVI?oc=5",
+          "source": "CMoney投資網誌",
+          "published_hkt": "12/17 10:41",
+          "related": [
+            "AAPL",
+            "MU",
+            "TSM"
           ]
         }
       ]

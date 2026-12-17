@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-17 15:41 HKT",
+  "updated_at": "2026-12-17 19:28 HKT",
   "us": {
     "stocks": [
       {
         "symbol": "MU",
-        "price": "--",
-        "pct": "--",
-        "dir": "flat"
+        "price": "$801.8",
+        "pct": "+7.87%",
+        "dir": "up"
       },
       {
         "symbol": "NVDA",
-        "price": "$123.3",
-        "pct": "+3.41%",
-        "dir": "up"
+        "price": "--",
+        "pct": "--",
+        "dir": "flat"
       },
       {
         "symbol": "AAPL",
@@ -38,26 +38,26 @@
     "stocks": [
       {
         "symbol": "0700.HK",
-        "price": "HK$342.8",
-        "pct": "+0.12%",
-        "dir": "up"
+        "price": "HK$342.0",
+        "pct": "-0.12%",
+        "dir": "dn"
       },
       {
         "symbol": "1024.HK",
-        "price": "HK$21.30",
-        "pct": "+0.47%",
-        "dir": "up"
+        "price": "HK$21.18",
+        "pct": "-0.09%",
+        "dir": "dn"
       },
       {
         "symbol": "9988.HK",
-        "price": "HK$81.90",
-        "pct": "-0.24%",
+        "price": "HK$82.00",
+        "pct": "-0.12%",
         "dir": "dn"
       },
       {
         "symbol": "3690.HK",
-        "price": "HK$68.15",
-        "pct": "-1.16%",
+        "price": "HK$68.05",
+        "pct": "-1.31%",
         "dir": "dn"
       },
       {
@@ -140,32 +140,32 @@
     "stocks": [
       {
         "symbol": "BTC",
-        "price": "$45,205",
-        "pct": "+2.30%",
+        "price": "$45,711",
+        "pct": "+4.04%",
         "dir": "up"
       },
       {
         "symbol": "ETH",
-        "price": "$1,407.2",
-        "pct": "+1.20%",
+        "price": "$1,433.2",
+        "pct": "+4.24%",
         "dir": "up"
       },
       {
         "symbol": "BNB",
-        "price": "$434.6",
-        "pct": "+0.96%",
+        "price": "$435.6",
+        "pct": "+1.83%",
         "dir": "up"
       },
       {
         "symbol": "SOL",
-        "price": "$56.19",
-        "pct": "+1.53%",
+        "price": "$56.89",
+        "pct": "+2.73%",
         "dir": "up"
       },
       {
         "symbol": "XRP",
-        "price": "$0.7558",
-        "pct": "+2.05%",
+        "price": "$0.7634",
+        "pct": "+3.64%",
         "dir": "up"
       }
     ]

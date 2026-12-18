@@ -238,33 +238,30 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-18 23:09 HKT",
+    "updated_at": "2026-12-19 02:00 HKT",
     "news": [
       {
-        "title": "Lido：超50%以太坊總質押及Lido TVL由0x02驗證者擔保",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNdkhzcE9aUldhNlJxNG5CMXlzaWVvM2pKOExINzZjVElTUmVOcHlSLWQ0NG02WXJBaTYtRVRPQlo3Sks4VHdjdVJScTZrdTQ?oc=5",
+        "title": "Pantera Capital：後量子安全升級或成為加密行業新機遇",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KXzVkUEhrMjhHaklNVmd5Z0FEUk1xRDZWS3dLS0tYSHoyaTN2Mi1NRXd2NFA4b1pqYjBQaTFBN3Z2ZS1NdEZqYW1jTQ?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/18 23:00",
+        "published_hkt": "12/19 01:02",
+        "related": []
+      },
+      {
+        "title": "當以太坊守住1,400美元上方後，下一步是什麼？",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdkZtWGtUWmkxeVNHallUaXJucE8zcWZQaTJhaVRVSjhNWlg1aWhRMTJWc1JfSkJocUg4OWxjLVV6N3h2cGVBN1NfYzhnV3c2UzViNHpBSi1WRzJKWV9fT0ZRalZaS2NTajJrRzl5ZE1WWFJpRzF1c3VkOVp6NnI1NXRNYWk5NmJJX21HVFh4MkxkQmlwOEEyT01EZlJpRm9ubW1RVGFoTkRPWENhS1cwQng2NjQteDhxSkVxdzkyOHJSUDh1ZGo2Y3JlVm11ejdpd2wzMjlPYWJWTU5aS3JHVmlJbUdGM1cx?oc=5",
+        "source": "FXStreet",
+        "published_hkt": "12/18 23:43",
         "related": [
           "ETH"
         ]
       },
       {
-        "title": "以太坊開發者擬支持無智能合約的抗量子帳戶，普通用戶無需遷移至智能合約錢包",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yZmZ5OHlGU2hiNkloUVhta1Y0akRPWlF1aU9PYTNrNV9uNVhOTzUtN3A5WnhMU3YwWmxKUGhJNWFIVk9HT005am5fVmdkRlk?oc=5",
+        "title": "以太坊Hegotá升級放棄20項提案，優先推進後量子安全",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uZVNXald0R2dSNjRhRUt3c0tsZEpESmxVYnFHaVRuSHNPZW9UQndyYnhCNnhyWWVWR0dKWnRTREdoOEVtNXFXQ2lEajEzQ1E?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/18 23:00",
+        "published_hkt": "12/18 23:30",
         "related": [
-          "ETH"
-        ]
-      },
-      {
-        "title": "美國比特幣ETF單日凈流出約2.36億美元，以太坊ETF凈流入3398萬美元",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGZThKVXdTbEYtblRnZzVJTTYwSlk3TzVrdkdKR2IwekN6MFlmb1FHYW5fbzFHOWZncUdlTUJhRE5ZWllXbmlpT3Z1Q2dpdFU?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/18 22:00",
-        "related": [
-          "BTC",
           "ETH"
         ]
       }

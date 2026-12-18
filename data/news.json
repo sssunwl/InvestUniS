@@ -245,29 +245,31 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-18 10:31 HKT",
+    "updated_at": "2026-12-18 13:47 HKT",
     "news": [
       {
-        "title": "Coinbase向澳洲散戶開放永續及定期合約交易，加密資產槓桿上限2倍",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IUEhDTDQzWGthUEtFTThoUm80eTBFUnRIMHdVbVlZeHRTQTNYS3V5MVhua2JXdEpjaXAtS1Nob05hQ1JJMWhDbGNnUVNGV28?oc=5",
+        "title": "以太坊現貨 ETF 昨日總凈流入 4928.68 萬美元，貝萊德 ETHA 凈流入 4849.71 萬美元居首",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TeFhvNG5qRGxnOW1BT3JicGpQeFZZZHpEdE1DNEo0SVdtVEZQSVFiMzZCX2dMSFY4aTJ2RV9uTGhUU3F0MHZBVHlseXA2Mms?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/18 10:01",
-        "related": []
-      },
-      {
-        "title": "以太坊區塊Gas上限默認目標擬提至2億，Glamsterdam升級後逐步實施",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SdjR4Q1cxSl9iemc4dE1kdVNjTmdyYkxoSU9UYWVYYlZQcHkzVnBLT2l5bm1KcGI2VDVrOEtrUU9wRlpVRTRqYjJnNzYxSzA?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/18 10:01",
+        "published_hkt": "12/18 13:30",
         "related": [
           "ETH"
         ]
       },
       {
-        "title": "Pantera Capital：AI加速 區塊鏈順勢應變",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wWlF6N0hKLUZWTzdRZXFCbnFzR3FyQUtZLVM1aGVjWEFib2thNFFrQjBvazVkZzZkNWYxRWx1ZC1TWlVLZEhWa01RV1NnYVk?oc=5",
+        "title": "以太坊基金會的7個人，破解了橢圓曲線密碼學？",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fRlRJZVdINk5aSkJuT2g3dWRZcmpPS00yeWllcTdiOUpyNWdacEtQeWtGZS1UNHNHZ3dFY3NmRENLOEFvZ2FDMnBVbzdBM0E?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/18 09:30",
+        "published_hkt": "12/18 12:30",
+        "related": [
+          "ETH"
+        ]
+      },
+      {
+        "title": "Pantera：AI加速、區塊鏈應變 密碼學危機接近恐慌頂點",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2QUFmTmVJa0d1THRLRW13enNaclVpb0Y5cE1WQ3R2SGVRamxnNnRtTTlWekw4aHVrVkN1UkJNUDVsVkx0UlMzT1d0b2wyUEk?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/18 11:01",
         "related": []
       }
     ]

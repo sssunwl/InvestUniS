@@ -153,31 +153,29 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-17 21:52 HKT",
+      "updated_at": "2026-12-18 14:07 HKT",
       "news": [
         {
-          "title": "TWA00 加權指數- 六角營收估增逾兩成，明年門市調薪最高18% - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xRFpEWnJZQU1MSWgxcVRvVHllN0w5RTkwTVpWNThYd21WMzJkdU9lYXJyeElOcDlyZ2lEYUowOThsVXN4OHRpQjlDNGVPQWM3c3k2VUFhNTg?oc=5",
-          "source": "CMoney",
-          "published_hkt": "12/17 21:33",
+          "title": "台股漲幅收斂 台積電收漲35元至2125元",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUXE1NXIxUkJxbG9rblpxelA2aEdHaEtOYzFLVXJwV2tvTlhNNDFyME5zR3FYZmNmbmdVS1M1V2RYaW9qOWpxTEVHSmNVbTNQRHUzTTEwYkZaVGhpQ19YZkVranRscV9PQnhubGJhNllVQ3hEWVFUNU5XaGs5NDFUeXR2TkdRc3hmbEZR?oc=5",
+          "source": "PChome Online 新聞",
+          "published_hkt": "12/18 13:39",
           "related": [
-            "^TWII"
+            "TSM"
           ]
         },
         {
-          "title": "TWA00 加權指數- 這籌碼，彈個2天，還是要再殺，融資除不盡，焚風吹又生😅😅 - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOaTRSN0N3LUdoaWViV2RFRGM3MkwxX1pJY09Pb256M0tqYWFGay1xM2dlejdvMmZUU1FXdXpQVmhZWUdkNG1hbFRudnl0WHpaR1hvb1dsWG4?oc=5",
-          "source": "CMoney",
-          "published_hkt": "12/17 21:10",
-          "related": [
-            "^TWII"
-          ]
+          "title": "台股收漲170.15點 收38437.38點",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hS1ZDRDB4UW9uamZ2NDB5dXhOaE5IS3VXMHJUODcwdVAxcWEtcE1HSjVKa1RpV3doemg1a2xrY0lHNTFGU3VranJ6eUtMNGN4M0E5cHhmRTZhNGZBY1RpQlNNckxZSW8?oc=5",
+          "source": "鏡週刊Mirror Media",
+          "published_hkt": "12/18 13:38",
+          "related": []
         },
         {
-          "title": "TWA00 加權指數- 晚間市場消息- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MZDQwVnNKbWctZnRWaDNkbUtSTjM1TExzeGRLOHkwSHgtbENfcm85eWJPRlNZQjRyLTlHNFNUbHFrZGtkdXVVWHJHR010X29qc1FKZ0pkOEw?oc=5",
+          "title": "TWA00 加權指數- 開高繼續倒貨😔😔😔😨 - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nUUd2OHl6aEFocHNyZlhyazItamszQnVZU3NQdUdYQmRzRTgxblhsQVYwdFYwY1lTOWZDajhyZW40S1VORVFmNEw5VVBYLWFTQ1I4czJXRk0?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/17 20:58",
+          "published_hkt": "12/18 13:28",
           "related": [
             "^TWII"
           ]
@@ -245,7 +243,7 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-18 13:47 HKT",
+    "updated_at": "2026-12-18 14:07 HKT",
     "news": [
       {
         "title": "以太坊現貨 ETF 昨日總凈流入 4928.68 萬美元，貝萊德 ETHA 凈流入 4849.71 萬美元居首",

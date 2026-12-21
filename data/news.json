@@ -244,30 +244,28 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-22 02:01 HKT",
+    "updated_at": "2026-12-22 05:33 HKT",
     "news": [
       {
-        "title": "四年週期魔咒再現：2026，加密產業為何陷入生死存亡之戰？",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcUxEaUdaTjQ2WW9Bb1pKazdUdjB5N2M0QnRCbVpieWtBUGtmSW5UdEduUGxZdC1lRFYtLURlMHBMekxrMDd6QktsajBjMG5LcEsxQm1MVlQxWjBXbVphUlc4MDRoVTRJOXZDR0xQTmd1NGFmU3NrMGVEUTRIUU1TNWx4cXIwQQ?oc=5",
-        "source": "PANews",
-        "published_hkt": "12/22 01:06",
-        "related": []
-      },
-      {
-        "title": "Metis官方跨鏈橋恢復運行，基金會承諾全額承擔用戶損失",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HU2loN3JkcndUUHhwNS1MajZEYjJxcDF5Wmo3Q2lWU0oyOE56X0s0VXc4WkI1dGQwYXVhc05ZSUk2elhuNjJ3YTZGVE01d1E?oc=5",
+        "title": "摩根大通向日本銀行開放Kinexys，截至10月累計處理交易額超4兆美元",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Ya2NmOFhiNk40ZnFrN3FLUTlpWFh5ZHRodU1ybURpY2dUVGdIUUszYkhTRnR4anhod3AwVWo2SFRiNlA5UWM3QVhSZWFnX0k?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/22 00:08",
+        "published_hkt": "12/22 05:04",
         "related": []
       },
       {
-        "title": "以太坊價格預測：ETH跌破1,500美元心理支撐位。",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaUdvYzE5dFlPeUVoNUdRTVRkdFBJdHg1SzN4MGlBeGFTZ0h6bzRjR25mNG1PTVZEVmdEYTBEWXgwYi1PbGJjTnJzTzJ3WWFrNXl4YTJsYmo0SUJoUUlXMFNEdWVMSTlYdFdBTnZJbW1vdVlGcXZXT296RU5nLTNjNlpqdGI0aGlYQW9mV1dLOEtvUE1aYTdsZER4ci1YY1VNbUt5aWluY3RPa1ZtemRMb2tDb0pZeGZlY0xtZkxwNzlPMmdFSHNZ?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/21 23:50",
-        "related": [
-          "ETH"
-        ]
+        "title": "Degree Liquidity Provider 今日價格：台灣的 DLP 兌 TWD 實時價格圖表和市場數據",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZkpnM2cySlJVemt6dk5LYkhQakoxYXRkT0R5akVkVXl3dlFCTTRvaGJvUDN1YWM2bHl2b0tiWE9BU3hFcElER1pfcFNpeUZEVXhWYXM2dm5EVDEtcjMzTlhNWmgxZVpLcEE?oc=5",
+        "source": "MEXC",
+        "published_hkt": "12/22 05:00",
+        "related": []
+      },
+      {
+        "title": "Gang 今日價格：台灣的 GANG 兌 TWD 實時價格圖表和市場數據",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ORzZqN054SUVGTmNDUktXUi1wZzRWNHF1R0ZSXzl0bjNhMEpLdkNUV3ZpQlg0SmoyT1FCblRfMGZzbGVPTDVySkUydTc4Zw?oc=5",
+        "source": "MEXC",
+        "published_hkt": "12/22 05:00",
+        "related": []
       }
     ]
   }

@@ -244,29 +244,29 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-21 22:44 HKT",
+    "updated_at": "2026-12-22 00:24 HKT",
     "news": [
       {
-        "title": "分析師：BTC、ETH及XRP巨鯨近期集體增持，累計增持規模近12.5億美元",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tcUdjbFNoR0ppTXlMUFBlMGUwX1B0M2k4THBCeDNib1JuS2RGX3ZFejNaODBCSE13dFVUT2xmdmxZanFmejlqUEE3MFA4bTQ?oc=5",
+        "title": "Metis官方跨鏈橋恢復運行，基金會承諾全額承擔用戶損失",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HU2loN3JkcndUUHhwNS1MajZEYjJxcDF5Wmo3Q2lWU0oyOE56X0s0VXc4WkI1dGQwYXVhc05ZSUk2elhuNjJ3YTZGVE01d1E?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/21 22:30",
+        "published_hkt": "12/22 00:08",
         "related": []
       },
       {
-        "title": "今日美国比特币ETF净流入140枚BTC，以太坊ETF净流入超2.2万枚ETH",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uVUpTcnpNelJ2TF9uekJzck10WmpkelJlUGthTkM3NF9jMWxHcDJvTTF6WmVxandEOWw3c3p2d3pZaHFheDMycmM4QnpabHM3VFVKMkdGNmt3WGR2WDRJamU4dkJPUQ?oc=5",
-        "source": "TradingView",
-        "published_hkt": "12/21 22:28",
+        "title": "Tom Lee 點名以太幣為加密貨幣新時代骨幹，比特幣未入列",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45cDRBU3QzSkpZOXFwbXlqal9xZVhha3J1THJ6bTB1RGk3VGJ2cHdackdOaHd1Z0pGNC1DWXFzaV90emFfNGEyWjQtWW5kTWV3dWUzU3N6SmJDck9WT2JtWC1RLVl3WXJyMU1LampYTklsaXh2Y2N3TjVB?oc=5",
+        "source": "BigGo 財經",
+        "published_hkt": "12/21 23:35",
         "related": [
-          "ETH"
+          "BTC"
         ]
       },
       {
-        "title": "分析师：加密巨鲸重现买入趋势，BTC、ETH和XRP均获大额增持",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zbVlwWm9BQzVXaGJaVWUtaW9qYjBXQjZXZWNEcXBpVS1UQ1JJQWVObEx1M2E1VVJSeU1CcnVOSDJFWmhMR29iYjRlRTdyOGFrd1JTcnVRT0xIa3B6OWlES3J3RE9WUQ?oc=5",
-        "source": "TradingView",
-        "published_hkt": "12/21 21:59",
+        "title": "巴克萊研報：維持 Zscaler「增持」評級，目標價上調至 260 美元",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT2tza0VsV0JBVTFlVjh4Z05uaDlERjZPb2dyLUpKOVlUQnB1a1hnRkt5VHVnazZ5OG1qaUxGa1Q4elpKdlc2VGpXZzFYSFVXb2xOZWdVdk5RdVFEa0g5VksxWnpJd0hlaGVEci1iQkRmS0tjQ1VOcU9pZFBsY2Jxb0czUjJLMDM5dnVsaWp3UjQ?oc=5",
+        "source": "深潮TechFlow",
+        "published_hkt": "12/21 23:08",
         "related": []
       }
     ]

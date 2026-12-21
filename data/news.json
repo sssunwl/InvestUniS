@@ -244,8 +244,15 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-22 00:24 HKT",
+    "updated_at": "2026-12-22 02:01 HKT",
     "news": [
+      {
+        "title": "四年週期魔咒再現：2026，加密產業為何陷入生死存亡之戰？",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcUxEaUdaTjQ2WW9Bb1pKazdUdjB5N2M0QnRCbVpieWtBUGtmSW5UdEduUGxZdC1lRFYtLURlMHBMekxrMDd6QktsajBjMG5LcEsxQm1MVlQxWjBXbVphUlc4MDRoVTRJOXZDR0xQTmd1NGFmU3NrMGVEUTRIUU1TNWx4cXIwQQ?oc=5",
+        "source": "PANews",
+        "published_hkt": "12/22 01:06",
+        "related": []
+      },
       {
         "title": "Metis官方跨鏈橋恢復運行，基金會承諾全額承擔用戶損失",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HU2loN3JkcndUUHhwNS1MajZEYjJxcDF5Wmo3Q2lWU0oyOE56X0s0VXc4WkI1dGQwYXVhc05ZSUk2elhuNjJ3YTZGVE01d1E?oc=5",
@@ -254,20 +261,13 @@
         "related": []
       },
       {
-        "title": "Tom Lee 點名以太幣為加密貨幣新時代骨幹，比特幣未入列",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45cDRBU3QzSkpZOXFwbXlqal9xZVhha3J1THJ6bTB1RGk3VGJ2cHdackdOaHd1Z0pGNC1DWXFzaV90emFfNGEyWjQtWW5kTWV3dWUzU3N6SmJDck9WT2JtWC1RLVl3WXJyMU1LampYTklsaXh2Y2N3TjVB?oc=5",
-        "source": "BigGo 財經",
-        "published_hkt": "12/21 23:35",
+        "title": "以太坊價格預測：ETH跌破1,500美元心理支撐位。",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaUdvYzE5dFlPeUVoNUdRTVRkdFBJdHg1SzN4MGlBeGFTZ0h6bzRjR25mNG1PTVZEVmdEYTBEWXgwYi1PbGJjTnJzTzJ3WWFrNXl4YTJsYmo0SUJoUUlXMFNEdWVMSTlYdFdBTnZJbW1vdVlGcXZXT296RU5nLTNjNlpqdGI0aGlYQW9mV1dLOEtvUE1aYTdsZER4ci1YY1VNbUt5aWluY3RPa1ZtemRMb2tDb0pZeGZlY0xtZkxwNzlPMmdFSHNZ?oc=5",
+        "source": "FXStreet",
+        "published_hkt": "12/21 23:50",
         "related": [
-          "BTC"
+          "ETH"
         ]
-      },
-      {
-        "title": "巴克萊研報：維持 Zscaler「增持」評級，目標價上調至 260 美元",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT2tza0VsV0JBVTFlVjh4Z05uaDlERjZPb2dyLUpKOVlUQnB1a1hnRkt5VHVnazZ5OG1qaUxGa1Q4elpKdlc2VGpXZzFYSFVXb2xOZWdVdk5RdVFEa0g5VksxWnpJd0hlaGVEci1iQkRmS0tjQ1VOcU9pZFBsY2Jxb0czUjJLMDM5dnVsaWp3UjQ?oc=5",
-        "source": "深潮TechFlow",
-        "published_hkt": "12/21 23:08",
-        "related": []
       }
     ]
   }

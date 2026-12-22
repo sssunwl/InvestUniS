@@ -29,33 +29,32 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-21 10:23 HKT",
+      "updated_at": "2026-12-22 11:59 HKT",
       "news": [
         {
-          "title": "美股回檔反映成長放緩 分析指標普500基本情境下看6845點",
-          "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNQ25Uel9ucDlkNi1wY1BiU2RYR0ROWUlqSHJtTWU2SW1TWUtPbnctdGtrM18wY2hwcVRRT2xYUGJhcVpFdWVLNWpqemQ1NGwwU2ZVNzdGMHFkbVQzOWFfbnoxVVd3aTJ2eXJqaHRjbmxlRWQ2QnlIT2RRSjgxQXV3RmZrUEQ1a2JBdHJ0VlpIY1dUSlAyeWozcFp4WThNU0ZYRERpUncxU294UnZPRDBKYXp4MWVNREs3c1RJWV9tM2ZjZWlFVm5iY3RqYUotS2dWMVp4U0NFdjhsZTZ0WjZjVUgxSXRkVE5aZlM1ejFvUUE3ZXQzOElBYnVyUm1ST2dVT0dUb1NjRzNtY0pGQm9YelhtZzdEbmZjQXRkXzFoUlhvaWxUVmFlSjN2c3dLTXJsanRIc0xhSUdGYmo4Vk5OdTVpVVVKLW5FQUxmTVNiU25OTWc5b002cGNsb3dZZHJ2XzEyTmw1X1QxaHBoSDI2QjhWa3Q?oc=5",
-          "source": "商傳媒 - SUN MEDIA",
-          "published_hkt": "12/21 10:10",
+          "title": "幣圈老手都在看誰？20 位美股交易博主清單，Hyperliquid 盈利榜已轉倉",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc1NRS1dQWk5zVThUSktTaVhVNFo3S09jWG1BNi1BRmJQR0FFREhLaEpHc3lCQ3pfekczdkIxV1hNaHl5a2R1VGQ2RmZqXzFzM0t4U3dNTmRGQnlVZzE0SHBVY1ZNMThLRWdoYktBMmM3ajBfSmZfd3ZWaF9SNGNUWHYwSEhGdC04LXFyUkVxWFFXMWVvZVJubjM0M3VKdDVCaW9sLXU3clF3c2Vt?oc=5",
+          "source": "動區動趨",
+          "published_hkt": "12/22 10:35",
+          "related": []
+        },
+        {
+          "title": "美股連4漲不是巧合！克萊默揭5大催化劑 輝達、甲骨文成關鍵推手",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mZUZDSG1xX0hDNGlDUlc2Tnp6ckduMFpGZGR4bXo3SnBBenU5QktVd0lob1Yzbkw0UXVzSVdydDRvX0ZYOWRCTHluZHBvQUhSM0tuNDNZUEk?oc=5",
+          "source": "自由時報",
+          "published_hkt": "12/22 10:30",
           "related": [
-            "SPY"
+            "NVDA"
           ]
         },
         {
-          "title": "美股強漲帶動！日經盤中飆逾900點 韓股重返5200點",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81Ny0yNUZuWGpPYnBVUjA0UThLMUpHUTBqall1TFMwQTlnT0VMNUpXZjltTXpaUF9ZTWd0NW1mRjFaT0E2ajhTMDc1ZzNwUTg?oc=5",
-          "source": "TVBS新聞",
-          "published_hkt": "12/21 10:06",
+          "title": "美股連4紅！標普500、道瓊、那斯達克同步收高 台股留意科技股走勢",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52YXRodkRWaERnUXh0WFZ1UVhBWHVPLTBZc3JGODlOWTFna2JFMXBXdEYwR3hfY2dyR2txV0M5ZEtZeXBfY3dWYmNvNVBBUQ?oc=5",
+          "source": "newsdaily.tw",
+          "published_hkt": "12/22 10:07",
           "related": [
-            "^N225"
-          ]
-        },
-        {
-          "title": "亞股早盤／日經漲1.5%、韓股漲1% 市場等美國通膨數據",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yUHFsR28zdXNUY0t4ei1CNlVaODdWaGpobjJlbkdCVFk5aWZkdmJkaWRjLU1qOHhYOFhVby0xTC0tS3ZrYWx1azV1dzJqTndONHZLZ2d3?oc=5",
-          "source": "優分析 UAnalyze",
-          "published_hkt": "12/21 08:52",
-          "related": [
-            "^N225"
+            "SPY",
+            "QQQ"
           ]
         }
       ]
@@ -244,27 +243,27 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-22 05:33 HKT",
+    "updated_at": "2026-12-22 11:59 HKT",
     "news": [
       {
-        "title": "摩根大通向日本銀行開放Kinexys，截至10月累計處理交易額超4兆美元",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Ya2NmOFhiNk40ZnFrN3FLUTlpWFh5ZHRodU1ybURpY2dUVGdIUUszYkhTRnR4anhod3AwVWo2SFRiNlA5UWM3QVhSZWFnX0k?oc=5",
+        "title": "加密貨幣每日市場報告 – 12 月 22 日",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS25HR1MzS05qN1RRNW9UaTItNjcyQmo5ZEY2bHQwNTlYejdBcmw1NVh0YnNNcWhiMDNHQXI3Vl95X2NtRWlKMXBFTWVWb21jUlFqRVlKQnVvazh2blE0VU1uc2MwcXVyZF90RTBqLV96a2ZxdDNsbDZlM05qWFE1LWZaaHpvZ0pRTy1IN2Q4Xy1zZw?oc=5",
+        "source": "KuCoin",
+        "published_hkt": "12/22 11:36",
+        "related": []
+      },
+      {
+        "title": "Vitalik：前沿AI访问权集中于少数机构，可能加剧权力集中",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91Z0hCdFZrOWNmeFczMjhkOFVzVzJyUUlCVElHWXk3MVJXdlg1djB0TXYyMFpWSmQtd0Y4UG1lUG5mR3RnZjh1UTRuQjRGQVlrT3BiN0owQkM0ZjRDSTVoSTlPRC14UQ?oc=5",
+        "source": "TradingView",
+        "published_hkt": "12/22 09:59",
+        "related": []
+      },
+      {
+        "title": "周一魔咒再現 125億美元期權到期 量子安全焦慮持續壓制市場情緒 耐心等待變盤",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtZUZBUjBmaFVEcm1Rc25SVFU5S2ZXUldDUXMzczVqOGxUenowcm1vWFZuTkNHX0o3dWtIWVRMdVh5dXJNVUlBTzNWemdVbkE?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/22 05:04",
-        "related": []
-      },
-      {
-        "title": "Degree Liquidity Provider 今日價格：台灣的 DLP 兌 TWD 實時價格圖表和市場數據",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZkpnM2cySlJVemt6dk5LYkhQakoxYXRkT0R5akVkVXl3dlFCTTRvaGJvUDN1YWM2bHl2b0tiWE9BU3hFcElER1pfcFNpeUZEVXhWYXM2dm5EVDEtcjMzTlhNWmgxZVpLcEE?oc=5",
-        "source": "MEXC",
-        "published_hkt": "12/22 05:00",
-        "related": []
-      },
-      {
-        "title": "Gang 今日價格：台灣的 GANG 兌 TWD 實時價格圖表和市場數據",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ORzZqN054SUVGTmNDUktXUi1wZzRWNHF1R0ZSXzl0bjNhMEpLdkNUV3ZpQlg0SmoyT1FCblRfMGZzbGVPTDVySkUydTc4Zw?oc=5",
-        "source": "MEXC",
-        "published_hkt": "12/22 05:00",
+        "published_hkt": "12/22 09:30",
         "related": []
       }
     ]

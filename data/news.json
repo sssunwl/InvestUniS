@@ -245,30 +245,30 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-22 23:59 HKT",
+    "updated_at": "2026-12-23 03:50 HKT",
     "news": [
       {
-        "title": "Vitalik提出私有帳戶抽象方案，安全策略與帳戶分離儲存",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56Z25pTWozZjhuNE53WUZpLWlIWl9oUDZrTEhqd0tuREI3RXpNVTQtYlFGeUx0aWp3VlFWRE9WdU9jVkRNUC1vZjdHTU5MSnM?oc=5",
+        "title": "觀點：比特幣聖誕期間或維持盤整，短期趨勢仍偏空",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQM2ptUS1aZDNxd0tyM3p1a3dkZWEtdHhqcXl1UlltLTdKbkZOQ0NRUTJWRjNZYjhjQkNtUmthQ0N0bDNWQ1dwSGlGc2dpelk?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/22 23:00",
-        "related": []
-      },
-      {
-        "title": "数据：美国比特币ETF今日净流出2237枚BTC",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zOUNOellFeUVpYkRSdF9TRkMtU0RLZTRqVEpxMVhrV3dyTXJLVFJfX0Q4U1ZLRkk3RTBXLWwwajN6Y0dwM2ZFamRCbHN4RTlIYlB5b0lEYUxxRktkNEV1UFJjWXRhdw?oc=5",
-        "source": "TradingView",
-        "published_hkt": "12/22 22:36",
-        "related": []
-      },
-      {
-        "title": "以太坊重排「後量子」路線圖：從錢包到 AA 將迎來新的戰略使命？",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PQ2hpMXB0cHBKRGt5dFBRajI2WWEzdkk5MGd2cEhpeXNBYUJSUmNXV1hOaWlrU2xXQ0FSZGNya18xWGhGMWpEcHpiTHF2VVE?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/22 22:00",
+        "published_hkt": "12/23 02:06",
         "related": [
-          "ETH"
+          "BTC"
         ]
+      },
+      {
+        "title": "Polytrade 今日價格：台灣的 TRADE 兌 TWD 實時價格圖表和市場數據",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03WjFIREQyWEstSzl2ZkxMTHdLQ3ZKc3UxY0dzUDJQbEpfSVBPVGEtYkpnWkhmTmpyemNaWE1JcTduclpCTWJGTkNTbVVrTEN1ODFrZA?oc=5",
+        "source": "MEXC",
+        "published_hkt": "12/23 01:00",
+        "related": []
+      },
+      {
+        "title": "PublicAI 今日價格：台灣的 PUBLIC 兌 TWD 實時價格圖表和市場數據",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZY0lXSk05OFBYU1VDOElVMTQ1YUh6NjU2QWNPUHNZUzdOZG1sV095T3lZaGlsY1FBR3lGdDZYMHoycGN1b3ZZSlJtTHVLODJuN2Jv?oc=5",
+        "source": "MEXC",
+        "published_hkt": "12/23 01:00",
+        "related": []
       }
     ]
   }

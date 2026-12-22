@@ -1,29 +1,29 @@
 {
   "us": {
     "pre_market": {
-      "updated_at": "2026-12-17 21:52 HKT",
+      "updated_at": "2026-12-22 21:45 HKT",
       "news": [
         {
-          "title": "美股回吐全年漲幅 濱特爾與亞培等三檔逆勢調升股息",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXQWs3OVpXaTdmSEZUeklOV3J2Q2pqaGhoSFVISDMzWGFzbTkzazgyNmdMU2pOZG1QTkdwQnRoZFRuWHU3V3A0aTY3N0w1NDNPWWc?oc=5",
-          "source": "蕃新聞",
-          "published_hkt": "12/17 20:33",
+          "title": "AI狂歡掩蓋真實風險! 互聯網泡沫時代罕見背離再現，明年下半年市場迎接波動高峰?",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBEQXJXV3htYll0dzVFRjFBSWd4dEFSZGk3UzU4em5xYVlKTmRpTjAwZ0JYVWtTT2R2ZHlFYm5RTC1rSjNWY2toUw?oc=5",
+          "source": "鉅亨號",
+          "published_hkt": "12/22 21:00",
           "related": []
         },
         {
-          "title": "美股跌過頭？小摩：市場憂經濟衰退機率逾四成比專家預測高一倍| 全球財經| 全球",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3cnhzLWthR2FHVEI2OFNrbXR0VXdVeWVNLWo0UV8yTGVyS1R4RW1fMFVYYXotUFNxUDhtMFdHTm9GMWJ1UUhrUmhoRExOWUw0?oc=5",
-          "source": "UDN",
-          "published_hkt": "12/17 20:08",
-          "related": []
-        },
-        {
-          "title": "【即時新聞】輝達(NVDA)從高點重挫50%本益比降至8倍，艾克曼直呼美股已觸底",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVVEzcVJVTnV1X3B5LXZtb0lkTHVDajBBc09raFlCcWhPeU5uZHhPZXhOQ1BOMmJ2d1lydW5aMHpYNW02czVlVE1LNHNrU0VmZllOXzdhRFJ4ZG1rN2dzTDdFMDc4TmVVa201SDN5ZzJacHMycTI5UHZVUExDeE92TlZzMmNNY0dTVXcxWW14cXU?oc=5",
+          "title": "【即時新聞】年底美股反彈恐促使Fed再升息，黃金漲勢受限2027年底目標價看4000美元-川爺講美股",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWlRFYlY5VFhzRWRRenhtemt3Vk05YS1kb0NESFNveGprMW1HTUVXYTk1cnNYN1JkYnhtR3RYQ1pnM2FDeDZSbDNha3Z6X3FBQWNJSG5LUFFycl9MOTE0OG91NlhISFNoRUxOZXdoSThTN1pZQWJpMmJrVE83VXFfX0I2NA?oc=5",
           "source": "CMoney投資網誌",
-          "published_hkt": "12/17 20:01",
+          "published_hkt": "12/22 18:48",
+          "related": []
+        },
+        {
+          "title": "【美股盤前】晶片禁令升級，台積電供應鏈躲得過這一波？（2026.12.22）",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcTg0NGdERmNDU2RrenhFU0pVY3ZBcUhPZmhjWDNVSW5MQ25KS1MzbjhsbEFPd0ROQmxJVVdKQ0hub0U1WWt4ajI2S2V4cjM0SDB1UWlidEVZbVViclZrb0h5U1JIdkxxTmZoQ01NZlNuS3VJLWRIeVNiUXNrSjVZM090YzktOG8tRkE3QWdB?oc=5",
+          "source": "CMoney投資網誌",
+          "published_hkt": "12/22 18:02",
           "related": [
-            "NVDA"
+            "TSM"
           ]
         }
       ]
@@ -90,31 +90,31 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-21 22:44 HKT",
+      "updated_at": "2026-12-22 21:45 HKT",
       "news": [
         {
-          "title": "【港股收市】恒指升208點 快手升逾12% MINIMAX升13%、智譜升一成（不斷更新）",
-          "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNYkFTYTBIMndIR2VkcWdkcjFnb09wcW5jRXRUbk1rdXN1emRqMFA2cHFJWmVGUVRJMmo0M1FNZkcyNUdjWDNnMEhNWWlMMFZBSDdRTWZwTmNZNzY5VXRVU3Nab3l4X1FXMTJHcDgxSWJnQkI4R1RvTXViUUJ4RGdmX3Qtb0gyamM4RWJxXzBMVkxQNU1yNFdPUlg1dEdVaXlvYzNCMXVuS19ja3puUUg1eVF1UUpKSjZLMkpZQ2FCMjVaS1lHUUhyLTFzTG53cDdlZXpZTXJ4aTd6WF9xbUc4dUpBZjFqOHdOMnJYZExRWTFMcnpWOGxhcl9mV2pxUEE2ajJpSFFOT2FRUmZJdkptUU4wc1RuTE4zZkNIejRGUHhmYnV5LWxPRnhQX3c3dFJuZzRnYkRWZUhtczdaaEFoU1M2QU9KUlJXWXFyWGVBUnRDeHViRGFZcHFjYTZSZC1lLVJaV0o0U3QzWmNGemZ0Z3o5TzhGek9IQlZxQS1uZEpjOE5tMkdnZVNOSkFRWk9LXzBvc0t1dXJMbWVhc2s5bS1XTTZmRm1VWVhfc1YtbkItM09yOXl3eUVMeDBfbEFyUHc?oc=5",
+          "title": "【港股收市】北水走資逾14億元 資金買MiniMax、海清智元及智譜 大手沽中芯騰訊（不斷更新）",
+          "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxPUzEwLTJrN0F5RzVYSnlKckpwWFRmdFo3bUZvZHhrR2xZcW9RUjg3TllKaXhSd2x3UERUWm05U21Ec3FHcFBoeWtRbklMS2VmQWtpUXdkZnMzd2JaN1p0LVdGRFpyWlMtZ0hNczZKY1l1MGU5TXVmRjRVQ3pfbmM3YnlEVVNNRUIyazZZbXNGTFl5bjVKTFY4VWdYTlNqQ3RYUlFzVDhYWlNGTTVOYXhvc3l3dUoyMnRRN1VtQ3lIZDQ3TV9VMEdMdVpJeFdSYVEtN1E3Y0wzeU5rNzl4RVh3cGUxYjY1cXFTS0k5d1dFelJEN0dnRF9VV2lkbjV6bnlhU2xEeUJnLUZWR1YwQ0RrY25DNnl1RkdjaExaVzR4bXhpTXV0LWJROXROYmMzTDJfWUNwWFh2RW43dnFQUDVua3l6Ynp5cFZBQzMzRU40REZvRzRmV3N6MFRaMEY4eG5mRzlfOEptVUFyNlF4T0RTNDY1blpFMDFFaGU2c09LcWRwbl9xNGdERGwzTUNSZFJOa09TSGRCNVlpMVRXV1JJY0pMZ3dRSUxHQ3lxR2NkYWo0dVJtdEgzRWZUb0RDM3BSMW16a1prUWNXbnFSZVNHVWRZWVUtV2lxdGhOZGM2NE50b0NWdFFUME4tUEZWZGJZWTlSMHA0V2QwOGl6SE5NZlo5T3BfVlF3LXBKeDBSU2JnbWdhY2VtNDhqZzJNUkwyLWI0VFdRWTdzNi1MX2JGTHpDUHhmUVZSUEZtME9B?oc=5",
           "source": "香港經濟日報HKET",
-          "published_hkt": "12/21 18:07",
+          "published_hkt": "12/22 18:44",
+          "related": [
+            "0700.HK"
+          ]
+        },
+        {
+          "title": "恒指收市升15點 阿里挫逾3% 晶片股成重災區 分析：年底有望企穩22000｜港股開市",
+          "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPZFRVU2FteTRBRkQzTHB5TUt6eGpHSXhSQk9WSHQ0Z3lYZmVWZ2xWbF9aS0lUQy1XU1U5bnpuaUJJUmx2QnhzNmUyVGZrLWNNb2pfZkFac2tEbllmR2dtMWNsZW10ODlNOXZRMENTUDZNVVdzT0ZRS3U3dmJ1V3A3T1BLYW4zZmFvdVU4eG1pV1ZDdnlQT1JrS3h4bzB1SEpIZnBHZ0NFTFhjc0hjaTBfNHh5NzlHYl8zT1hMWVF4NnZIMXhyYmZXa1U0ZDZfUmlRMGhzeUJ0M0VvVDJLLWZ0VmZpRUkwVWpPRGNsbVhjRHVIOUJpUVhnQmdlOXpzQjhvTHFaWnlHYkY2Z2U2YlpEcTljZHowN094MEhSRFhsZnRxeV9RZ05NX253U1R3c1BMeWdrQ1VVYWFWb3Z1ZWVMUnRXeDR6Tl9Rdy1jbFFHbnJjRHpUYnpoRTVCdFp6bkpNRnV1UnpLMUctTDhMdTJJX0NpaDN3cks4Y3E1WGsybnBsU3F2WUZpNXduM3YzMDR3YmRFVUpjZUdlTk94UWNyVFZneklOdDg0UWs5WExkdVlkMnNqNGhHc0RCejJ1RnplWHJUUzRmOA?oc=5",
+          "source": "星島頭條",
+          "published_hkt": "12/22 17:30",
           "related": [
             "^HSI"
           ]
         },
         {
-          "title": "港股收評：恒指漲0.95% 科指漲2.53% 科網股普漲 AI應用股大漲 深演智能漲超100%",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QRlk2VmYwc0M5b21qUE1EN0tXRi1yOXBXZkx3SjNGRTJvM3drMWpFT09vTW9aekxSQVVLSXA5YlI4MkNzdk83b2JUUGROTUwyeVVDTlBNTkZSWGRlRTFDWTUwY2VnZWhWZUE2dXRBcEVmdkpl?oc=5",
-          "source": "風火輪傳媒有限公司",
-          "published_hkt": "12/21 17:47",
-          "related": [
-            "^HSI"
-          ]
-        },
-        {
-          "title": "港股連續兩日造好 分析料恒指於22400點遇明顯阻力",
-          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQRnJqeWp0cmlwcHNQeVNyeUdsSE9tQmpsdUx6OEIyXzBZZmZDNnpnbG5tM25reXFMZHRpaC1EbmpaWGM3VVVjeVFUSmxYaGFYWTBwRXpCakVodGNnSERXNE9MOE1PQVR3cENaNDZiNEhzellFMXVleWF5ZENDOFNkcEhOMG9wTHNpNUZUN1dvWVpjX3NWLVZKdDk5b2VFMDdtbjhiNDR1MkQ1UDJjckN2anJKTjVNbEpVOElFQnJjMWtqbUV3LWktV2pfOHJOVUpMNnZLdEF3YU1lWVY5blZEck5mNjFTd254UGs2MnRzSFBPR0dyVy1TckFQbnZvN0tHZ2JCcVNyNTl3bDJzamZVMzdQMC1CaGhiNWJ3TGo1ZzJVRVRDOG1GazlfMnJ1Z0VZQVpEaXhvTTVEWEcyZWc?oc=5",
-          "source": "TVB",
-          "published_hkt": "12/21 17:47",
+          "title": "港股收評：恒指勉強飄紅，科網股、半導體股大跌，銀行保險撐市！ 作者 格隆匯",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QM2FYRkZ5dmU0a2JBZ2U3SnVJWDlrOTB2OGJrTXo1QndHY1JNbm5zeUswUllWdHhrbEVXTEJOSDM2MjVYQ05teDFOQmFwS2FvOVl6ZGdHZHBnMTIzM24wb0dsMWRRdE0zMldNcTcteUM?oc=5",
+          "source": "Investing.com 香港 - 股市報價& 財經新聞",
+          "published_hkt": "12/22 17:12",
           "related": [
             "^HSI"
           ]
@@ -156,27 +156,29 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-22 15:14 HKT",
+      "updated_at": "2026-12-22 21:45 HKT",
       "news": [
         {
-          "title": "【12/22 台股收盤】大跌 853 點失守月線，AI 股重挫、生技逆勢",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pVzI4RjhPYmFoRnZBQUhWZnVEQ25JREhGVFhOZ21tN3FPRUdBN3VUaHZIUXlUdGlmMzQyeXBiRDlidHFsdGhBcEZqb3c2eWtXaXVCVnQtTGVBZkNBdndhWEcybFBxdw?oc=5",
-          "source": "口袋證券",
-          "published_hkt": "12/22 15:04",
+          "title": "新/一度崩855點 台指期夜盤上演38K保衛戰",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PTzF3VEVabkl5WkpXUkdGbXUtQlNqWWh2TmxyUGVUbkRmNWpibVFvNXZxQ2JWMVh3YklVZjRHV2ZvWWo5dkhPV1lybnN6TUZRaF9mZEdxWEFRYWZoMXc?oc=5",
+          "source": "鏡週刊Mirror Media",
+          "published_hkt": "12/22 21:19",
           "related": []
         },
         {
-          "title": "AI晶片出口管制衝擊台股22日失守月線 佳能無視注意股漲停作收",
-          "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQdkdEZGFuLU50MTJmQzRZaUJwd0FDbzRjVjVJNlhhNjE3eUVCZFZVWG5lNUtlYjI3dE5Wbmo2MlBnemZXTHBIRHZaOVlsbldOZDZiVlVqUUxoQUhIOVVhM3c0THJvckEtdWJuYzYxMXBzemRCMUEwS2U2M2R6bG9Ebi1mdVk2TDAzeWlwQ2pPaTNEdWt6SHcwXzRrR21yZ0RENW1ReU9faUFEaHAzZGtqMW13dG5Rc3BnVTQ2b3NkaGhrdlU5Q3ltWDNqOHV5QkxPeDNHLUd5VllKUW9ZOEM2RUdWUTR1aUJtZkZjd0dINGYyQ296eVFuV2w2bllJLTk3Q2JKMjVsUk12cU5HR2xYaU1PSkVWREJWY29sckdsczFpZ1R5XzliUnhTU1VNbDJjZl80SFFTNjBwS2ItU1RXc2oxZzEwMHpZOC1QYWNpZGhmQ2RKTEtIT2RYU2FiQTh2aVYwalZESzJzcW53cFVERE4yWDRLX1Y1MlhQR3pucGpiU1ZIdVdPc1d6YXZvWS1t?oc=5",
-          "source": "台灣好新聞",
-          "published_hkt": "12/22 15:04",
-          "related": []
-        },
-        {
-          "title": "TWA00 加權指數- 台股跌853點，瑞昱與機器人族群逆勢漲停- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JeDR0cVBKdmU0N0Fua1VaQ0dwMkE2SGlRWFplajN5Ym9CUnYzWDJyeHdlekZBUVFtV0RQcG9ZOEVZU1ZOREVwaG9FQ1NXMWx1eVktX3hZZEg?oc=5",
+          "title": "TWA00 加權指數- CES剩兩週，機器人先防這暗坑- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CTVpsUnRxdFVEVlFUUU5oWUN1eVBBRWlOMGxRN2h3R2Y1STZtNkJsaDgtT1pIRHlVdFpYeU9kRnQtNDE0THljVThOalRpQ2pPVzZUNkJTeUc?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/22 14:33",
+          "published_hkt": "12/22 21:13",
+          "related": [
+            "^TWII"
+          ]
+        },
+        {
+          "title": "TWA00 加權指數 - ㄍˋ 迫冰ˋ 茍 有一天泥灰備嘎薯 向是蕪冥獅 - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SX0E1S2c0SS1WeWhwbXFMdzliWmlQZEdEY2dyZUh2NTNWMGRQSkZFUUpIcnJSU21HQllDTVZnR2VheFFLVjJEbVcxb1ctTktOOWVKRVRfc18?oc=5",
+          "source": "CMoney",
+          "published_hkt": "12/22 20:58",
           "related": [
             "^TWII"
           ]
@@ -212,58 +214,56 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-22 15:14 HKT",
+      "updated_at": "2026-12-22 21:45 HKT",
       "news": [
         {
-          "title": "亞股走勢丨日股低收425點 止三連升",
-          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQNl84RUNuWnV0NElmQTlESGEtWW9NZjd6RXQtNE5VRW9OMTJuU0FSSnItdldiU3VPLVNHaVdYUlE0UlJpM0R2RDZuaXBxcjAxU2pVdFdFRDZXRWhDTVhFRzlUOWI4YWVsLVlnNUJqSXJ0OVBLTTVFX2NwVzRKUzhqNnYzcVJ4YWc3YllaMWRrZ2NKMmVWTkVCVW9DTFVZVk5ZeTU5bVV3Vk9vdkIzUXZydzBGMzdYNUVLMUtmaGM1UkY3Rk9HMFg4NzBkRTl4WDZfdjQyMm1VT1lWRVF0Z1RZM1VITHVBeUFnYzEzWXVXMjctcnhQdk1kR2FPekNiTksxWG9ETk9RSndGelNSdXJFMW9KRTdnUFJmcEZQZ2h3?oc=5",
-          "source": "信報網站",
-          "published_hkt": "12/22 15:10",
+          "title": "本周基金市場前瞻| 晶片與資安領軍反彈、油價重返90 美元：資安、科技與能源的三線布局｜豐雲學堂2026 年 12 月",
+          "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxOZWloVmxlNTVMaHNvTGFDSEY4cGVxZ0tZdEpoNDFsUzRKcG5yVXBzUnlRREN1RGFTZjRkNjF4MmhRU0ZrNUx3WmtLcHpuY1BfUG5fSDZFXzg1MjUzQThCVlJmbmpiSERrMXRxZWtlUUplQWV0S3ZmT1N4Z01CVloxdWxtNFpYUUw3YmR1N0JHZ0s4akh2UjdfTndYMVpmdTZuYmhhTEhXVUtmbWxETm9VSktUS1Zfc1ZsRDdkaWUwN3NXaUhGT28zMFptMVlXd0hGZlpOTHJsbm5QMk1vNXhnejRGbHVYbWZQUzNHRl9UVVN1ZVVaelljbjg0NU9yYVh6RWlMQXFLQk1KcVZJU0hpNmF3ZjFrSnVCeTdRdzR0VjZnbnk1RFN2QnNXOFAydVBrUW5mVGZqMVp4OWtiVFd3WDJ5UjdTTmdpVGxMQ0VkZTNWUlJlYzhSUnFPT25IX1NxcS1nRXQ2OVlBWTgyMmd6SVMzVHNFRE5vRHdoUjRzbFVhV29vRkhIUmNjTkh5ZGtiaGJ1N016MzJ3UDVNS0ZNMERrenJlVkVQQWFhcTJCYXdsenFiRldhV2RjSU1MWEUydkFnazhPUVd4MkxiZjBWcl8wbGsyYkxLeElPTXZsWURsWWlPQ3laalUwS0V1dlAwTWJQWmpLSGNNNGFHcG11S0tSaHpJdEI5Vmt6YmJJT3prcnN5eEs1MDN0YS1KTFE4bTk2MVF1Uk40OHFEX3MyVGxkLVBfSURo?oc=5",
+          "source": "永豐金證券",
+          "published_hkt": "12/22 18:31",
           "related": []
         },
         {
-          "title": "日韓股市收跌，KOSPI跌2.21%，SK海力士跌逾5%",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaG5BWllxclBPMFRfOS1rd0F3N2xXdmt5dV9XYkVHQnRvNndrckwtUGFhZjZmc2dzbXpOdDBBZzlSTEF4RklSTGcwRG55M21XMTRFRl81T2pxQ0xIRi1qLW81NkpaYTM4c2Rqb18xS05KNUZ2bVRtRXF1ZEpkWDdMb0VuY0llR2RZcTFMYWVIb2hQNnhvQVRFR1gxTE1VRUsyQldiU2pZd2RUclBOQXh1aWZzX2xKeWM1MnZ6SUdtc096THFIN2hnLWlzSDR0UVlBV0p2cmlpSjY4T203c3JJNQ?oc=5",
-          "source": "TradingKey",
-          "published_hkt": "12/22 15:05",
-          "related": []
-        },
-        {
-          "title": "日股：美收緊先進半導體出口管制，日經指數週二震盪收低0.69%，鎧俠跌逾1%",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTVLQlR2WmlMNXM1UkhhUEcyYnh6LU9wSVlITDFIbnlPcjE2VzZfanJ2eXg1YWdzNTV2Yk5nSkpLS2JESENxRjEyaEJ0YlhNOVpVdFU4Wnk1ekxuSHY2Y0lmRE9iTHVTazJ0OUh5VS1JZG9zNnl1UWJ1d3B2aXlET2pLU1djbGtR?oc=5",
-          "source": "富聯網",
-          "published_hkt": "12/22 14:58",
+          "title": "《日股》半導體股承壓 日經收跌0.69%",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEJHbUZvcHBmMWY2Rl9ETkg1dmRxQlc4bmIwZFZZVkhjemFPVktpTmlRLV91U3JXWGd0eGRsWDVCSUc4OEV6LWtDYWhNZjJvamtxUkJUMzNnQU9UcG1UMTMwTE1HTkdSVDItbC15dDZ3MUo0M3RhUWF0aXNtMTNBbW5rd0RBaW9uMkVmODZCU1lCdw?oc=5",
+          "source": "台視全球資訊網",
+          "published_hkt": "12/22 18:20",
           "related": [
             "^N225"
           ]
+        },
+        {
+          "title": "亞股收市 | 「聖誕行情」遇逆風！亞洲科技股集體受壓，台韓股市雙雙跌逾2% 作者 Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOSWlvRENDbGtacjRKMkFOSUp1aGJqMnRaanlIakhuUzBtb24zVWhfRDJtWUpXbDI3UFNEQW1tajJnUl9KMGNqbWd5MzdWUzJSdTB0cjhOS19SNHoyZ0lXRi1BV0ZoazRhWWNFT1l4c0s?oc=5",
+          "source": "Investing.com 香港 - 股市報價& 財經新聞",
+          "published_hkt": "12/22 17:33",
+          "related": []
         }
       ]
     }
   },
   "crypto": {
-    "updated_at": "2026-12-22 15:14 HKT",
+    "updated_at": "2026-12-22 21:45 HKT",
     "news": [
       {
-        "title": "區塊鏈遊戲Gala跨鏈橋遭駭約580萬美元 GalaChain與以太坊轉帳全面暫停",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NTndlWkRyVkNibWtwUmZqVnpzUW1Kb3d5TzZZMFB6aUl4bmtQYlFodno1YXBqWVBaQ2U1V1c5a2Fka1dCTktNQWlRNk5hZ1k?oc=5",
-        "source": "品傳媒",
-        "published_hkt": "12/22 14:52",
-        "related": [
-          "ETH"
-        ]
-      },
-      {
-        "title": "熱門幣ONDO再跌近2成 法院認定創辦人母親為合法執行長 經營權之爭未落幕",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8yQU5peGcxNF9aNlYtUVB0TWoxenpnNDgxa2dsa2dnVHlIcE1RclVkRkdYNXQwRmx4WVpTUzBHRTlNLW9zejlvY3hUdldYakE?oc=5",
-        "source": "品傳媒",
-        "published_hkt": "12/22 14:51",
+        "title": "以太幣2027年度價格預測：機構採用步伐超越價格漲幅，ETH能否回升？",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSUYzMVhfMF91Z0N2TmVJTHNualZ4aGpEd3FvcGl4VlhYdkZzemJmU1EzT053NWJNN0lYTU96ZWZCa3ZBU09KWTNtYWhvRWFxdFB3S0xja2NqYThLendwT1hQOXIzMEJCMWxmWFU1eWpOLXVuZm1vaWh5aTBqcEtzeENxT3FOZER3bGdZWXhMakF4TXE4WUNwMDRpUEVIdEYyQUpCU3dJbENfdnZhOFU1Qm1tS1ExMVQwUnVhZXR2SG9JeEFEYTdocmFLcGc4d0o5dEZ3NEZrRGhHS0czQXNLTVRuN3VwRnpFV2hJVk5QNzdaVldzSG1iNWt3?oc=5",
+        "source": "www.tmgm.com",
+        "published_hkt": "12/22 21:23",
         "related": []
       },
       {
-        "title": "BitMine結束76週連續購買，影響能有多大？",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSTXdGRTdnaE4yZkVuSXhnZzIxRmVibVZXcUl2UHhCaXVlRTVwTHlQREx1cmVQNEs5eGU5eHFsdm9PemExODRZWjMzTE9TaEE?oc=5",
+        "title": "VanEck擬推代幣化政府貨幣市場基金，主要面向穩定幣發行商",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PLW5JdWRQaFQ0VW4yanBSeDk1VkM1RkIyVDhxd0hyNlJub3FnLW9TUkZaR3JsZzZQZl84bkg1UFVyUlBEcERkS3V0dDZVYVk?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/22 14:05",
+        "published_hkt": "12/22 21:00",
+        "related": []
+      },
+      {
+        "title": "VanEck擬推面向穩定幣發行商的代幣化貨幣市場基金，向SEC提交招募說明書",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGdmFyZDJ3ZGRDVFc3bktUdzQtVXY3MFl5bUtFSThiZzdJSlpPZzMwX2JoZmFRSHNrNk1EUVZ4ZmJ5eklwQ1o0dG5LVndoLVE?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/22 21:00",
         "related": []
       }
     ]

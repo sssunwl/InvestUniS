@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-24 00:14 HKT",
+  "updated_at": "2026-12-24 03:46 HKT",
   "us": {
     "stocks": [
       {
         "symbol": "MU",
-        "price": "$764.4",
+        "price": "$768.5",
         "pct": "+0.00%",
         "dir": "flat"
       },
       {
         "symbol": "NVDA",
-        "price": "$136.0",
+        "price": "$139.0",
         "pct": "+0.00%",
         "dir": "flat"
       },
       {
         "symbol": "AAPL",
-        "price": "$341.0",
+        "price": "$342.7",
         "pct": "+0.00%",
         "dir": "flat"
       },
       {
         "symbol": "TSLA",
-        "price": "$391.1",
+        "price": "$394.2",
         "pct": "+0.00%",
         "dir": "flat"
       },
       {
         "symbol": "SPY",
-        "price": "$729.2",
+        "price": "$732.7",
         "pct": "+0.00%",
         "dir": "flat"
       }
@@ -140,32 +140,32 @@
     "stocks": [
       {
         "symbol": "BTC",
-        "price": "$46,659",
-        "pct": "+3.08%",
+        "price": "$47,055",
+        "pct": "+3.95%",
         "dir": "up"
       },
       {
         "symbol": "ETH",
-        "price": "$1,497.8",
-        "pct": "+2.03%",
+        "price": "$1,514.0",
+        "pct": "+2.49%",
         "dir": "up"
       },
       {
         "symbol": "BNB",
-        "price": "$449.3",
-        "pct": "+1.83%",
+        "price": "$453.1",
+        "pct": "+2.26%",
         "dir": "up"
       },
       {
         "symbol": "SOL",
-        "price": "$58.51",
-        "pct": "+2.15%",
+        "price": "$59.26",
+        "pct": "+3.04%",
         "dir": "up"
       },
       {
         "symbol": "XRP",
-        "price": "$0.7620",
-        "pct": "+2.83%",
+        "price": "$0.7717",
+        "pct": "+4.15%",
         "dir": "up"
       }
     ]

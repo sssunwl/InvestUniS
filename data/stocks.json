@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 15:44 HKT",
+  "updated_at": "2026-12-23 20:00 HKT",
   "us": {
     "stocks": [
       {
@@ -38,32 +38,32 @@
     "stocks": [
       {
         "symbol": "0700.HK",
-        "price": "HK$362.8",
-        "pct": "+5.28%",
+        "price": "HK$360.6",
+        "pct": "+4.64%",
         "dir": "up"
       },
       {
         "symbol": "1024.HK",
-        "price": "HK$22.90",
-        "pct": "+0.70%",
+        "price": "HK$22.76",
+        "pct": "+0.09%",
         "dir": "up"
       },
       {
         "symbol": "9988.HK",
-        "price": "HK$84.15",
-        "pct": "+3.25%",
+        "price": "HK$83.85",
+        "pct": "+2.88%",
         "dir": "up"
       },
       {
         "symbol": "3690.HK",
-        "price": "HK$71.25",
-        "pct": "+4.24%",
+        "price": "HK$70.95",
+        "pct": "+3.80%",
         "dir": "up"
       },
       {
         "symbol": "1299.HK",
-        "price": "HK$73.10",
-        "pct": "+2.02%",
+        "price": "HK$73.05",
+        "pct": "+1.95%",
         "dir": "up"
       }
     ]
@@ -140,32 +140,32 @@
     "stocks": [
       {
         "symbol": "BTC",
-        "price": "$47,278",
-        "pct": "+5.37%",
+        "price": "$47,201",
+        "pct": "+4.36%",
         "dir": "up"
       },
       {
         "symbol": "ETH",
-        "price": "$1,523.4",
-        "pct": "+4.92%",
+        "price": "$1,518.4",
+        "pct": "+3.53%",
         "dir": "up"
       },
       {
         "symbol": "BNB",
-        "price": "$450.0",
-        "pct": "+2.70%",
+        "price": "$450.6",
+        "pct": "+1.95%",
         "dir": "up"
       },
       {
         "symbol": "SOL",
-        "price": "$58.88",
-        "pct": "+3.45%",
+        "price": "$59.03",
+        "pct": "+2.95%",
         "dir": "up"
       },
       {
         "symbol": "XRP",
-        "price": "$0.7706",
-        "pct": "+4.02%",
+        "price": "$0.7651",
+        "pct": "+2.89%",
         "dir": "up"
       }
     ]

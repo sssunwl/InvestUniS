@@ -151,32 +151,32 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-23 14:25 HKT",
+      "updated_at": "2026-12-23 14:49 HKT",
       "news": [
+        {
+          "title": "TWA00 加權指數 - ™ 收最低是尛 - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaYnFmd0lEUUF5dHUwRE8tTThiYWVFOHFiWFlaZW9oWURGQzM3UVVkS3hOZVhBNzI2SjBuODM1UE5sZGRKb0NIQTFySDFKTWRZenUzX2x4WWY?oc=5",
+          "source": "CMoney",
+          "published_hkt": "12/23 14:24",
+          "related": [
+            "^TWII"
+          ]
+        },
+        {
+          "title": "輝達遭降評、晶片管制升級 台股重挫1396點失守3萬8",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45dnVUNTAyWlV3U01vVWdSNDUyZUF1dndYRzhGQXVnV2lqaXFxY1UxUk9ZYTcyQm5XUU03UVRjWmVlZ0lORkpfdW9hZGdiVW1yY3lBTXBTQQ?oc=5",
+          "source": "台視新聞網",
+          "published_hkt": "12/23 14:12",
+          "related": [
+            "NVDA"
+          ]
+        },
         {
           "title": "收盤速報／櫃買由抗跌轉重挫 跌4.63%超過大盤，信驊、旺矽、精測收跌停",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nQmROODAzMTRsendWamRtNl84RW1IeTVPVnFseldNSV9xSTh5YXphT05OaHlaaDFjbGFBbFBmYkprQWh2NzM1a1hFV2xGOHNkcVp6dTd3?oc=5",
           "source": "優分析 UAnalyze",
           "published_hkt": "12/23 13:59",
           "related": []
-        },
-        {
-          "title": "台股重挫1396點失守3萬8 台積電跌80元",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNU0YzdEY1cmNnTGhyUkpXS2lnX1JkZE1Oem9RemQ4a1dEeVQyeElVbWs1N2RyY2pWMnZadGRaQ1R6U01adGRlNDNpNUQyaE5VQ2FDLTBNVHRHTlFablZlYzdYclBhVmRDbmpiSlBqNDRoSW4ydEkzaThB?oc=5",
-          "source": "美麗島電子報",
-          "published_hkt": "12/23 13:58",
-          "related": [
-            "TSM"
-          ]
-        },
-        {
-          "title": "台股重挫1396點失守38K！台達電退出千金俱樂部 台積電大跌80元、聯發科、日月光挫半根",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuSE9oT0ExLVNpX3E1ZWFDSlVZSk02UDhpV2lJbzZGZUxzd3puQ01ocnJoSXZKTEh3MHkyN0FZWmdpbV9jcHE4NklPRQ?oc=5",
-          "source": "FTNN 新聞網",
-          "published_hkt": "12/23 13:47",
-          "related": [
-            "TSM"
-          ]
         }
       ]
     }
@@ -238,7 +238,7 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-23 14:25 HKT",
+    "updated_at": "2026-12-23 14:49 HKT",
     "news": [
       {
         "title": "幣圈麗盈：12.23比特幣（BTC）最新行情分析及操作建議解析",
@@ -250,19 +250,19 @@
         ]
       },
       {
-        "title": "BNB 價格、圖表、市值及其他指標",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95Yi12SDhGUU1DMHdlUlV5ZXBzOFd0NVI5OVhwY1pyZHJOaEI5M3hUTUZVdHpsaW1uckktN3doMkRTMDhOVDVvV1NUZm1RczJ1TjVERlBIYnpKdWs?oc=5",
-        "source": "CoinMarketCap",
-        "published_hkt": "12/23 12:25",
-        "related": [
-          "BNB"
-        ]
-      },
-      {
         "title": "Claude密碼學筆記公開：一句稱讚讓ZEC暴漲25%，比特幣也衝回4.9萬",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKNDdCN0Y0ZTZKWGR6X1NQMXlzc2ZkMl9hV2RWaDhzRVphTGxmcXJKR2FjUkt5SFNVQ09jUXRwTGQzVk9FWGVFOW5oMEl3RkNEcml3T3ozem9BTmxJM0RPa1N4Zm9tSExIckVtVVhn?oc=5",
         "source": "加密城市CryptoCity",
         "published_hkt": "12/23 12:19",
+        "related": [
+          "BTC"
+        ]
+      },
+      {
+        "title": "以太幣ETF連3日淨流入約1.19億美元 貝萊德ETHA吸金、比特幣ETF續失血",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ScUVEcjZ3UXZIZ0FXTDlNMlBIbTJ4eFdUUXNEX0FBSWk1RDA3c2lPQ1FRcWlQZTRjUF90SHhGd3JMcVg5Vzl3YTZlX0p2NmM?oc=5",
+        "source": "品傳媒",
+        "published_hkt": "12/23 11:50",
         "related": [
           "BTC"
         ]

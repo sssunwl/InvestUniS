@@ -237,36 +237,30 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-24 23:47 HKT",
+    "updated_at": "2026-12-25 03:26 HKT",
     "news": [
       {
-        "title": "Hyperliquid 12個月收入7.48億美元，超過以太坊、Solana、BNB Chain合計",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3N1k4clozZ3FvVG1kQWs0blo4eXpVUmJZMFRzNGJaQnZyV0R6UzFnaUJIeC1pZGtITHNFUWlrN3llMUlGdExtZXVpMFIwUmc?oc=5",
+        "title": "Butter Network漏洞利用估計損失約320萬美元，約280萬美元來自約179個錢包",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83UTJxX3NnOUE2cnhzdmczWGp5WWNiaEZUc1UyTmJrZGJsTDBPM1JsYlktSWF6dkZuMlA2OWJSUzBOZ1Y5MDdmVF9aX2FwaG8?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/24 23:01",
-        "related": [
-          "ETH",
-          "BNB"
-        ]
-      },
-      {
-        "title": "今日美國比特幣現貨ETF凈流入1419枚BTC，以太坊現貨ETF凈流出9002枚ETH",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqZU5IY3BuSlVFTnB5ckV1Nk83STFoUmNUVEt4a1RmTDZnVGlDUDBxeThMdG90bWQxaFRrNXVCT19rNmRsMUVhaU9lV0xIWWM?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/24 22:30",
-        "related": [
-          "BTC",
-          "ETH"
-        ]
+        "published_hkt": "12/25 02:01",
+        "related": []
       },
       {
         "title": "比特幣跌了一半，這五隻加密股票卻上漲超 20%",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWnprWnhUVC1CUHBNb3dxWWU3M1JHS1RnRVIyWjVPQTFiMlppR19JSHozeHJBMkJ3Q2FZYTVVY2dFTko3NTFlYnFLWkluM0Y4cVRjTzU2Yk1VZE5WMTBEdXctOG82bVlXQU93cGdVWk51YTVUR21CSzNlbnlwWHkzU1N0V0tFZw?oc=5",
         "source": "PANews",
-        "published_hkt": "12/24 20:06",
+        "published_hkt": "12/25 02:01",
         "related": [
           "BTC"
         ]
+      },
+      {
+        "title": "XRP 瑞波幣價格、走勢、市值和最新消息",
+        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPdjh0aWh1MDJXbzZZeE1LYUVaR0pzNUhfNkt4TUVWNVU0ZlZ3NHEydVB0OFVhVFgwTFpSQjJZLXUxMkxMc2hQX2dVZjJwWS00OThXN1NFaF9ILVRtRXIzZ2MxUEcxMVE3VkNMcFZ4d3U4cWVTWElXT2RsUW9CczQtUUNlZUZKY3c2bVZfTkxUanRTVFNMbDI0aEhZS1NHOXB6UWRtSmNHeDBPR1BXeWV2T2czSlVrbE5uSE5mc1FWQzd1N0ZOWFU4ZTFFMHVNV2pSemFjd2x5aHdPS0hFTlE2M3BPU3JRbW9fSnJZSl9hTEU0bW1NX29taGRkcEY3RTMxSkFPckZlMkhPckRtVmRONl9saVlIeWxiZjk2cDYxRlBLWlFIQjZVcThkbmo?oc=5",
+        "source": "Moomoo",
+        "published_hkt": "12/25 01:50",
+        "related": []
       }
     ]
   }

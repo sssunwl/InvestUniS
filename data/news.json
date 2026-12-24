@@ -83,7 +83,7 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-24 22:29 HKT",
+      "updated_at": "2026-12-24 23:47 HKT",
       "news": [
         {
           "title": "港股收評：恒指漲0.46% 科指漲0.81% 內銀股活躍 應用軟件板塊走強",
@@ -150,35 +150,32 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-24 22:29 HKT",
+      "updated_at": "2026-12-24 23:47 HKT",
       "news": [
         {
-          "title": "TWA00 加權指數- 台廠擴大布局AI與機器人，訂單能見度攀升- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92RFMzYmxOMXBwX25pMU90YkxvNVpSUThqOUlwRG9RYnljaVJ2aUpXVjdtNlFFYXlPN2hkbmxkZ3Jmbk9lNGlJM3o5VHBWOGlScldmbE02UEQ?oc=5",
+          "title": "TWA00 加權指數 - 漲幾點！🤔 - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MS0JpZExOaEVhTU9NM0NjbzIyRTlQd2Q3aEVKYjJ6a241UlI5dGREbU4zSEpiZHdOWk82MHBMaVgtTWVBTDIwWmhmaWpDRmZlMDZkYjdPemc?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/24 21:32",
+          "published_hkt": "12/24 22:44",
           "related": [
             "^TWII"
           ]
         },
         {
-          "title": "TWA00 加權指數- 台積電獨扛、資安尾盤集體跳水，這根平安夜紅K藏了3個假象- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nd19qYmtVS3BIV2RRQVNiRDhpa1NJa2Vta3lNR0xBU29HOFNsZ0NJbFNkbXdtVy1SdlBPXzV2NlRZR0dxZUNVaWhkazlZLVBSeHJVVnRVSC0?oc=5",
+          "title": "TWA00 加權指數- 台股這波，到底像哪一次？ - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FVmFmTXJWNkJfemdWUlIxR0J6ODlNbzlycExOSF9HUW94VUloVDVnVFdYZjBfOXRWRmJ5aWtVRzhJelBwTTFFOUxSbndjLWhoLVF6SGFyN1A?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/24 20:51",
+          "published_hkt": "12/24 22:25",
           "related": [
-            "TSM",
             "^TWII"
           ]
         },
         {
-          "title": "TWA00 加權指數 - 好兇啊！要逼死誰！下去跌停板！🫰😉 - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XaXZoWVE2Zm5RWEhCUHg4OENXNmlJN3EyOUM2RFNsTzl4dUl6dHVzUGxObVBqWjBFZU1JSG1UbWdfQ2NVM25iQnVyN3BHLTFHNF90aUVHbVA?oc=5",
-          "source": "CMoney",
-          "published_hkt": "12/24 20:42",
-          "related": [
-            "^TWII"
-          ]
+          "title": "1224籌碼放大鏡",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSYlQwVFc3Rm9CU19kTE9PZVd2Z0hIcGZCdW5SQm9RVkhfRm9jeC1oWHJvRFA4aHFHX2g3SnFrZlYxenpPMFRBUzFoYnRydEpKZHFkVGNYYkRIYW5wZEHSAWNBVV95cUxQcDZyVEdGLU56UDA1WHVYQzVsUzRVMGkwMUl2bzNRY1c4RjZBMFl6ZVZ6cjNUY2FoRFZXek5xZU1LdnZyNno2Qko0c3BzeXA0Zzg3Vjc2ZzdvaXVUeWd3d3FpMWs?oc=5",
+          "source": "vocus",
+          "published_hkt": "12/24 22:14",
+          "related": []
         }
       ]
     }
@@ -211,7 +208,7 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-24 22:29 HKT",
+      "updated_at": "2026-12-24 23:47 HKT",
       "news": [
         {
           "title": "《鋒燦晶算師》台股震到受不了？他靠「日股二刀流」年賺逾130%： 鎧俠狂飆63倍、東證本益比僅16倍",
@@ -240,29 +237,33 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-24 22:29 HKT",
+    "updated_at": "2026-12-24 23:47 HKT",
     "news": [
+      {
+        "title": "Hyperliquid 12個月收入7.48億美元，超過以太坊、Solana、BNB Chain合計",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3N1k4clozZ3FvVG1kQWs0blo4eXpVUmJZMFRzNGJaQnZyV0R6UzFnaUJIeC1pZGtITHNFUWlrN3llMUlGdExtZXVpMFIwUmc?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/24 23:01",
+        "related": [
+          "ETH",
+          "BNB"
+        ]
+      },
+      {
+        "title": "今日美國比特幣現貨ETF凈流入1419枚BTC，以太坊現貨ETF凈流出9002枚ETH",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqZU5IY3BuSlVFTnB5ckV1Nk83STFoUmNUVEt4a1RmTDZnVGlDUDBxeThMdG90bWQxaFRrNXVCT19rNmRsMUVhaU9lV0xIWWM?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/24 22:30",
+        "related": [
+          "BTC",
+          "ETH"
+        ]
+      },
       {
         "title": "比特幣跌了一半，這五隻加密股票卻上漲超 20%",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWnprWnhUVC1CUHBNb3dxWWU3M1JHS1RnRVIyWjVPQTFiMlppR19JSHozeHJBMkJ3Q2FZYTVVY2dFTko3NTFlYnFLWkluM0Y4cVRjTzU2Yk1VZE5WMTBEdXctOG82bVlXQU93cGdVWk51YTVUR21CSzNlbnlwWHkzU1N0V0tFZw?oc=5",
         "source": "PANews",
         "published_hkt": "12/24 20:06",
-        "related": [
-          "BTC"
-        ]
-      },
-      {
-        "title": "XRP和XLM價格目前將走向何方？",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQnY2V0stWXNadDhzQkdJMGg4TVE2TlY3bWtUVzdNVEJIN19KVUZGaHIzNHJYclg3cl96Z2lLLXRzQzlDVG9yZU05eDlxY3JMQ1JwZVpPS0pFTFN0clBpdkhnZXdjRlBZNWpLRVV5ZUZtejRHOUtwSDg4OG1WVHRaWW9RWXp0OWlqTUo4SEthZ3FPbzhKanlhbFhnaG1ySkdESnpqSWFrd09JWWM5S2F3dE11cW95d0Y1WjBsWnJKWm1lRklfV3J4ZWlOZ3lCN0ZpT0pQMXRneWJGTlBVcEI1Z1Rnblh4VDUwbFZNTGg5NUMxV051elVZ?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/24 19:52",
-        "related": []
-      },
-      {
-        "title": "比特幣是否正準備重返50,000美元上方？",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZ3Q2N2VMT0lmekNWRDhuNGhhYU42QVZnMGhjOWttVTcxUWJ4Ny13VzNPb0QzRVRYN2RELXZRYU5kTFpiUkJ0TjJZdmtLMnRSS0JHQ2FjVjRvMkNGT2xtbXBIcWI4UFlaUkFCRjZmdzJmSWxmbDQ0cWZDVkMzQmRaWkFlVDg3ZmpNNk50Wm50NUh1VEhIdHJteTYxYkhZenJEbkx0UERBemRwamF5anRqLUJrNGRCaEtKQXlEc1Z3eG1wbUpMWlFhSGVmaDVpLUhzMTRuX3Y5RFhyWi1LNElxbA?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/24 18:55",
         "related": [
           "BTC"
         ]

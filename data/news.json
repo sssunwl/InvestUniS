@@ -149,22 +149,13 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-24 14:35 HKT",
+      "updated_at": "2026-12-24 14:58 HKT",
       "news": [
         {
-          "title": "TWA00 加權指數- 微星品牌價值達2.26億美元，連續三年成長- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mVnlicmJxcGMyOGI3djl3ZWVtTmtlYVZpQXRnTkx1MTR4czZlWTNrRFZrQUFtTjlNM1FkVU5iZm1fUEdvRFpEbnhaeGVjc1F6bmY4b1RCMTg?oc=5",
+          "title": "TWA00 加權指數- 12/24權證市場資金異動日報(篇二) - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02Q1IyRktuSXZZcDlzdlFFbVRwdnlkbWtzaHlCaW5OS2ZrSEpLQ0ZESVU3WEQwc0dwWG0tVTZTS2h5QUU5YzVDTksxV2J3anFPWGNGcGc1ZFc?oc=5",
           "source": "CMoney",
-          "published_hkt": "12/24 14:07",
-          "related": [
-            "^TWII"
-          ]
-        },
-        {
-          "title": "TWA00 加權指數- 美晶片新法過關供應鏈迎轉單與原料挑戰- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45Wi1FRVhYQnQwR2t1Rl9MaXhINmtFZi1WQXFLU0d6enBDQU1qbWVGUlZWN0VuQ3Z1WXlPTmVPaGpqVTZVR2JIMVhRZG1CZS1sV3E0bUdYOUk?oc=5",
-          "source": "CMoney",
-          "published_hkt": "12/24 14:05",
+          "published_hkt": "12/24 14:01",
           "related": [
             "^TWII"
           ]
@@ -175,6 +166,15 @@
           "source": "PChome Online 新聞",
           "published_hkt": "12/24 13:49",
           "related": []
+        },
+        {
+          "title": "台股勁揚768點重返38K！台達電飆4.55%歸隊千金俱樂部 台積電、鴻海、日月光齊漲逾2%",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfdWtmQVVSMFFDeEMtQUJFd0JiRS00VWN6U2JuVmUtX0lKRkRRZXhGdkt0c3RiamxRYmF2RGRlSEFlSGd5X0JPNXU2TQ?oc=5",
+          "source": "FTNN 新聞網",
+          "published_hkt": "12/24 13:48",
+          "related": [
+            "TSM"
+          ]
         }
       ]
     }
@@ -240,8 +240,17 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-24 14:35 HKT",
+    "updated_at": "2026-12-24 14:58 HKT",
     "news": [
+      {
+        "title": "創歷史新高，以太坊流通供應量2026年以來增加近100萬枚ETH",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1clFpSHNVNEFTXzJHLW0zVXVON1pJeEFBS2E5VzFfeUdlaUVTWGJUTDEyRXI1dmMyZzNpd3M4MkNHTTRDd2NtWU1tRkstNjQ?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/24 14:30",
+        "related": [
+          "ETH"
+        ]
+      },
       {
         "title": "土耳其加密交易所Paribu恢复提现，承诺承担1360万美元被盗损失",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HNnM4R29LdktDeWs5VUFRTVo2MnVRR3J5OUFyUGZfMV9KekRURVB0Y19xdS0wN293azZ6UTNqd1djanNxOVp2RDFMMUlhd3hGVU9CV1I1VU1zN3dDSmZwdjhodUx3UQ?oc=5",
@@ -253,15 +262,6 @@
         "title": "比特幣單週反彈7% 市場情緒卻深陷「極度恐慌」",
         "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQOHZINk03SEdmXzhFTkVZeHFUVEUtdzJfUmdwNWNwOGhCdFJKeFBha1gzRnhNcWthZkV1TENKUVhkc0Raa3k1MHZUbTljcUlBa01oOU1VU0FTZ0tCbGM2ZjVIbVYya2ZpdG91S21iU0pQa2Rjbl9PS0lobWVVRzBzTlFBWEl0RFhuSGVPc1Rtak8zektwcjRXaTNnRVAyMVBHT3ExY2ZWNmRZS21EaWFFSVN5TDN2X0VnQzhxWGp0SV9MSUQ2aW1NX3NyVURuUmppODA1aHlQLUhpS3JOTTlGMktSa01IMWdWWXNtMllsYmRYeXJDRUw2WlhqNzh5bGdkTW5KTlcxTk9VYXZnQnpKY0pBcU15U3h1RGVaaTdnc1JvNzBKbjlobnhiWGhRRFYwWlNYT3JMUi1IS1dSejVVSy1uMU5kajJUT1M3Ykl2X2VYcXhGV0dJMA?oc=5",
         "source": "商傳媒 - SUN MEDIA",
-        "published_hkt": "12/24 12:52",
-        "related": [
-          "BTC"
-        ]
-      },
-      {
-        "title": "比特幣單週反彈7% 市場情緒卻深陷「極度恐慌」",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02TlA3LUNmSFdBRGVXUk1idnBIRk15UHhYcDBmNEtKVGpMcEJzYmpFd3BYNXVCTUlud1J2UHBXNkREQ2lBZlB6SnNETmprbFU?oc=5",
-        "source": "品傳媒",
         "published_hkt": "12/24 12:52",
         "related": [
           "BTC"

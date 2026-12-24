@@ -27,27 +27,27 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-23 11:26 HKT",
+      "updated_at": "2026-12-24 11:30 HKT",
       "news": [
         {
-          "title": "【11:16 即時新聞】大甲(2221)股價穩步走強，市場聚焦營收與獲利成長",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRGViTktTWENIaUhJY21uZnFOa3pRQjVJUlI0RWVtbDlrNjE1RkdrdE41R0NzdkJuaGJTZU1KZVkxUi1ZdVpTTXI4TndySWQyendSQkx5cThVWGQ1Q19QWWtuenFNODR2eHJMaHdBQ19tSGJLUkIyRUFPODJRMXppRnFKVkRuaXNRckF1cWpn?oc=5",
+          "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYk5WRkFBR0NQS1lXa3kwSklkc2phZDVLaGJBV3YwNzdSRTJxYnJVeFZiQlZnWS1jUWZKR3lTRFo5R1NiRzQ2MkRadFV5blY1SzY5RXprOU1WaWk5Tl9yQldCQm5RZUNBQldtdjlLUzREY1VEOGEzQ0R1YnBqNmN2cW5vSjYwZTlsZVl0MXNB?oc=5",
           "source": "CMoney投資網誌",
-          "published_hkt": "12/23 11:17",
+          "published_hkt": "12/24 11:17",
           "related": []
         },
         {
-          "title": "《金融》日股追蹤、美股延長交易 券商升級APP功能搶攻海外投資商機",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZFBMaTB6MzF2LWFncVZiSjBfOUt3NFJFcnRJZ3V3NVR3RUZzYV93cmxBaDF0a1J0cXZaTjczQV9XU25kUElGbi1LNzNZV2FPMFpJaE9UREtQQlpaOVJrY2dGMndxSmNmMlJxQVVSdlNOV0E5TlA3YnFYMWlXc3c0SzhMVDdWVzYt?oc=5",
-          "source": "富聯網",
-          "published_hkt": "12/23 11:12",
+          "title": "【11:04 即時新聞】台達電(2308)股價走強，市場聚焦AI電源需求",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeTFENEk2ZTNpekF1WFVGRjRJWDUtSkpWZHZxM0lDUVEyOEhqaHY5LWMyM3dDUTlaaExIMHJobV9KQXdMSFZOT3hoUkZCRlBKNG54Y0tJUFhtRDZpTXB6dk1GbXZOcGxJcTliXzRMRy0tR1oxUVVQRU5mc3NsOEs5ZDZUNVAtUE1fd3V1Vlpn?oc=5",
+          "source": "CMoney投資網誌",
+          "published_hkt": "12/24 11:04",
           "related": []
         },
         {
-          "title": "【11:07 即時新聞】信邦(3023)股價走強，市場聚焦法人與主力同步偏多",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdWxheW5KcTluOWFpNlFKYlE3RllkRFdJYmRHbXRLN1BvNTk3UjlJQmhfMUlxOUhraHlyWnVNLVRIUzJSc2lRTkNFY2RTTDZMdU14MzJGb2Nvbnl5X0NfM0V5MVFrOGMxdWxLRzQyUm00V3VYN1dkbkVla3lKYzAzZzNoeVV5V2ZVUWlrY3Rn?oc=5",
+          "title": "【10:37 即時新聞】可成(2474)股價走強，市場聚焦除息後填息與AI訂單動能",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS2FYMFpzczRqb2V1RkxRMzZ5S2hWTnZ3YXVsanQ4R01Pd2djNTNhRWQzeEFrdGFUNEJhckRpX0NQRGJGQXRUeVctdW5lQ1o4cEhCWjNsaTg3bVhGU2JRaUtvR0Izc2ZPYVBGeEVRTXlQWDZHeVNsc041dWd5OUZ3cmxyNFlJczVXaTVfcnhR?oc=5",
           "source": "CMoney投資網誌",
-          "published_hkt": "12/23 11:07",
+          "published_hkt": "12/24 10:37",
           "related": []
         }
       ]
@@ -242,27 +242,29 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-24 03:29 HKT",
+    "updated_at": "2026-12-24 11:30 HKT",
     "news": [
       {
-        "title": "Bitmine 董事長 Tom Lee 認為，10 月加密貨幣崩跌可能與密碼學研究有關",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mOHkyWFNWMzY4bDlUSlpwX0lMb0tWUDd3RkxEaTdLdFVDdWNaVm1YS1N0bzA3R1Vra2NaUVdnMkFDNG9qeWRYRHY0a0l3bkpUQnAtV2hSZDk3Y1pFT2ZlNVhWRkc0UGtBV3oyTjNlR0xVeVRFc2M3VmxR?oc=5",
-        "source": "BigGo 財經",
-        "published_hkt": "12/24 03:05",
+        "title": "Drift用户起诉Circle案获法院受理，争议焦点为USDC冻结义务",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVMGFyT3ZMQXZPUTN5enBlQ0tvOVA5dkJaemR4U2FPTXlDZVJSWFB0Q2Q4UHAweVZWMzJtZU9HV3JWbmQxOEN1d3E0eS1SUnNxd0JSY1dIdWUxVDBxWDNEZG5ZQXR2QQ?oc=5",
+        "source": "TradingView",
+        "published_hkt": "12/24 11:26",
         "related": []
       },
       {
-        "title": "OWN 今日價格：台灣的 OWN 兌 USD 實時價格圖表和市場數據",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBrbjVjYTgtNUVrRWxSRGtHZllmZkVRWlk0aTVhYld6X0puOC1vTkFXbTd0VTd0c2NDbE1lN19scU9iR1E4TzlMbjV4dkY?oc=5",
-        "source": "MEXC",
-        "published_hkt": "12/24 02:26",
-        "related": []
+        "title": "Coinbase Wallet提示轉移曾發生轉出交易地址上的比特幣，託管遷移擬2027年1月19日前完成",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QMlVzUF84WTJ4RWJORjlITG9NUlllT3JSZkRhU19YaGJpU3dJY0w1aFdnZUxXVWJxR3JFMlBYQ3ZhWTY1T0M2MzlxV3hXUnM?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/24 11:00",
+        "related": [
+          "BTC"
+        ]
       },
       {
-        "title": "2026年表現最佳的十大加密資產",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWQ2VUs3N1NKdlZWc0xJdENBaEZ4b2VYLXg4VGMyQVctZWZpMGRRR3RaMWZXbDc1bXRZcWVIRURyUE9KaUNrWlplcDd3aURqd01TeHg0aEVoM3JONXRPVmljR1FnQi1yOHUwWnRsbTNvUW1yZ29Hc21hdmJpUXRiZE9iaG1qUQ?oc=5",
-        "source": "PANews",
-        "published_hkt": "12/24 02:14",
+        "title": "Glassnode：BTC正橫盤進入假期，突破可能只是假動作",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QdWZJV3d6WnVDQnFLaVhxWDBnTGo5bjRCVURKV1JRenc1cEx0QjBCVUtCaGhtSU95WmROVjQ1czUydjhwZzJYazVOeS1Fc1E?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/24 11:00",
         "related": []
       }
     ]

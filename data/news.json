@@ -150,7 +150,7 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-25 14:48 HKT",
+      "updated_at": "2026-12-25 15:18 HKT",
       "news": [
         {
           "title": "TWA00 加權指數- 台灣結婚數跌破歷史紀錄，跌幅不輸台股！ - 股市爆料同學會",
@@ -211,36 +211,38 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-24 23:47 HKT",
+      "updated_at": "2026-12-25 15:18 HKT",
       "news": [
         {
-          "title": "《鋒燦晶算師》台股震到受不了？他靠「日股二刀流」年賺逾130%： 鎧俠狂飆63倍、東證本益比僅16倍",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiVmlVNHhzVkZNQjVpb2RQRF9PRkM5TUZ3NG8wNHljMER0bHRZVG1OZDc4MFdNaUVScHNBVF95TGM2SHM1emp1X2RlVQ?oc=5",
-          "source": "FTNN 新聞網",
-          "published_hkt": "12/24 19:13",
+          "title": "耶誕節交投清淡　日股微幅收跌",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZV9NT0ROSkxiczZLcHJXbDM1UEt5aHctOU9hWW5DazJ0ZklfMlJyc1pfUVJNdEJ1OHdYNmhfU25ReVlGYnEwTHJIZDhJSjN6b09VdVlaczJYRG84SmNqanZhVnBZRXk5NmlTMjhpQkVZb3VLOEE5VzFfLXFWUzhjLUJDQUExWk9JaDlDRlBlZ1XSAV9BVV95cUxQLXFDWWVuXzlvWnZSM2xicEU0bjNiNDlmcF96VklsOUVSYXduYWRweXhKWWdRdlVBQnZCbTljdnFGRzlTZV9PWVAwV21YOXNRbnpacDBlRE5oalVIYUJ5dw?oc=5",
+          "source": "經濟日報",
+          "published_hkt": "12/25 15:12",
           "related": []
         },
         {
-          "title": "《日股》日產+科技股上揚 日經收高0.7%",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNXJucWNxNnc1VVlVQXU0QmtsaHZna2xJMHpUaTd4TEhjYURNZ1p3RUtSX2ExanE2aDhPWW9Ca0hVclZyc2I1TUNxQktIWTR6TWxzbERZYWctRW82RmdHZWhrejEyUi01eE5NMEZ4YnNJWHdzSVZLUHFDR2Q5TUVPeWxRS2k3LUo5?oc=5",
-          "source": "富聯網",
-          "published_hkt": "12/24 16:44",
+          "title": "韓股休市，日經 225險守 6 萬關卡，軟銀大跌近2%",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbXlMeUprODN2UVA1LU9jYTI3dXlTNVVPQXZKdFRzRmxxTGFWeXNWUThmR3JPTmtIeVN2MU11dTFndmVmTVJaVVdwU21teW5PemJiUlVDVk9QWGpiazRaQ1E1WjhBQ3d5bm1ZZE55SGQ2UEtjRlNvV2YxOGxHWDZabGIyQnVxSDZDaW9zNjd4QUhfM0FYdUdvMlBINGxBVXNvNTN6TjJtUHNOV1dTeU9CUmxHZmRKcVBrSFN5RXBJUHNKWHhfQ0ZrcTRrbW9WRnJDdlNrbGNyOW1TZ1B3eEY0?oc=5",
+          "source": "TradingKey",
+          "published_hkt": "12/25 15:08",
           "related": [
             "^N225"
           ]
         },
         {
-          "title": "美中延長貿易休戰 亞股聖誕節前走高",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VUlBXLU5RT0NrLXJaYlJFejBkaTgxRHJ2OTNqVm9mRVVHVGV5ZkJvdzdHd191d29zZGZ5R3d0bEluaXREVjluU1ZyNm9NMTN3cERsNXFpR0pKU3Qyd0tsT2N30gFnQVVfeXFMT2lpUmJSNlVZTWNZZThPdmRMMU5WeFBubFp3WmVSTjdXb1JwZGctSFo4bkFncHJlS3I3YUh0UGtTOTdDSHBBc0VJX3BKRXNsZlJ4NEI1bWZSMDNOd0paejJiS3NPZXJxOA?oc=5",
-          "source": "大紀元",
-          "published_hkt": "12/24 16:03",
-          "related": []
+          "title": "日經收盤跌370點！半導體股軟銀、東京威力科創領跌",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwZm9remlxV1lhcm1OU0dWUEtoOWRSZzQ5dk9CQk40b3FjMU1JcTZDZlhUTTlOYndfTUJUcTU3MlBxclk3cUpuSGNqbEc2MHZfTmR6UE1Fb19mTkJZQVNqdGZGbENTZHhpUWplbFJB?oc=5",
+          "source": "中時新聞網",
+          "published_hkt": "12/25 15:01",
+          "related": [
+            "^N225"
+          ]
         }
       ]
     }
   },
   "crypto": {
-    "updated_at": "2026-12-25 14:48 HKT",
+    "updated_at": "2026-12-25 15:18 HKT",
     "news": [
       {
         "title": "昨日比特幣ETF淨流入2.817億美元，以太坊ETF淨流入3640萬美元",

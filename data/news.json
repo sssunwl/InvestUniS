@@ -239,32 +239,28 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-29 01:20 HKT",
+    "updated_at": "2026-12-29 03:17 HKT",
     "news": [
       {
-        "title": "回顧2026：影響加密行業的十個關鍵大事",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5UE5kcEk0SzhFUTcyQU40alpHcDk3RlJhb2dYQ1ZUeUhuT1dXQ3l1NGVWamlremJ0LVRJUTk0ZF9QMjB5N0JaeEM2ZXFING8?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/29 00:34",
+        "title": "新投資人必知的2026加密貨幣市場下跌5個簡單教訓",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UVmpFd2NOcElibnZCQzJfUjRRY1ZzV3Y0ZmpUaTNrMzNzWm1nLVNVNFVyY011ZHdZeG9CNU5UYm5ITXVuTV9VenZScTFWbkpvaGpoUDN1UHBTZ0tnenAzWjBRY3dEQVExejBMUXdBLXdyNEU?oc=5",
+        "source": "FinanceFeeds",
+        "published_hkt": "12/29 02:35",
         "related": []
       },
       {
-        "title": "2美元就買比特幣、鏈上槓桿鼻祖，居然資產歸零了",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yQkNEWE94SHpkQWdpb08tZFdKQ1JHM1R6WklWc0szMmtYb3JVZjJic0d4dEcwOUhybkpodVNEWDNSQUFFQWt6U3NNSUNQTXc?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/29 00:06",
-        "related": [
-          "BTC"
-        ]
+        "title": "Socket 今日價格：台灣的 SOCKET 兌 TWD 實時價格圖表和市場數據",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YNVVoQ3FGSi0tbjQtMGpZbFpuZnI5NjhScXBEaUdRaVA3RVRWRWZzQ2lqZ3M0cWl0ZEQxYVFsMjhGU1liVlJfNy1ZMkVoRWJN?oc=5",
+        "source": "MEXC",
+        "published_hkt": "12/29 01:00",
+        "related": []
       },
       {
-        "title": "交易時刻：聖誕行情後靜待元旦，比特幣4.82萬防線不破，5.1萬或蓄力可期",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUhGcGotcmVQV1B1WG9EOURyN3JMWEVOdEZTSXQyVE9vTloyOW54MXFrdkttYlpTSzc2QXVveTZvWEQ0VlY4WEl2Y01lMzlabllGeW55bkM4V21DUTltSlRSRWw4YzlBbVFSSHVJV3ZVaWlqVnExa1pWSjFKZE5sVzQ2Qll3Zw?oc=5",
-        "source": "PANews",
-        "published_hkt": "12/28 23:55",
-        "related": [
-          "BTC"
-        ]
+        "title": "Dex 今日價格：台灣的 DEX 兌 TWD 實時價格圖表和市場數據",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Ed3E3cFhvaVhFb3JQQThLa080eDJzb0loc0xLVnZndWR3cDV2WEdsMUgwMUJiYzVKTDd3UnVPZnA2N0hxZWpxemVtbUg?oc=5",
+        "source": "MEXC",
+        "published_hkt": "12/29 01:00",
+        "related": []
       }
     ]
   }

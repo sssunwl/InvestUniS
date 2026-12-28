@@ -32,27 +32,29 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-28 10:59 HKT",
+      "updated_at": "2026-12-29 07:14 HKT",
       "news": [
         {
-          "title": "白宮示警台海風險衝擊美股 科技權值股面臨供應鏈斷鏈考驗",
-          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNUlpFNjJMQlhUbU1TUGotcGJqTTNldGEyUHY1OTZpX2FkMVMwLUVjMjVxalZNU0hITHhpUXpVQURkZG9GbDBPSU84SWI1U1J0bDItTFRiSUtRckV0M2p6MlpFeG9rSnhTWFhOZUNyanBEQm0tcHhGa3pWT3BQbUhzcV9DY1ZZMnd4cGw4NlROejgtS2NUUmJybG5GNXpWbWk1LVp6NGdfaDlkUkJwd0dBNC1wUFJkNXRsZjBiU0ZkeGFWNm0xamNKNTJDZnByVDVHMVczaFF1NDBqMHBSaV9teWlqOERnYWVTM2dsU3diQmNneG1hdFRuNWFnUmNZOVpfTC1HX20yRTVXNDlMMEJyOHNRc1llR2c4RTJLaE9ualBVMVF6S2N3NmxQWkM1cjNOOWF0TUlQZnV4MG80U0c4Z0hHZWxCeG5BenZFNkNZdjYxQmZZeGJPQnNGYjRJUmdTVE51bEdIY1JVRmQ4eVlfNzRZekx3VnR6MXNiQW1fWVFGNGtkUjRZX0x3WVFpTnYzZHhPY3JIV0FFZzQ?oc=5",
-          "source": "商傳媒 - SUN MEDIA",
-          "published_hkt": "12/28 09:42",
+          "title": "美股整體崩盤風險不高！研究點名「兩產業」最容易出現大幅崩跌",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oQkFiRlJxN0R4UmN0ZEpsbTJ6eXl6TXZuZzBHQmVocVpxbFl3YnU5Z3FhZ2VhX19rYmxCZHdncEdYVURUS2k0bEtJT3BmU1U?oc=5",
+          "source": "鉅亨網",
+          "published_hkt": "12/29 07:10",
           "related": []
         },
         {
-          "title": "【淘金週報 #02｜2026/12/28】美股連彈費半震盪！26 篇新文總整理",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XbHAxQnF3d25VMEJRZ2VXUDExb2QxTTRCNlBoQlEzeGQxNVNDMzVXalo2TDB6UTFudkZGUGxfRWFRUVRmWjktcHNkRWZpMWFSLUFKMzdwcFNZQi1QMGfSAWNBVV95cUxPaW1zNUZVN183NzhHX3ZzYk5LNmF0bGwtM3A0TE9QR1pZaXN1S1ZROG0wcUlTQy1yUWVodWtqRm5zWFJsQ3JXZXQxNF9TSzRwYUcxT2RpQlJBV3JoMjZXNndyT2s?oc=5",
-          "source": "vocus.cc",
-          "published_hkt": "12/28 08:59",
-          "related": []
+          "title": "川普空襲古巴加劇市場不安！美股多小幅收低台積電ADR基本持平| 國際焦點",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zQV9YZkUtdjFueVg5bVhPWE83Y3ZpaU13QUpJYktYU1U4ZHE2emRMQllVdGpnN0Z6Ni16U0xpZy1zdWQ4bTZUOHY2LS1nY1NZVDM3WnI2Y1E5VXdZ?oc=5",
+          "source": "太報 TaiSounds",
+          "published_hkt": "12/29 07:01",
+          "related": [
+            "TSM"
+          ]
         },
         {
-          "title": "通膨高於3%成常態 萬事達卡輕資產優勢抗高利率",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5veG0za2pvanRuSHg4U2YtU1llWk81NEhrMlREWWdmbWZMWTYyalV5SEdOQWp4cTI1ZEl5elNBbl9vQ3FTb3ZjdnBoRFhxdTZzZlE?oc=5",
+          "title": "胰臟癌療法在以色列獲准上市 Alpha Tau Medical週一逆勢飆漲7%",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NMjRyRmNxT01WNHNESGdESlFzYjQxbDNSakhjcnFhaVVkNjloeHV2VEpXQVR4N2ZPUS1CNjRLSEJsYkZBZmN6VHh6S0Zydy1rbUE?oc=5",
           "source": "蕃新聞",
-          "published_hkt": "12/28 08:07",
+          "published_hkt": "12/29 06:53",
           "related": []
         }
       ]
@@ -239,8 +241,15 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-29 03:17 HKT",
+    "updated_at": "2026-12-29 07:14 HKT",
     "news": [
+      {
+        "title": "Bitget Wallet否認基礎設施遭入侵，4個冒充其AI Agent工具的惡意包已隔離",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95elFnU2ZpUFVQLVJHZUkyTTJ0c1lMOXpVT0NDYnVNS0VncHp2VkxQNWhHTFNsb1hWamppOHUzbEtsalNzYzVkUUNOSjRHME0?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/29 05:34",
+        "related": []
+      },
       {
         "title": "新投資人必知的2026加密貨幣市場下跌5個簡單教訓",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UVmpFd2NOcElibnZCQzJfUjRRY1ZzV3Y0ZmpUaTNrMzNzWm1nLVNVNFVyY011ZHdZeG9CNU5UYm5ITXVuTV9VenZScTFWbkpvaGpoUDN1UHBTZ0tnenAzWjBRY3dEQVExejBMUXdBLXdyNEU?oc=5",
@@ -251,13 +260,6 @@
       {
         "title": "Socket 今日價格：台灣的 SOCKET 兌 TWD 實時價格圖表和市場數據",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YNVVoQ3FGSi0tbjQtMGpZbFpuZnI5NjhScXBEaUdRaVA3RVRWRWZzQ2lqZ3M0cWl0ZEQxYVFsMjhGU1liVlJfNy1ZMkVoRWJN?oc=5",
-        "source": "MEXC",
-        "published_hkt": "12/29 01:00",
-        "related": []
-      },
-      {
-        "title": "Dex 今日價格：台灣的 DEX 兌 TWD 實時價格圖表和市場數據",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Ed3E3cFhvaVhFb3JQQThLa080eDJzb0loc0xLVnZndWR3cDV2WEdsMUgwMUJiYzVKTDd3UnVPZnA2N0hxZWpxemVtbUg?oc=5",
         "source": "MEXC",
         "published_hkt": "12/29 01:00",
         "related": []

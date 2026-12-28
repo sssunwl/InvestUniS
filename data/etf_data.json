@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 19:59 HKT",
+  "updated": "2026-12-28 21:59 HKT",
   "tickers": {
     "NVDY": {
       "name": "YieldMax NVDA 期權收益 ETF",
@@ -15,9 +15,9 @@
       "freq_cn": "月息",
       "divs_per_year": 12,
       "recent_div": 0.098,
-      "total_div_1y": 5.411,
-      "annual_yield": 0.7412,
-      "net_1y": 0.4928,
+      "total_div_1y": 5.295,
+      "annual_yield": 0.7253,
+      "net_1y": 0.4769,
       "health": "green"
     },
     "TSLY": {
@@ -34,9 +34,9 @@
       "freq_cn": "月息",
       "divs_per_year": 12,
       "recent_div": 0.229,
-      "total_div_1y": 14.219,
-      "annual_yield": 0.7284,
-      "net_1y": 0.5468,
+      "total_div_1y": 13.59,
+      "annual_yield": 0.6962,
+      "net_1y": 0.5146,
       "health": "green"
     },
     "MSFO": {
@@ -53,9 +53,9 @@
       "freq_cn": "月息",
       "divs_per_year": 12,
       "recent_div": 0.058,
-      "total_div_1y": 4.297,
-      "annual_yield": 0.4096,
-      "net_1y": 0.367,
+      "total_div_1y": 4.236,
+      "annual_yield": 0.4038,
+      "net_1y": 0.3612,
       "health": "green"
     },
     "CONY": {
@@ -72,9 +72,9 @@
       "freq_cn": "月息",
       "divs_per_year": 12,
       "recent_div": 0.115,
-      "total_div_1y": 15.948,
-      "annual_yield": 1.5853,
-      "net_1y": 1.0667,
+      "total_div_1y": 15.454,
+      "annual_yield": 1.5362,
+      "net_1y": 1.0176,
       "health": "green"
     },
     "PLTY": {
@@ -91,9 +91,9 @@
       "freq_cn": "月息",
       "divs_per_year": 12,
       "recent_div": 0.659,
-      "total_div_1y": 21.476,
-      "annual_yield": 0.6344,
-      "net_1y": 0.7228,
+      "total_div_1y": 20.483,
+      "annual_yield": 0.6051,
+      "net_1y": 0.6935,
       "health": "green"
     },
     "MSTY": {
@@ -110,9 +110,9 @@
       "freq_cn": "月息",
       "divs_per_year": 12,
       "recent_div": 0.086,
-      "total_div_1y": 14.625,
-      "annual_yield": 2.3627,
-      "net_1y": 1.7962,
+      "total_div_1y": 14.114,
+      "annual_yield": 2.2801,
+      "net_1y": 1.7136,
       "health": "green"
     },
     "YMAX": {
@@ -293,16 +293,16 @@
       "currency": "HKD",
       "series": "CSOP",
       "tax_note": "港股 ETF，不適用美國預扣稅",
-      "price": 7.46,
+      "price": 7.42,
       "price_1y_ago": 8.6425,
-      "price_chg_1y": -0.1368,
+      "price_chg_1y": -0.1415,
       "freq": "monthly",
       "freq_cn": "月息",
       "divs_per_year": 12,
       "recent_div": 0.15,
       "total_div_1y": 1.75,
-      "annual_yield": 0.2346,
-      "net_1y": 0.0978,
+      "annual_yield": 0.2358,
+      "net_1y": 0.0943,
       "health": "green"
     }
   }

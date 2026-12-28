@@ -239,28 +239,32 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-29 00:00 HKT",
+    "updated_at": "2026-12-29 01:20 HKT",
     "news": [
       {
-        "title": "Dragonfly合夥人發布2027年加密市場預測：BTC年末或達8萬美元，山寨幣表現有望跑贏",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05QmcxWDJsRUM2S0pfRFM3SXhSaU51Nk81MTFsY1J1TmlHRFotaHpUVUtXX2g0VmxNOUEtMHVRcE1NaUNySDhWbURqOVllRjQ?oc=5",
+        "title": "回顧2026：影響加密行業的十個關鍵大事",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5UE5kcEk0SzhFUTcyQU40alpHcDk3RlJhb2dYQ1ZUeUhuT1dXQ3l1NGVWamlremJ0LVRJUTk0ZF9QMjB5N0JaeEM2ZXFING8?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/28 23:30",
+        "published_hkt": "12/29 00:34",
         "related": []
       },
       {
-        "title": "ZachXBT追蹤Redact與Falcon勒索團伙資金：涉及1604枚BTC，價值約1億美元",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1MnZjNGhfZkRBb1RpM3hlZlAyTWVNTWh2TlRrWEJLQlQwQlBWcmdMNzZmQUhVYldYSTkzZHVuLWluVnFvVFBoU19mSnh6aTg?oc=5",
+        "title": "2美元就買比特幣、鏈上槓桿鼻祖，居然資產歸零了",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yQkNEWE94SHpkQWdpb08tZFdKQ1JHM1R6WklWc0szMmtYb3JVZjJic0d4dEcwOUhybkpodVNEWDNSQUFFQWt6U3NNSUNQTXc?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/28 23:00",
-        "related": []
+        "published_hkt": "12/29 00:06",
+        "related": [
+          "BTC"
+        ]
       },
       {
-        "title": "ZachXBT：Chase Senecal涉嫌参与数据勒索团伙，受害公司共支付约1亿美元BTC",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YcXdMWjlxYVRyOE01ZndPblNQaURkRG5yUW9LaG5nNkV6UmdndG52NHF2eVZMaEFILU52NkxuVTdweXpFRVR1cUZlTFJUal9RN1pKZ0lCejFoVXJKUFUtRnhvMjFVZw?oc=5",
-        "source": "TradingView",
-        "published_hkt": "12/28 22:56",
-        "related": []
+        "title": "交易時刻：聖誕行情後靜待元旦，比特幣4.82萬防線不破，5.1萬或蓄力可期",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUhGcGotcmVQV1B1WG9EOURyN3JMWEVOdEZTSXQyVE9vTloyOW54MXFrdkttYlpTSzc2QXVveTZvWEQ0VlY4WEl2Y01lMzlabllGeW55bkM4V21DUTltSlRSRWw4YzlBbVFSSHVJV3ZVaWlqVnExa1pWSjFKZE5sVzQ2Qll3Zw?oc=5",
+        "source": "PANews",
+        "published_hkt": "12/28 23:55",
+        "related": [
+          "BTC"
+        ]
       }
     ]
   }

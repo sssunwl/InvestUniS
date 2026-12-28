@@ -239,29 +239,27 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-28 15:39 HKT",
+    "updated_at": "2026-12-29 00:00 HKT",
     "news": [
       {
-        "title": "寶可夢卡牌漲贏比特幣！但日美竊案頻傳，卡店成犯罪新目標",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YVjJ3OGdhME9JMWJyc2NGVEFFV1VORXFKV3FGbEdQMFZBZ2JZbXZIeDdWNWdpV1RNal9STS00RjJBaG9kb3hhU09lcGVyYlhFSW5sMWFEeWxoWEpUNnZRdGZtNUJSVURMZHJma2JxQ1ZlbFdlVm5raTFpWloyVGs?oc=5",
-        "source": "加密城市 CryptoCity",
-        "published_hkt": "12/28 15:09",
-        "related": [
-          "BTC"
-        ]
-      },
-      {
-        "title": "波場TRON行業周報：聖誕行情暫緩市場跌勢 量子威脅下降BTC衝擊5萬美元大關",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0ycU44SmFuNTFpeElTT2FUenk1ZDBPV012cHJ6aEk1WTFvQU9YR2pFUUx6RHl4MkZDdzZvWW5nd0twR2lRa2ZVbDZUeFBwekU?oc=5",
+        "title": "Dragonfly合夥人發布2027年加密市場預測：BTC年末或達8萬美元，山寨幣表現有望跑贏",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05QmcxWDJsRUM2S0pfRFM3SXhSaU51Nk81MTFsY1J1TmlHRFotaHpUVUtXX2g0VmxNOUEtMHVRcE1NaUNySDhWbURqOVllRjQ?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/28 15:00",
+        "published_hkt": "12/28 23:30",
         "related": []
       },
       {
-        "title": "全球金融系統接連遭遇攻擊 區塊鏈或成救星？",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFVUN2QWdNb3loenMxbUtCZHh2UGR1UmtSaWZYX2VUZlpfRDFIX3hiU2QxQUxUUEV2YkpqVWl1SlpyUHB5SXRTUXB4Znc0N1U?oc=5",
+        "title": "ZachXBT追蹤Redact與Falcon勒索團伙資金：涉及1604枚BTC，價值約1億美元",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1MnZjNGhfZkRBb1RpM3hlZlAyTWVNTWh2TlRrWEJLQlQwQlBWcmdMNzZmQUhVYldYSTkzZHVuLWluVnFvVFBoU19mSnh6aTg?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/28 13:30",
+        "published_hkt": "12/28 23:00",
+        "related": []
+      },
+      {
+        "title": "ZachXBT：Chase Senecal涉嫌参与数据勒索团伙，受害公司共支付约1亿美元BTC",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YcXdMWjlxYVRyOE01ZndPblNQaURkRG5yUW9LaG5nNkV6UmdndG52NHF2eVZMaEFILU52NkxuVTdweXpFRVR1cUZlTFJUal9RN1pKZ0lCejFoVXJKUFUtRnhvMjFVZw?oc=5",
+        "source": "TradingView",
+        "published_hkt": "12/28 22:56",
         "related": []
       }
     ]

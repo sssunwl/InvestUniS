@@ -88,8 +88,15 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-29 22:48 HKT",
+      "updated_at": "2026-12-29 23:29 HKT",
       "news": [
+        {
+          "title": "【港股夜期+ADR+北水】京東美股、滙豐ADR低港1% 夜期跌2點（不斷更新）",
+          "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxNSmMxMkZGSHlaUm54WXlrUkdDVGQ2RnNqWV9NaWlBX0NxVHRMWVpFdFNvcHZRQW80NFJYZF9mdV9hak9mT0xLN2prV0RUWVhlVjNuanhjZkxjRXVNMVR3bmo2cW0xaGFhTG5VbmNQOVIyVC11OFphbUdPLTI2VVFnMTFiRFhvRzFqX3hYSDBjcmVEVDktTldpaUVic0M4ZVE0UUlqUFlhMGhRb1MwVGhZbEVLUEVRMGZUZ2VFbmsxOHNRMHVjMjV6SExrci1qR29ndVJCVFp1aHN6d0RkZVpwX2pvaV9MaGhHMm4zX1hNRUgwTm1meldCUjNYRjNZNXAwUzhaMWJCRjZ3aTF0MGJQUy1TTkFZRmY0WEMybGxIaWsyNnA2aWkxZG15YUNRTFN5OS01cERVU2lrZDFKc1c5UVdLREU0bG0zeDlsRzRrMVh5WUViRlRWVmpkTVBZczItLTR5SVpUUjN6czZvZ1BWejhOWGxTMXVWNnJvejBsMldqTGpFRmpaTVBHLWNVbEkxa1NMY200bGdjNlRacDNEWlUtYmxUV1BLSE1hbHdNRTdtbVVTMmZrQWZ1NzE?oc=5",
+          "source": "香港經濟日報HKET",
+          "published_hkt": "12/29 23:03",
+          "related": []
+        },
         {
           "title": "港股收評：恒指漲0.5% 科指漲0.48% 光通信板塊強勢 中際旭創漲超6%",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04WmlzOS1HZXNDU2h5N05fNXJaS05kTk5ISUw2d2VISHFvQXlNNGYxc0Mwc1VyTVhpaUpfaW94cWJKTHFST2pWWG9KZnF6bkE1OFhuZjBtOThZODRQSWdPN09GOTBsQnp0aE9xZWdIZXZKZVVu?oc=5",
@@ -103,17 +110,10 @@
           "title": "【港股收市】恒指升112點 AI股反撲 聯想炒高7%",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xZXk3UGJFTHd2SjZnZUtuNDlVbUFSVFl2OElSQXNOcmY4QmRuRm1SQUZKN29ydHFGOGlFa3o2NmdWMlpCWDczdUt0ajVDbzFIWDUwTUEwdzBYRkk?oc=5",
           "source": "Now 財經",
-          "published_hkt": "12/29 16:50",
+          "published_hkt": "12/29 16:53",
           "related": [
             "^HSI"
           ]
-        },
-        {
-          "title": "港股收評：三大指數齊升！存儲半導體走強，航空股低迷",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YVHhPcUJ0QW1hZVRlU25oRnJOSUZGdVhzaVRZZzlNYklXbWtMb29ab2oxWUpFSFZQalNTLVpRQVViNUktOEp3dlJZVzJIbjNudnFlV2Nic2h0ZkoyNUFiOEhhR2VmYzlHRkE?oc=5",
-          "source": "TradingView",
-          "published_hkt": "12/29 16:48",
-          "related": []
         }
       ]
     }
@@ -152,13 +152,13 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-29 22:48 HKT",
+      "updated_at": "2026-12-29 23:29 HKT",
       "news": [
         {
           "title": "快訊／美股開盤費半、那指、台積電ADR小跌 台指期夜盤39K拉鋸戰",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEZkd0VnF5dlFpZUUzZTN4Q0ozYjRBTEd6NVowWko5S21LX3ZqQnlBaDYtNFh5Z3JrTzNZZ012SC1rUVZkTmw0Q1BuYw?oc=5",
           "source": "三立新聞",
-          "published_hkt": "12/29 22:43",
+          "published_hkt": "12/29 22:42",
           "related": [
             "TSM"
           ]
@@ -212,7 +212,7 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-29 22:48 HKT",
+      "updated_at": "2026-12-29 23:29 HKT",
       "news": [
         {
           "title": "《日股》半導體股買盤回流 日經收漲1.35%",
@@ -241,14 +241,16 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-29 22:48 HKT",
+    "updated_at": "2026-12-29 23:29 HKT",
     "news": [
       {
-        "title": "美股盤前要聞一覽：高盛警告明年美股將更難賺錢，OpenAI計劃對外銷售定製AI晶片",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtLURiSEVzQnl5SlZ6S2pROEpaVXpPRGNLd05XampvU1Y5ek8yamV0TDJ6Wmk0UkdQQ3Q1eXRhcnhRam85d0N3SnUtMVBFc1U?oc=5",
+        "title": "凈流入4863枚BTC，比特幣ETF 7日流入額達2.34億美元",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84dGlyRHkyVW5rU3EzYzE1eDNXVGZlUHlyTDBYSHdZQzVEandreVBKZmQyM2gybjVheERuZHF6Y0c1VjFFdTVnSlZMVQ?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/29 22:05",
-        "related": []
+        "published_hkt": "12/29 22:00",
+        "related": [
+          "BTC"
+        ]
       },
       {
         "title": "数据：比特币ETF净流入1587枚，以太坊ETF净流入23444枚",

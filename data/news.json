@@ -241,8 +241,27 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-29 23:29 HKT",
+    "updated_at": "2026-12-30 00:40 HKT",
     "news": [
+      {
+        "title": "數據：Solana、以太坊和BNB Chain占據2026年現貨DEX交易量的71.5%",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qa08telYzZGhYa3lLVnlqZGRvOVFmQ2VEbEVWb3pBa2NpUEtHZ3V0LVlKNDBtQkc4N1ZleTVyQV80WHhJYzJXQkJzNA?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/30 00:01",
+        "related": [
+          "ETH",
+          "BNB"
+        ]
+      },
+      {
+        "title": "Initia宣布停止L1網路營運，計劃2027年1月將資產遷移至以太坊並開放申領",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hSmxtbnhKSFVlYkZsQlB0NDJ2VmkxMVo1VTk4U3BXUTNlWjNMbFVnbnFOVTNfSE9vODZLRXkyemNRSV9lZU83Nm9zRQ?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "12/29 23:00",
+        "related": [
+          "ETH"
+        ]
+      },
       {
         "title": "凈流入4863枚BTC，比特幣ETF 7日流入額達2.34億美元",
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84dGlyRHkyVW5rU3EzYzE1eDNXVGZlUHlyTDBYSHdZQzVEandreVBKZmQyM2gybjVheERuZHF6Y0c1VjFFdTVnSlZMVQ?oc=5",
@@ -250,24 +269,6 @@
         "published_hkt": "12/29 22:00",
         "related": [
           "BTC"
-        ]
-      },
-      {
-        "title": "数据：比特币ETF净流入1587枚，以太坊ETF净流入23444枚",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4WWJXVGZZWDBVc2lTa2VXakZkWFFJdWVhTnRrTmdQTGd0TVJpRGU4WWZ6V09tSUJPT2poenFnNDdobi0xV3QxV25sR05JR3pfTG0wbzhJUGY1ZUNQTlFxd1BBT3Fwdw?oc=5",
-        "source": "TradingView",
-        "published_hkt": "12/29 21:55",
-        "related": [
-          "ETH"
-        ]
-      },
-      {
-        "title": "以太坊將於1月7日暫時暫停自動驗證者證明罰沒機制，應對潛在量子計算安全風險",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rSGlSRWRKM2tYaC02cEY2QWdkbFZKVXFnMV9vTVFOS20xTjFicDVRWHFybV85cTNCYVEyNmtTaGxZcVV1M3FaYTlzbGhERlU?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/29 21:30",
-        "related": [
-          "ETH"
         ]
       }
     ]

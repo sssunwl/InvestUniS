@@ -241,34 +241,31 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-30 00:40 HKT",
+    "updated_at": "2026-12-30 04:40 HKT",
     "news": [
       {
-        "title": "數據：Solana、以太坊和BNB Chain占據2026年現貨DEX交易量的71.5%",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qa08telYzZGhYa3lLVnlqZGRvOVFmQ2VEbEVWb3pBa2NpUEtHZ3V0LVlKNDBtQkc4N1ZleTVyQV80WHhJYzJXQkJzNA?oc=5",
+        "title": "Pareto敦促用戶撤銷舊Idle Finance授權",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsUWozWS1oRVlBd0VsX2w3bVJkT2ZOZ0twdnRmRlY3ZFQweVVkM1ZDb2JhTGQ3WDFnOEQ0amNTWFdqaldjcEV5aXhleklHSjg?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/30 00:01",
-        "related": [
-          "ETH",
-          "BNB"
-        ]
+        "published_hkt": "12/30 04:04",
+        "related": []
       },
       {
-        "title": "Initia宣布停止L1網路營運，計劃2027年1月將資產遷移至以太坊並開放申領",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hSmxtbnhKSFVlYkZsQlB0NDJ2VmkxMVo1VTk4U3BXUTNlWjNMbFVnbnFOVTNfSE9vODZLRXkyemNRSV9lZU83Nm9zRQ?oc=5",
+        "title": "數據：以太坊交易所餘額占比降至13%，較2020年約三分之一大幅下降",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FUXFBVC1XdjFsakN0N2g2UVVPZl9LbF80QkdySXZNR1hCRzQtM3JDM2ZsTDhzSnNPanJudFlzVFFLS2RIOF9nZEROUkM4WEk?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/29 23:00",
+        "published_hkt": "12/30 00:39",
         "related": [
           "ETH"
         ]
       },
       {
-        "title": "凈流入4863枚BTC，比特幣ETF 7日流入額達2.34億美元",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84dGlyRHkyVW5rU3EzYzE1eDNXVGZlUHlyTDBYSHdZQzVEandreVBKZmQyM2gybjVheERuZHF6Y0c1VjFFdTVnSlZMVQ?oc=5",
+        "title": "累計損失680萬美元，Initia關停L1網路並將代幣與用戶資產遷移至以太坊",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDZGpBTE0yWEd3SFhTeFl2cDg2OHh6OWZzUUs5VEY5aHBTRWxrTmNYajQ2aXJzQkc4dUNBOGdkbzA2OHpSYmlWVUliWQ?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "12/29 22:00",
+        "published_hkt": "12/30 00:39",
         "related": [
-          "BTC"
+          "ETH"
         ]
       }
     ]

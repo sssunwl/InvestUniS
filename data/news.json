@@ -242,30 +242,30 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-31 00:20 HKT",
+    "updated_at": "2026-12-31 04:06 HKT",
     "news": [
       {
-        "title": "交易時刻：美國現貨買盤回暖，BTC年末爭奪五萬關口，日韓股市全年大漲超20%",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSTFwa0JQYkFmOExKTlhtaDVUd2dNZ2xKOG1zTF81cTRsQmVDYXloU0YtYjRBNE54cU83U2xxNTBnUzAwSGFEZGFRTlZlTkZ5a1hOTE9sOTJjRkp3N2tEeC1XNnFrNnJYYWJZX25vZ2NXLTUyb1RvRVd6cHFjV0RjLWFwR1BtUQ?oc=5",
-        "source": "PANews",
-        "published_hkt": "12/31 00:00",
-        "related": []
-      },
-      {
-        "title": "Dragonfly合夥人2027預測：BTC年底至8萬且山寨幣起飛，DeFi迎來合併潮，預測市場再創新高",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNGJvM3ZjTWhPUl9QOVdLTXQ4RFh3NUFyemVsNEtsZTNsSXVHMG5VQkpjcHFqWDJWWm9ESlpfc2ZWaWhjVW1MckNuR2xuejF3TmdKSWpCSEpRV284MmZ5dG84XzBPYXNmNndjamVocWkxdVZLbnNjRThBRDQ0eEloU3FUOUlVZw?oc=5",
-        "source": "PANews",
-        "published_hkt": "12/31 00:00",
-        "related": []
-      },
-      {
-        "title": "Glassnode：雖然跑輸美股，但比特幣的「底部」特徵越來越明顯",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQTFlN0o2ZmhWLTdER09zOERpcml5alJqYlIwMFNzSkp5X2U4UDFCdXlNdWhfQVNtZUkyM2RDU3ZQbll5SjZFcVFIN00tNWJpNWh1WXdBZ0RjTDZGSnVZZXQxU0kzYmxWWC1HT1ZqR1NJOHVZOHdOQzBUejFsMkxVeVNWVTBHUQ?oc=5",
-        "source": "PANews",
-        "published_hkt": "12/31 00:00",
+        "title": "加密貨幣價格預測：Pi Network、微軟與加密貨幣——美國市場綜述12月30日",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMC1hN3M2OVB2aDRiSjF4LU5UV0Vka1FmUXlxZ3d6Q3c2VVNhOVVHZ20yT2I2MEI4RWhZVUtRZ3dkME1sVjhTUHNwU21Sb19aZ3JEMzFCMDZsUWw5WjhhUWF1UWFRclJQNmoyTGNnYmxMT2NLQUlubzFjM05mT2F6Q0hjT3A0a2xaMkdfWkNLZ2p3OXNlaS1ISi1mbXZ1andoRm9yN2xHR1Rfd295Yl9QRFpBbEctaTlINlFaZ0RZZmVzM0FnN2l4VzJIWDRIUFRLLUM5QWpyd0IxSDZtYVpXUm9CejZfVEh3dXVGU1Y0Q0hIeUFC?oc=5",
+        "source": "FXStreet",
+        "published_hkt": "12/31 01:46",
         "related": [
-          "BTC"
+          "MSFT"
         ]
+      },
+      {
+        "title": "GLTK 今日股價：GlobalTech Corporation 股票價格、行情與圖表",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZUnFtdkFFQ25UcEZ1MlRuamtqamU1LWctTFFHX0N2QVYzOVhrSktoTEZBMXg2OGJDbGlwZDBPUU44cTNOU3d0MkZES29NeDg?oc=5",
+        "source": "MEXC",
+        "published_hkt": "12/31 01:13",
+        "related": []
+      },
+      {
+        "title": "AMBX 今日股價：Ambros Therapeutics, Inc. 股票價格、行情與圖表",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlT2kwbWFhTENUWmlmNDg2eHAxOFlvNHNrTzY5b2dmbVAweHNYb3Z6dE0zYWc2R2w1aElPVmoybXVlVlRkcE1tcGsyVERXUGs?oc=5",
+        "source": "MEXC",
+        "published_hkt": "12/31 01:13",
+        "related": []
       }
     ]
   }

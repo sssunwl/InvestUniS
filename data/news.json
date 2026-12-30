@@ -242,30 +242,27 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-30 21:55 HKT",
+    "updated_at": "2026-12-31 00:20 HKT",
     "news": [
       {
-        "title": "加密貨幣價格預測：狗狗幣、PI及加密貨幣——歐洲盤綜述 12月30日",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZzQyQnBkMjFJZTBTSXdVZ2swY2hDdDVmQ1FOb1ByYkhaTGRqUkVodUotdF9SdFd1WEd2cHJxaTkyUWczTlZqNExJZ1ROVXRrbkUyVnl0LWZkcDlTbVFCUENMV0pRWmNHODNxU3ZWUmc4X2tNTlBvN0J5WUg3NmN4emtLLXpHemItSzN0YXEwaGJTMWhzTTJ1N0RxRExtdXk5OU1NRlZmdEZjVEV3a2YxdE5vVzFFQnpQb0tQdC1zYU9fR1hnYmNoTEwxV2Z5UUYwdUFCTDdpVzN4bUFWRXZBZA?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/30 20:58",
+        "title": "交易時刻：美國現貨買盤回暖，BTC年末爭奪五萬關口，日韓股市全年大漲超20%",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSTFwa0JQYkFmOExKTlhtaDVUd2dNZ2xKOG1zTF81cTRsQmVDYXloU0YtYjRBNE54cU83U2xxNTBnUzAwSGFEZGFRTlZlTkZ5a1hOTE9sOTJjRkp3N2tEeC1XNnFrNnJYYWJZX25vZ2NXLTUyb1RvRVd6cHFjV0RjLWFwR1BtUQ?oc=5",
+        "source": "PANews",
+        "published_hkt": "12/31 00:00",
         "related": []
       },
       {
-        "title": "比特幣、以太坊和瑞波幣能否維持其反彈行情？",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNXzNucG9nYk9QQjVXYldXSC1XNUFfbTNDLWJmWmRqMFpQYjIzM0lmTzFBbnZka0sxMW9EdTlRNDJqWl9XVUhtYllCemhkWW9QWW9fSFZKY1dIcnB6eDJRYVBzR1QyX2lyb2tpTVVrcDVNUFFKLU9PeGFlTUVibjdNOTZJUnNIRU15UTItVTBTV2xGMGRmOVRmaHIyemViQUhaay1OREljaHN0LU1ORGRXNjR2bGxQTFBMT0ZiVG5fRUIyT19oQWVpc0pQQTJXTXBqT3E1ZFRTdUF4Y0FZR185c296SlgxWlZFdGpOcjdOcnU?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/30 18:37",
-        "related": [
-          "BTC",
-          "ETH"
-        ]
+        "title": "Dragonfly合夥人2027預測：BTC年底至8萬且山寨幣起飛，DeFi迎來合併潮，預測市場再創新高",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNGJvM3ZjTWhPUl9QOVdLTXQ4RFh3NUFyemVsNEtsZTNsSXVHMG5VQkpjcHFqWDJWWm9ESlpfc2ZWaWhjVW1MckNuR2xuejF3TmdKSWpCSEpRV284MmZ5dG84XzBPYXNmNndjamVocWkxdVZLbnNjRThBRDQ0eEloU3FUOUlVZw?oc=5",
+        "source": "PANews",
+        "published_hkt": "12/31 00:00",
+        "related": []
       },
       {
-        "title": "恐慌指數跌至11、比特幣守在48,000美元關卡：MAGMA為何7天暴漲16倍？",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWnZOZmRxVDV6bFdvU1dVc1RxZ2MwY2Y5UW1SU1VvbGFfX2E2RXlOcWQ4eGVhOU9ma0V2UzZpVnFDckFPVG5RRGRiVjNHS2VlOGxzeElMbm5vdjdsOVVQUGg1T1hGUGJ2cmQ5YWxuNkk0eWRadDgtUXZ2QVZIT2ZHcWkxa2pLZGNxOE8tb3dBQXU2MDhUZTFydl9LeGE5bGljQTZ3THE5X2kxVHVvLVNwMmlYRWF5MkMtZ0pOZkZyNnRPRV9fLTZ1YmkzTDk2ZG9vZVZXb0VDaDEwRTA?oc=5",
-        "source": "MEXC",
-        "published_hkt": "12/30 16:58",
+        "title": "Glassnode：雖然跑輸美股，但比特幣的「底部」特徵越來越明顯",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQTFlN0o2ZmhWLTdER09zOERpcml5alJqYlIwMFNzSkp5X2U4UDFCdXlNdWhfQVNtZUkyM2RDU3ZQbll5SjZFcVFIN00tNWJpNWh1WXdBZ0RjTDZGSnVZZXQxU0kzYmxWWC1HT1ZqR1NJOHVZOHdOQzBUejFsMkxVeVNWVTBHUQ?oc=5",
+        "source": "PANews",
+        "published_hkt": "12/31 00:00",
         "related": [
           "BTC"
         ]

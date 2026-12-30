@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-30 16:26 HKT",
+  "updated_at": "2026-12-30 20:34 HKT",
   "us": {
     "stocks": [
       {
         "symbol": "MU",
-        "price": "$712.3",
-        "pct": "-4.54%",
-        "dir": "dn"
+        "price": "--",
+        "pct": "--",
+        "dir": "flat"
       },
       {
         "symbol": "NVDA",
@@ -140,32 +140,32 @@
     "stocks": [
       {
         "symbol": "BTC",
-        "price": "$48,643",
-        "pct": "+0.15%",
+        "price": "$48,610",
+        "pct": "+0.45%",
         "dir": "up"
       },
       {
         "symbol": "ETH",
-        "price": "$1,575.6",
-        "pct": "+1.18%",
+        "price": "$1,574.5",
+        "pct": "+1.52%",
         "dir": "up"
       },
       {
         "symbol": "BNB",
-        "price": "$459.8",
-        "pct": "-0.35%",
-        "dir": "dn"
+        "price": "$460.2",
+        "pct": "+0.14%",
+        "dir": "up"
       },
       {
         "symbol": "SOL",
-        "price": "$60.19",
-        "pct": "+0.73%",
+        "price": "$60.25",
+        "pct": "+1.20%",
         "dir": "up"
       },
       {
         "symbol": "XRP",
-        "price": "$0.7566",
-        "pct": "-0.42%",
+        "price": "$0.7547",
+        "pct": "-0.09%",
         "dir": "dn"
       }
     ]

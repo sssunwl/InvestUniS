@@ -228,35 +228,28 @@
     }
   },
   "crypto": {
-    "updated_at": "2026-12-31 22:57 HKT",
+    "updated_at": "2027-01-01 00:35 HKT",
     "news": [
       {
-        "title": "数据：比特币ETF净流入987枚，以太坊ETF净流入40605枚",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IMkpja2ZHNUlBM1luRGZmODE5UDlzMUZNb1haWENRTE9RM05sOW82eHZQTG5ZbG9PeHAwcF9JbEJIUlZCOU1yX3JYNHZhUkJjUWxzT2ZqWHNyNkZIRXF2RXI3LUhfZw?oc=5",
+        "title": "数据：比特币矿工约60分钟内挖出20个区块，远超10分钟出块均值",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yeTVNUE9EQkluNElsbVNBS0JfcDh4VkN0Sk5xUmpJTHdGTjdtQlVwdGQ4LTlvUHJTRkZuVzkwZWU5a3Ntc0N3cUx3cUJaWEVaZHpISWM0QXFHQ2lpRVdsMDFuMDg3Zw?oc=5",
         "source": "TradingView",
-        "published_hkt": "12/31 22:07",
-        "related": [
-          "ETH"
-        ]
+        "published_hkt": "01/01 00:05",
+        "related": []
       },
       {
-        "title": "今日美國比特幣ETF凈流入987枚BTC，以太坊ETF單日凈流入4.06萬枚ETH",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HazQwbHp4MVViMVpHcW1OaVVDTDd2dy1jTTJyRHREX3RmVlJOd3J5dENrVTd3LUlmeVBwQVBCbWNwZFdBeG8teXpkTkJKLW8?oc=5",
-        "source": "鉅亨網",
-        "published_hkt": "12/31 22:00",
-        "related": [
-          "BTC",
-          "ETH"
-        ]
+        "title": "DefiLlama上线ChatGPT插件，支持对话调用DeFi数据",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMa3ZnSVZleXpFWXc0aF9za2EtUGFmTG9sTG1VMDU1VEl3MnctalNUcDBfUGF0TGZ6cWJCb3UteUc0aTBtMDBCZnk1QlJWX0d6MFdkOVVqc3d1X1lsd0ZvZjFFUm16QQ?oc=5",
+        "source": "TradingView",
+        "published_hkt": "12/31 23:54",
+        "related": []
       },
       {
-        "title": "加密貨幣價格預測：比特幣、瑞波幣和加密貨幣——12月31日歐洲市場綜述",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYnViRzRaMG8yZ2pueHZENXFaUlpSZjJDa0ZzWTlhTXU1bGJNSGJ3Unl6cEF6T1VzNUdtWDVFRHdUdTRDalFrQ2VVYXIzWllsYnpMSnpGbVhELTNIdno1YUpnZ3pFY1JBOEQtY1pqcE5sMjFVQUJKU0puVUlDSllrQ2hsWWhnOHI4djRZVDJxWjhvbE05MVJ2M09oanRFcmtKNzZJcUZ0ZDE2blpnR0xZcXU0UFZNd2Z6SmFmb0pfaVUzNjJXSlh6SG8tN3Q0Y0JEd0FhRWFvOUZCZEk3Zk54NXZtdzNrT3czUDktWklZR1Y?oc=5",
-        "source": "FXStreet",
-        "published_hkt": "12/31 21:10",
-        "related": [
-          "BTC"
-        ]
+        "title": "过去24小时全网合约爆仓7.61亿美元，主爆空单",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yVENaYmNYSmhNR3Nneks1WC1nWEhWZnNVakRveFJPYmEtUU5ncWtqS3o5UC1saGtXSjNPdmd5Vk5aTm9DM2JKUjNTall4bl9LdEhHanZBODlEUjFfSmxDQ0Z4Z3Vkdw?oc=5",
+        "source": "TradingView",
+        "published_hkt": "12/31 23:30",
+        "related": []
       }
     ]
   }

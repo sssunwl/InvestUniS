@@ -228,27 +228,29 @@
     }
   },
   "crypto": {
-    "updated_at": "2027-01-01 00:35 HKT",
+    "updated_at": "2027-01-01 04:27 HKT",
     "news": [
       {
-        "title": "数据：比特币矿工约60分钟内挖出20个区块，远超10分钟出块均值",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yeTVNUE9EQkluNElsbVNBS0JfcDh4VkN0Sk5xUmpJTHdGTjdtQlVwdGQ4LTlvUHJTRkZuVzkwZWU5a3Ntc0N3cUx3cUJaWEVaZHpISWM0QXFHQ2lpRVdsMDFuMDg3Zw?oc=5",
-        "source": "TradingView",
-        "published_hkt": "01/01 00:05",
+        "title": "Bitmine以太坊持倉達611.6萬枚，完成5%供應目標，財年凈虧損63.1億美元",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ncFdrMFZBdU5RTXk1ekp4NnAzVmNfMXA1a0Mtd2ZHcmNoNWVCVjdKZGpCSWlZajZfRmVMQ0gtMm82cXR2N2llTEVWb0V3dk0?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "01/01 03:34",
+        "related": [
+          "ETH"
+        ]
+      },
+      {
+        "title": "QUOTRONS 今日價格：台灣的 QUOTRON 兌 TWD 實時價格圖表和市場數據",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jMlpVSndET1kzRDJVRVBoalZRczkwYkZJNWhCdndPdXNaNWFwS0k1dmtKSFFDU0F4ekJ6eG9DMEFVcXRVYlJKZEkzYVp4UjE4S2c?oc=5",
+        "source": "MEXC",
+        "published_hkt": "01/01 01:00",
         "related": []
       },
       {
-        "title": "DefiLlama上线ChatGPT插件，支持对话调用DeFi数据",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMa3ZnSVZleXpFWXc0aF9za2EtUGFmTG9sTG1VMDU1VEl3MnctalNUcDBfUGF0TGZ6cWJCb3UteUc0aTBtMDBCZnk1QlJWX0d6MFdkOVVqc3d1X1lsd0ZvZjFFUm16QQ?oc=5",
+        "title": "ETH跌破1600美元，日内下跌 0.64%",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03ZHZKX0x6cUZwck9pMnZ2SmFrbHVOQVAyVjB1MWlEbl9EcDR3dC14cDlqRE8xVERYOC1lY2d4Zm1iTHN2dnJKUlJwLWpDNmlub1VxTlpkNndvRGN4c0JWMU94VENmQQ?oc=5",
         "source": "TradingView",
-        "published_hkt": "12/31 23:54",
-        "related": []
-      },
-      {
-        "title": "过去24小时全网合约爆仓7.61亿美元，主爆空单",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yVENaYmNYSmhNR3Nneks1WC1nWEhWZnNVakRveFJPYmEtUU5ncWtqS3o5UC1saGtXSjNPdmd5Vk5aTm9DM2JKUjNTall4bl9LdEhHanZBODlEUjFfSmxDQ0Z4Z3Vkdw?oc=5",
-        "source": "TradingView",
-        "published_hkt": "12/31 23:30",
+        "published_hkt": "01/01 00:07",
         "related": []
       }
     ]

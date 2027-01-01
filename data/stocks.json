@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 16:51 HKT",
+  "updated_at": "2027-01-01 21:26 HKT",
   "us": {
     "stocks": [
       {
@@ -140,32 +140,32 @@
     "stocks": [
       {
         "symbol": "BTC",
-        "price": "$49,367",
-        "pct": "-3.20%",
+        "price": "$49,484",
+        "pct": "-2.71%",
         "dir": "dn"
       },
       {
         "symbol": "ETH",
-        "price": "$1,600.7",
-        "pct": "-2.16%",
+        "price": "$1,622.4",
+        "pct": "-0.70%",
         "dir": "dn"
       },
       {
         "symbol": "BNB",
-        "price": "$462.7",
-        "pct": "-2.43%",
+        "price": "$464.6",
+        "pct": "-1.82%",
         "dir": "dn"
       },
       {
         "symbol": "SOL",
-        "price": "$60.24",
-        "pct": "-0.94%",
+        "price": "$60.93",
+        "pct": "-2.14%",
         "dir": "dn"
       },
       {
         "symbol": "XRP",
-        "price": "$0.7432",
-        "pct": "-2.62%",
+        "price": "$0.7505",
+        "pct": "-0.93%",
         "dir": "dn"
       }
     ]

@@ -27,27 +27,27 @@
       ]
     },
     "post_market": {
-      "updated_at": "2026-12-31 11:45 HKT",
+      "updated_at": "2027-01-01 11:52 HKT",
       "news": [
         {
-          "title": "VIX跌破16別急著放心！美股藏3大警訊 1月恐再掀風暴",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SWVRkcjg4U29OOUZldlZ0bFRVcW1xQ3NaRFhGZG5VLXd5N2ZuTHM4T0FiZnRPUU5Gb3l5bGhfUVAzTWVFU3YwQnBqanJpTWJQWmx1LXRsendfVU9yNElz0gFkQVVfeXFMUElLZDJVenptWFpzclh2YW1IMnRiOHd3NWZMdVdGQTdXRHJvVFE0OV9XSTN2b1FLQkxRYkVqY2JJYXIxdmQ1bXQ4NzlTTFZ1dUFJVFBkS3BaRDI2TE8xZWZ1Z3JWMw?oc=5",
-          "source": "自由財經",
-          "published_hkt": "12/31 11:28",
+          "title": "美股連4黑漲幅創4年低！AI燒錢疑慮掀殺盤 這市場連2年逆襲",
+          "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOSlhJbDd0dXZteU03TmZpYmtpV1FCSmE4S1l6aTRnOENtV2EwRVAzdGN5YUMzR09paXN2Q3NCekhkMFNFcXk4dG1rVkl6cUFEUU5weGtJWWRfb0ZjX1A1cnpUY3pLN2o5UWtnb21NNTJLU1RBTGI0RkIzZnl0MDFrbnBCZHVmMlYta0NTTy1DdFFlR0FxNVhwRnNVX3RRNlRER2dBTDN2Y2hnUS1Ob0l2b3NVbkdxSDdJU2tUS2RCZjNieFlwc1FKb0gyQTVFWnA4TXloY2pRWnY5cWVQeTh5OGNodFpBbTBnQ2ctSTdVU2hVank1T1ZYZWpHYkdZWGF4OEVUZVp5eHhnZV9pQWNnZE1DTTF1cUlFNlV4OHB3OEFnajlEdmdUY0tXM0x5TDlJZ1ZZSnR0YnkyS0NLZmZESkFHZGNUR095UkpqQVZ0YXBQbzFfNGQwZkJadlVjUWlHQ2ZxMVZaZ3oyQ1pIdVpTQw?oc=5",
+          "source": "Yahoo新聞",
+          "published_hkt": "01/01 11:33",
           "related": []
         },
         {
-          "title": "美股兩大指數逼近修正區間 3檔民生消費藍籌股成抗震焦點",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4td3ZCak5WNlBnYmYzQk1oaFdOVEdzN2pXZVhPMXF6Nm1RbjhkZ3BENDdNdFRXd3E5aG9IeHBvUHp3UFVOVE5EbHNNTFRCelZJYlE?oc=5",
-          "source": "蕃新聞",
-          "published_hkt": "12/31 11:27",
+          "title": "美股連4黑漲幅創4年低！AI燒錢疑慮掀殺盤 這市場連2年逆襲",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pempIN3hKdGJFMjFmU2l2RDdhMDVYSTE3RUdtR25SclJwWEotdGVsTnJzVWFQNlppWmFLUkdjN01ybElnbEQySkZvNA?oc=5",
+          "source": "三立新聞",
+          "published_hkt": "01/01 11:27",
           "related": []
         },
         {
-          "title": "2027年市場會有哪些意外？投顧看好非美股市報酬逾20% AI贏家恐換人",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YeHFlMkQxaDhlbGdhZVVaVUxqRGFhaEJxVXZlQWwtV1B0QVYxMDVZcFRJREtkOXdNLTBhYWt0NmR1VkJRYjZnczlDbllpbEE?oc=5",
-          "source": "鉅亨網",
-          "published_hkt": "12/31 09:40",
+          "title": "美股 2026 年漲幅不如歐股，AI 熱潮與地緣風險成市場焦點",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFB1X3hwMWctY195LWc5aGFHWTVQTUgyYXpUSWZxTGZOZ280YVNkNE10MXVpLUJLWXBGY3dHLUZXTWp4UjdxQ0xIZVVfTk9XeW01N2ZPUmNzSGFBMS1uak4xZGRka0w4Zk5CdVdPNGswNExDMllwMGw4LTl6S1l6eGFrdWpZNy0yWHNkVUhNYnJlakpDNWZjWHB5UXc?oc=5",
+          "source": "TechNews 科技新報",
+          "published_hkt": "01/01 10:19",
           "related": []
         }
       ]
@@ -228,30 +228,36 @@
     }
   },
   "crypto": {
-    "updated_at": "2027-01-01 04:27 HKT",
+    "updated_at": "2027-01-01 11:52 HKT",
     "news": [
       {
-        "title": "Bitmine以太坊持倉達611.6萬枚，完成5%供應目標，財年凈虧損63.1億美元",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ncFdrMFZBdU5RTXk1ekp4NnAzVmNfMXA1a0Mtd2ZHcmNoNWVCVjdKZGpCSWlZajZfRmVMQ0gtMm82cXR2N2llTEVWb0V3dk0?oc=5",
+        "title": "從比特幣的路線之爭到以太坊提速，後量子遷移走到哪一步了？",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91U2lWVzU3eFNlNTdWbzJHb1h3M3h4aU9pRDBjbFFUSmo3a3NQTU1xemZCOHpGMlkxY3cyajhUWU9kTDhWbEM4U1VjOTc2UkU?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "01/01 03:34",
+        "published_hkt": "01/01 10:30",
         "related": [
+          "BTC",
           "ETH"
         ]
       },
       {
-        "title": "QUOTRONS 今日價格：台灣的 QUOTRON 兌 TWD 實時價格圖表和市場數據",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jMlpVSndET1kzRDJVRVBoalZRczkwYkZJNWhCdndPdXNaNWFwS0k1dmtKSFFDU0F4ekJ6eG9DMEFVcXRVYlJKZEkzYVp4UjE4S2c?oc=5",
-        "source": "MEXC",
-        "published_hkt": "01/01 01:00",
-        "related": []
+        "title": "加密市場維持橫盤，比特幣現報4.94萬美元，加密貨幣總市值全年下行約36.7%",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rVHVlenZ4LWdxSFM5NFFBazBidk4wdmktRWtDc2R6YlFWZmhuc0FBdTYtUEg1WHZnWjFnR3JJZUlYOVo3WDRvY3FEMTk5Sm8?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "01/01 10:05",
+        "related": [
+          "BTC"
+        ]
       },
       {
-        "title": "ETH跌破1600美元，日内下跌 0.64%",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03ZHZKX0x6cUZwck9pMnZ2SmFrbHVOQVAyVjB1MWlEbl9EcDR3dC14cDlqRE8xVERYOC1lY2d4Zm1iTHN2dnJKUlJwLWpDNmlub1VxTlpkNndvRGN4c0JWMU94VENmQQ?oc=5",
-        "source": "TradingView",
-        "published_hkt": "01/01 00:07",
-        "related": []
+        "title": "金色早報丨駭客加速完善iPhone攻擊工具 比特幣2026年全年下跌43.58%",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5OFpfX1ZaWEtvSVdFbE5nVFZHWVlIMnF5NXI3eGJUN2JXdEZoRVhVUGkyY2Y4a2pFWW9QaVFDZjZHaWJNaVp3dndvUG5BTmM?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "01/01 10:00",
+        "related": [
+          "AAPL",
+          "BTC"
+        ]
       }
     ]
   }

@@ -234,13 +234,22 @@
     }
   },
   "crypto": {
-    "updated_at": "2027-01-02 00:50 HKT",
+    "updated_at": "2027-01-02 04:43 HKT",
     "news": [
+      {
+        "title": "以太坊抗量子升級測試網 ORB Devnet 2 已上線，45,216 個驗證者參與測試",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fNWI1aHZpY2xMN2tFTXRBemRBNDNYWXVvOEVkM3RqcXhxX0NfQ0MzVUk0Yzd3ei1kcURJcmMtUHg3WjRuSGRpQnJheFl1QWc?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "01/02 02:05",
+        "related": [
+          "ETH"
+        ]
+      },
       {
         "title": "以太坊抗量子測試網orb-devnet-2上線，目前運行200個節點",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGTmRqTFNVWUN0ODVDbFNnRm0yX2VraVZDbVZ1c1NqSmVra3JQTWwwLXlwSVZPSk45NFplMGZkTU1pRjZXaFhkb3hWSlc4X2c?oc=5",
         "source": "鉅亨網",
-        "published_hkt": "01/02 00:00",
+        "published_hkt": "01/02 00:02",
         "related": [
           "ETH"
         ]
@@ -251,15 +260,6 @@
         "source": "BigGo 財經",
         "published_hkt": "01/01 19:30",
         "related": []
-      },
-      {
-        "title": "比特幣跌破5萬美元關口，2027年加息陰霾持續籠罩",
-        "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPZUplcVpkNnhwSlVFWHBFYnFkZTB4NklCTEM4SUFyVlY4dnZWVXdIWTZiR2hpendvdlR4SlZ4ZDFjRnFDZXZEeWl4dW5USXJKdDJiMzROU0hMVlFxSDJaQzM4c3MzUHVJaHFNUzJHWnFaakFoYi1uS0c0T3BWSnRBbXA1eWlpeWJMRjM3WlF3WWtaNzFBMzlMYUFyWXA1RUpsal9EVm13cy1kWTRrTDJEanctajNGRkxfbDZYVVRFNlA3MGVVSGZHOEh4ci1oZGRPUnRJWl9vSWdPQ3F0SHhwZjdrZHlkNTZiTWM5UVlhWFViQ2tSVWFHbGRQNUkwUmlqdW9ObFlwWWd1cGdLMnM3cUp5QXdBaXZFTkxJclVwSGExdE1jOElqaGRpQ3BCc1lQQjRCSHpvRTVwaGZOMmVaa1BwNTY4VW1hV0E?oc=5",
-        "source": "Yahoo 財經",
-        "published_hkt": "01/01 17:52",
-        "related": [
-          "BTC"
-        ]
       }
     ]
   }

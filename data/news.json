@@ -234,10 +234,19 @@
     }
   },
   "crypto": {
-    "updated_at": "2027-01-01 23:27 HKT",
+    "updated_at": "2027-01-02 00:50 HKT",
     "news": [
       {
-        "title": "AI 正迫使加密貨幣改寫規則｜Bankless",
+        "title": "以太坊抗量子測試網orb-devnet-2上線，目前運行200個節點",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGTmRqTFNVWUN0ODVDbFNnRm0yX2VraVZDbVZ1c1NqSmVra3JQTWwwLXlwSVZPSk45NFplMGZkTU1pRjZXaFhkb3hWSlc4X2c?oc=5",
+        "source": "鉅亨網",
+        "published_hkt": "01/02 00:00",
+        "related": [
+          "ETH"
+        ]
+      },
+      {
+        "title": "The NSA’s New Warning! Is Your Crypto Safe?｜Bankless",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vUUg1anpxNUVhZE11VWJXY1VtSlprNnNSSFVRSldhWnk2OExuNmZzbnZhT3ZYUlZheUNOTU9oVXZld3hEd042MHdFRGhyQ0RqLXZxbllwQUpBQk5OZ1hzRENoSQ?oc=5",
         "source": "BigGo 財經",
         "published_hkt": "01/01 19:30",
@@ -251,13 +260,6 @@
         "related": [
           "BTC"
         ]
-      },
-      {
-        "title": "以太幣質押舊憑證將退場 約31.7萬枚ETH若未遷移恐遭鎖死",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VUDZnZUZ0aGVGRzRuVmEzUW5zTFpuUTJIS2tLVXV3T3FXVWV3UmVFTEswY1FnMUg4cFBjYTFNWnp0OWFPWFpldDJCMkExRGs?oc=5",
-        "source": "品傳媒",
-        "published_hkt": "01/01 17:52",
-        "related": []
       }
     ]
   }
